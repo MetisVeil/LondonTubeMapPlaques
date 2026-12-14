@@ -1371,7 +1371,7 @@
     "role": "community activist",
     "distance_m": 300,
     "wikipedia": "https://en.wikipedia.org/wiki/Leslie_\"Teacher\"_Palmer",
-    "person_image": null,
+    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Leslie_Palmer_plaque.jpg/960px-Leslie_Palmer_plaque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Leslie_Palmer_1943_Pioneered_the_template_for_the_modern_Notting_Hill_Carnival.jpg?width=640",
     "label": "Leslie\nPalmer"
    },
@@ -5249,16 +5249,6 @@
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ERNEST_BEVIN_1881-1951_Trade_Union_Leader_and_Statesman_lived_here_in_flat_No.8_1931-1939.jpg?width=640",
     "label": "Ernest\nBevin"
    },
-   "ClaphamCommon": {
-    "plaque": "55003",
-    "person": "John Venn",
-    "role": "mathematician",
-    "distance_m": 49,
-    "wikipedia": "https://en.wikipedia.org/wiki/John_Venn",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Venn.jpg?width=640",
-    "plaque_photo": "https://farm66.staticflickr.com/65535/51134724139_8aabbae9d2_z.jpg",
-    "label": "John Venn"
-   },
    "TowerHill": {
     "plaque": "472",
     "person": "Philip Clayton",
@@ -5329,16 +5319,6 @@
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jayaben_Desai_plaque.jpg?width=640",
     "label": "Jayaben\nDesai"
    },
-   "Monument": {
-    "plaque": "4726",
-    "person": "Dositey Obradovich",
-    "role": "man of letters",
-    "distance_m": 80,
-    "wikipedia": "https://en.wikipedia.org/wiki/Dositej_Obradovi\u0107",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/DositejObradovi%C4%87.jpg?width=640",
-    "plaque_photo": "https://s0.geograph.org.uk/photos/92/41/924110_2baefac9.jpg",
-    "label": "Dositey\nObradovich"
-   },
    "Southwark": {
     "plaque": "9348",
     "person": "Rowland Hill",
@@ -5359,25 +5339,15 @@
     "plaque_photo": "https://farm66.staticflickr.com/65535/52640249266_5e1fea9e5b_z.jpg",
     "label": "Jeremy\nBentham"
    },
-   "CamdenTown": {
-    "plaque": "31034",
-    "person": "Charles Dickens",
-    "role": "novelist",
-    "distance_m": 92,
-    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Dickens",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dickens_Gurney_head.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Dickens_lived_in_a_house_on_this_site_when_a_boy_in_1823.jpg?width=640",
-    "label": "Charles\nDickens"
-   },
-   "Borough": {
-    "plaque": "1153",
-    "person": "John Harvard",
-    "role": "1st benefactor of Harvard University",
-    "distance_m": 96,
-    "wikipedia": "https://en.wikipedia.org/wiki/John_Harvard",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Harvard_statue.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Harvard_Southwark_Plaque_211_Borough_High_Street_SE1_1JA.jpg?width=640",
-    "label": "John\nHarvard"
+   "ClaphamCommon": {
+    "plaque": "330",
+    "person": "Zachary Macaulay",
+    "role": "philanthropist",
+    "distance_m": 89,
+    "wikipedia": "https://en.wikipedia.org/wiki/Zachary_Macaulay",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zachary_Macaulay.jpg?width=640",
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ZACHARY_MACAULAY_(1768-1838)_PHILANTHROPIST_AND_HIS_SON_THOMAS_BABINGTON_MACAULAY_AFTERWARDS_LORD_MACAULAY_(1800-1859)_lived_here.jpg?width=640",
+    "label": "Zachary\nMacaulay"
    },
    "Whitechapel": {
     "plaque": "639",
@@ -5669,16 +5639,6 @@
     "plaque_photo": "https://farm66.staticflickr.com/65535/55028566847_a0b2e651db_z.jpg",
     "label": "Oliver\nPlunkett"
    },
-   "MorningtonCrescent": {
-    "plaque": "699",
-    "person": "George MacDonald",
-    "role": "author",
-    "distance_m": 179,
-    "wikipedia": "https://en.wikipedia.org/wiki/George_MacDonald",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/George_MacDonald_1860s.jpg?width=640",
-    "plaque_photo": "https://farm5.staticflickr.com/4127/5020671037_f8530eef13_z.jpg",
-    "label": "George\nMacDonald"
-   },
    "Aldgate": {
     "plaque": "9603",
     "person": "Dietrich Bonhoeffer",
@@ -5818,6 +5778,16 @@
     "person_image": null,
     "plaque_photo": "https://farm66.staticflickr.com/65535/54805377318_9b83095b92_z.jpg",
     "label": "William\nAlexander"
+   },
+   "MorningtonCrescent": {
+    "plaque": "31036",
+    "person": "Peggy Duff",
+    "role": "Councillor",
+    "distance_m": 212,
+    "wikipedia": "https://en.wikipedia.org/wiki/Peggy_Duff",
+    "person_image": null,
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Peggy_Duff_1910-1981_First_General_Secretary_of_the_Campaign_for_Nuclear_Disarmament_and_local_councillor_lived_here.jpg?width=640",
+    "label": "Peggy Duff"
    },
    "PiccadillyCircus": {
     "plaque": "200",
@@ -5988,6 +5958,16 @@
     "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_Clayes_sous_Bois_Monument_Jean_Moulin.jpg?width=640",
     "plaque_photo": "https://farm66.staticflickr.com/65535/55623364675_7d2055b74a_z.jpg",
     "label": "Jean Moulin"
+   },
+   "Borough": {
+    "plaque": "56667",
+    "person": "Emily Davison",
+    "role": "Suffragette",
+    "distance_m": 269,
+    "wikipedia": "https://en.wikipedia.org/wiki/Emily_Davison",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily_Davison_portrait.jpg?width=640",
+    "plaque_photo": "https://farm66.staticflickr.com/65535/51927796636_6ffa3e4383_z.jpg",
+    "label": "Emily\nDavison"
    },
    "LeytonstoneHighRoad": {
     "plaque": "41100",
@@ -6309,6 +6289,16 @@
     "plaque_photo": "https://farm66.staticflickr.com/65535/51179087698_d66874d3ce_z.jpg",
     "label": "Richard\nCarr Gomm"
    },
+   "Monument": {
+    "plaque": "6242",
+    "person": "William Dockwra",
+    "role": "founder of the London Penny Post",
+    "distance_m": 420,
+    "wikipedia": "https://en.wikipedia.org/wiki/William_Dockwra",
+    "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Examples_of_Dockwra_postal_markings.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Dockwra_plaque_2015.jpg?width=640",
+    "label": "William\nDockwra"
+   },
    "Sydenham": {
     "plaque": "10127",
     "person": "Eleanor Marx",
@@ -6589,16 +6579,6 @@
     "plaque_photo": null,
     "label": "Morgan\nPhillips"
    },
-   "Wimbledon": {
-    "plaque": "44019",
-    "person": "Margaret Elizabeth Noble",
-    "role": "writer",
-    "distance_m": 861,
-    "wikipedia": "https://en.wikipedia.org/wiki/Sister_Nivedita",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/S\u0153ur_Nivedita.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SISTER_NIVEDITA_(MARGARET_NOBLE)_1867-1911_Educationalist_and_Campaigner_for_Indian_Independence_lived_here.jpg?width=640",
-    "label": "Margaret\nElizabeth\nNoble"
-   },
    "StokeNewington": {
     "plaque": "50670",
     "person": "Joseph Beck",
@@ -6679,16 +6659,6 @@
     "plaque_photo": "https://farm8.staticflickr.com/7291/8741961692_da0bd8db66_z.jpg",
     "label": "John\nMarshall"
    },
-   "BaronsCourt": {
-    "plaque": "58727",
-    "person": "Emily Davison",
-    "role": "Suffragette",
-    "distance_m": 462,
-    "wikipedia": "https://en.wikipedia.org/wiki/Emily_Davison",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily_Davison_portrait.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/EMILY_WILDING_DAVISON_1872\u20131913_Teacher_and_Suffragette_lived_here.jpg?width=640",
-    "label": "Emily\nDavison"
-   },
    "LancasterGate": {
     "plaque": "9146",
     "person": "Percy Dearmer",
@@ -6739,16 +6709,6 @@
     "plaque_photo": null,
     "label": "C\u00e9cile\nNobrega"
    },
-   "ClaphamHighStreet": {
-    "plaque": "330",
-    "person": "Zachary Macaulay",
-    "role": "philanthropist",
-    "distance_m": 625,
-    "wikipedia": "https://en.wikipedia.org/wiki/Zachary_Macaulay",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zachary_Macaulay.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ZACHARY_MACAULAY_(1768-1838)_PHILANTHROPIST_AND_HIS_SON_THOMAS_BABINGTON_MACAULAY_AFTERWARDS_LORD_MACAULAY_(1800-1859)_lived_here.jpg?width=640",
-    "label": "Zachary\nMacaulay"
-   },
    "KentishTown": {
     "plaque": "470",
     "person": "Frances Buss",
@@ -6788,6 +6748,26 @@
     "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyndman-Henry.jpg?width=640",
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Mayers_Hyndman_1842-1921_Socialist_Leader_lived_and_died_here.jpg?width=640",
     "label": "Henry\nHyndman"
+   },
+   "ClaphamHighStreet": {
+    "plaque": "698",
+    "person": "William Wilberforce",
+    "role": "statesman",
+    "distance_m": 785,
+    "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/William_wilberforce.jpg?width=640",
+    "plaque_photo": "https://s0.geograph.org.uk/geophotos/04/30/84/4308477_f259ee4b.jpg",
+    "label": "William\nWilberforce"
+   },
+   "CamdenTown": {
+    "plaque": "10091",
+    "person": "V. K. Krishna Menon",
+    "role": "campaigner for Indian Independence",
+    "distance_m": 822,
+    "wikipedia": "https://en.wikipedia.org/wiki/V._K._Krishna_Menon",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Krishna_Menon.jpg?width=640",
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/In_this_house_from_1924_to_1947_lived_V._K._Krishna_Menon_St._Pancras_Borough_Councillor_1934-1947_Honorary_Freeman_1955_High_Commissioner_for_India_1947-1952.jpg?width=640",
+    "label": "V. K.\nKrishna\nMenon"
    },
    "StJohnsWood": {
     "plaque": "594",
@@ -6849,16 +6829,6 @@
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Thomas_Du_Boulay_1832-1921_Cleric_lived_here.jpg?width=640",
     "label": "William\nThomas Du\nBoulay"
    },
-   "WandsworthRoad": {
-    "plaque": "698",
-    "person": "William Wilberforce",
-    "role": "statesman",
-    "distance_m": 885,
-    "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/William_wilberforce.jpg?width=640",
-    "plaque_photo": "https://s0.geograph.org.uk/geophotos/04/30/84/4308477_f259ee4b.jpg",
-    "label": "William\nWilberforce"
-   },
    "Bermondsey": {
     "plaque": "51242",
     "person": "Derek Jarman",
@@ -6868,6 +6838,16 @@
     "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jarman.jpg?width=640",
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jarman_1942-1994_Film-maker,_artist_and_gay_rights_activist_lived_and_worked_here.jpg?width=640",
     "label": "Derek\nJarman"
+   },
+   "WandsworthRoad": {
+    "plaque": "54642",
+    "person": "Princess Alexandra",
+    "role": null,
+    "distance_m": 999,
+    "wikipedia": "https://en.wikipedia.org/wiki/Princess_Alexandra_(born_1936)",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/HRH_The_Princess_Alexandra_04_25_10.png?width=640",
+    "plaque_photo": "https://farm66.staticflickr.com/65535/50844640026_50735bc6af_z.jpg",
+    "label": "Princess\nAlexandra"
    }
   }
  },
@@ -11893,7 +11873,8 @@
   "about": {
    "title": "International Men's Day",
    "extract": [
-    "International Men's Day (IMD) is a global awareness day for issues that men face, including abuse, homelessness, suicide, and violence, celebrated annually on 19 November. The day was inauguated in the early 1990s in Malta by Thomas Oaster, and has been recognized by groups in other countries around the world. The objectives of celebrating an International Men's Day are set out in \"All the Six Pillars of International Men's Day\". It is also an occasion to celebrate boys' and men's lives, achievements and contributions, in particular for their contributions to nation, union, society, community, family, marriage, and childcare."
+    "International Men's Day (IMD) is a global awareness day for issues that men face, including abuse, homelessness, suicide, and violence, celebrated annually on 19 November. The day was inauguated in the early 1990s in Malta by Thomas Oaster, and has been recognized by groups in other countries around the world. The objectives of celebrating an International Men's Day are set out in \"All the Six Pillars of International Men's Day\". It is also an occasion to celebrate boys' and men's lives, achievements and contributions, in particular for their contributions to nation, union, society, community, family, marriage, and childcare.",
+    "Rather than being a top-down, government-led or UN-endorsed commemoration, International Men's Day has always been grassroots, organic, bottom-up and people-led. The modest background and history of the day have roots in the 1960s, which continued through the 1990s. For the first celebration on 19 November during 1999, Dr. Jerome Teelucksingh humbly asked for an occasion to recognise men and boys. This call was primarily answered by caring individuals and supportive local organisations, not by bureaucracies or institutions. During the twenty-eighth annual marking of IMD on the 19th of November in 2026, the International Council for Men and Boys has identified observances in 176 countries (comprising more than 90 per cent of the UN Member States). This record-high tally of countries is echoed by the global organising team for IMD and by Celebrating Masculinity. The widespread success and growth of celebrations are partly attributable to the choice of 2026 theme \"The Future Is Everyone\", suggested by Lisa Britton. This inclusive and forward-looking theme was heavily amplified and organically spread (including by businesses and government agencies), being specifically mentioned by both the President of Seychelles and by the First Lady of Nigeria in their supportive comments for International Men's Day 2026."
    ],
    "url": "https://en.wikipedia.org/wiki/International_Men%27s_Day"
   },
@@ -16799,7 +16780,7 @@
     "role": "community activist",
     "distance_m": 936,
     "wikipedia": "https://en.wikipedia.org/wiki/Leslie_\"Teacher\"_Palmer",
-    "person_image": null,
+    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Leslie_Palmer_plaque.jpg/960px-Leslie_Palmer_plaque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Leslie_Palmer_1943_Pioneered_the_template_for_the_modern_Notting_Hill_Carnival.jpg?width=640",
     "label": "Leslie\nPalmer"
    }
@@ -17857,7 +17838,7 @@
     "role": "community activist",
     "distance_m": 300,
     "wikipedia": "https://en.wikipedia.org/wiki/Leslie_\"Teacher\"_Palmer",
-    "person_image": null,
+    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Leslie_Palmer_plaque.jpg/960px-Leslie_Palmer_plaque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Leslie_Palmer_1943_Pioneered_the_template_for_the_modern_Notting_Hill_Carnival.jpg?width=640",
     "label": "Leslie\nPalmer"
    },
@@ -22463,7 +22444,7 @@
     "role": "community activist",
     "distance_m": 300,
     "wikipedia": "https://en.wikipedia.org/wiki/Leslie_\"Teacher\"_Palmer",
-    "person_image": null,
+    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Leslie_Palmer_plaque.jpg/960px-Leslie_Palmer_plaque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Leslie_Palmer_1943_Pioneered_the_template_for_the_modern_Notting_Hill_Carnival.jpg?width=640",
     "label": "Leslie\nPalmer"
    },
@@ -27338,26 +27319,6 @@
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ERNEST_BEVIN_1881-1951_Trade_Union_Leader_and_Statesman_lived_here_in_flat_No.8_1931-1939.jpg?width=640",
     "label": "Ernest\nBevin"
    },
-   "ClaphamCommon": {
-    "plaque": "55003",
-    "person": "John Venn",
-    "role": "mathematician",
-    "distance_m": 49,
-    "wikipedia": "https://en.wikipedia.org/wiki/John_Venn",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Venn.jpg?width=640",
-    "plaque_photo": "https://farm66.staticflickr.com/65535/51134724139_8aabbae9d2_z.jpg",
-    "label": "John Venn"
-   },
-   "TowerHill": {
-    "plaque": "472",
-    "person": "Philip Clayton",
-    "role": "Reverend",
-    "distance_m": 54,
-    "wikipedia": "https://en.wikipedia.org/wiki/Tubby_Clayton",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Philip_\u2018Tubby\u2019_Clayton.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Reverend_P._T._B._'Tubby'_Clayton_1885_-_1972_founder_of_Toc_H_lived_here.jpg?width=640",
-    "label": "Philip\nClayton"
-   },
    "NorthwoodHills": {
     "plaque": "4978",
     "person": "Elton John",
@@ -27418,15 +27379,15 @@
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jayaben_Desai_plaque.jpg?width=640",
     "label": "Jayaben\nDesai"
    },
-   "Monument": {
-    "plaque": "4726",
-    "person": "Dositey Obradovich",
-    "role": "man of letters",
+   "TowerHill": {
+    "plaque": "52359",
+    "person": "Arthur Elphinstone",
+    "role": "6th Lord Balmerino",
     "distance_m": 80,
-    "wikipedia": "https://en.wikipedia.org/wiki/Dositej_Obradovi\u0107",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/DositejObradovi%C4%87.jpg?width=640",
-    "plaque_photo": "https://s0.geograph.org.uk/photos/92/41/924110_2baefac9.jpg",
-    "label": "Dositey\nObradovich"
+    "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Elphinstone,_6th_Lord_Balmerino",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Elphinstone,_6th_Lord_Balmerinoch_-_Project_Gutenberg_eText_20948.jpg?width=640",
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Site_of_the_Ancient_Scaffold_Trinity_Square_Gardens_London_EC3N.jpg?width=640",
+    "label": "Arthur\nElphinstone"
    },
    "Southwark": {
     "plaque": "9348",
@@ -27448,25 +27409,15 @@
     "plaque_photo": "https://farm66.staticflickr.com/65535/52640249266_5e1fea9e5b_z.jpg",
     "label": "Jeremy\nBentham"
    },
-   "CamdenTown": {
-    "plaque": "31034",
-    "person": "Charles Dickens",
-    "role": "novelist",
-    "distance_m": 92,
-    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Dickens",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dickens_Gurney_head.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Dickens_lived_in_a_house_on_this_site_when_a_boy_in_1823.jpg?width=640",
-    "label": "Charles\nDickens"
-   },
-   "Borough": {
-    "plaque": "1153",
-    "person": "John Harvard",
-    "role": "1st benefactor of Harvard University",
-    "distance_m": 96,
-    "wikipedia": "https://en.wikipedia.org/wiki/John_Harvard",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Harvard_statue.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Harvard_Southwark_Plaque_211_Borough_High_Street_SE1_1JA.jpg?width=640",
-    "label": "John\nHarvard"
+   "ClaphamCommon": {
+    "plaque": "330",
+    "person": "Zachary Macaulay",
+    "role": "philanthropist",
+    "distance_m": 89,
+    "wikipedia": "https://en.wikipedia.org/wiki/Zachary_Macaulay",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zachary_Macaulay.jpg?width=640",
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ZACHARY_MACAULAY_(1768-1838)_PHILANTHROPIST_AND_HIS_SON_THOMAS_BABINGTON_MACAULAY_AFTERWARDS_LORD_MACAULAY_(1800-1859)_lived_here.jpg?width=640",
+    "label": "Zachary\nMacaulay"
    },
    "Whitechapel": {
     "plaque": "639",
@@ -27698,16 +27649,6 @@
     "plaque_photo": "https://farm6.staticflickr.com/5665/20828228639_f3bf42f977_z.jpg",
     "label": "Henry\nDudley"
    },
-   "MorningtonCrescent": {
-    "plaque": "699",
-    "person": "George MacDonald",
-    "role": "author",
-    "distance_m": 179,
-    "wikipedia": "https://en.wikipedia.org/wiki/George_MacDonald",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/George_MacDonald_1860s.jpg?width=640",
-    "plaque_photo": "https://farm5.staticflickr.com/4127/5020671037_f8530eef13_z.jpg",
-    "label": "George\nMacDonald"
-   },
    "Aldgate": {
     "plaque": "9603",
     "person": "Dietrich Bonhoeffer",
@@ -27838,16 +27779,6 @@
     "plaque_photo": "https://farm5.staticflickr.com/4063/4643972471_056eaf6144_z.jpg",
     "label": "Vallabhbhai\nPatel"
    },
-   "StPauls": {
-    "plaque": "5300",
-    "person": "Charles Wesley",
-    "role": "Divine",
-    "distance_m": 209,
-    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Wesley",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Wesley-preaching.jpg?width=640",
-    "plaque_photo": "https://farm6.staticflickr.com/5049/5223130313_ed5672edff_z.jpg",
-    "label": "Charles\nWesley"
-   },
    "CoventGarden": {
     "plaque": "2917",
     "person": "Nicholas Saunders",
@@ -27857,6 +27788,16 @@
     "person_image": null,
     "plaque_photo": "https://farm5.staticflickr.com/4026/4624406825_163180d8e8_z.jpg",
     "label": "Nicholas\nSaunders"
+   },
+   "MorningtonCrescent": {
+    "plaque": "31036",
+    "person": "Peggy Duff",
+    "role": "Councillor",
+    "distance_m": 212,
+    "wikipedia": "https://en.wikipedia.org/wiki/Peggy_Duff",
+    "person_image": null,
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Peggy_Duff_1910-1981_First_General_Secretary_of_the_Campaign_for_Nuclear_Disarmament_and_local_councillor_lived_here.jpg?width=640",
+    "label": "Peggy Duff"
    },
    "PiccadillyCircus": {
     "plaque": "200",
@@ -27968,16 +27909,6 @@
     "plaque_photo": "https://farm9.staticflickr.com/8289/7706017946_5d9378d9c8_z.jpg",
     "label": "Diana"
    },
-   "Angel": {
-    "plaque": "8015",
-    "person": "Jabez Bunting",
-    "role": "Wesleyan Methodist",
-    "distance_m": 247,
-    "wikipedia": "https://en.wikipedia.org/wiki/Jabez_Bunting",
-    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Dr._Jabez_Bunting_MET_DP142480.jpg/960px-Dr._Jabez_Bunting_MET_DP142480.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "plaque_photo": "https://farm66.staticflickr.com/65535/49945878248_298c7ca2af_z.jpg",
-    "label": "Jabez\nBunting"
-   },
    "Paddington": {
     "plaque": "404",
     "person": "Susan Lawrence",
@@ -27997,6 +27928,16 @@
     "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_Clayes_sous_Bois_Monument_Jean_Moulin.jpg?width=640",
     "plaque_photo": "https://farm66.staticflickr.com/65535/55623364675_7d2055b74a_z.jpg",
     "label": "Jean Moulin"
+   },
+   "Borough": {
+    "plaque": "56667",
+    "person": "Emily Davison",
+    "role": "Suffragette",
+    "distance_m": 269,
+    "wikipedia": "https://en.wikipedia.org/wiki/Emily_Davison",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily_Davison_portrait.jpg?width=640",
+    "plaque_photo": "https://farm66.staticflickr.com/65535/51927796636_6ffa3e4383_z.jpg",
+    "label": "Emily\nDavison"
    },
    "MarbleArch": {
     "plaque": "2781",
@@ -28057,6 +27998,16 @@
     "person_image": "https://upload.wikimedia.org/wikipedia/en/6/66/Connie_Mark.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
     "plaque_photo": null,
     "label": "Constance\nWinifred\nMacDonald"
+   },
+   "Angel": {
+    "plaque": "53403",
+    "person": "Basil Hume",
+    "role": "monk",
+    "distance_m": 293,
+    "wikipedia": "https://en.wikipedia.org/wiki/Basil_Hume",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Newcastle,_Cardinal_Hume.jpg?width=640",
+    "plaque_photo": "https://farm66.staticflickr.com/65535/49749588948_181932d58f_z.jpg",
+    "label": "Basil Hume"
    },
    "LatimerRoad": {
     "plaque": "54699",
@@ -28308,6 +28259,16 @@
     "plaque_photo": "https://farm66.staticflickr.com/65535/51179087698_d66874d3ce_z.jpg",
     "label": "Richard\nCarr Gomm"
    },
+   "Monument": {
+    "plaque": "6242",
+    "person": "William Dockwra",
+    "role": "founder of the London Penny Post",
+    "distance_m": 420,
+    "wikipedia": "https://en.wikipedia.org/wiki/William_Dockwra",
+    "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Examples_of_Dockwra_postal_markings.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Dockwra_plaque_2015.jpg?width=640",
+    "label": "William\nDockwra"
+   },
    "Sydenham": {
     "plaque": "10127",
     "person": "Eleanor Marx",
@@ -28548,16 +28509,6 @@
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Cattley_Close_plaque,_Chipping_Barnet_(3).JPG?width=640",
     "label": "William\nCattley"
    },
-   "ClaphamSouth": {
-    "plaque": "124",
-    "person": "Charles Spurgeon",
-    "role": "preacher",
-    "distance_m": 808,
-    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Spurgeon",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Haddon_Spurgeon_by_Alexander_Melville.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/CHARLES_HADDON_SPURGEON_(1834-1892)_Preacher_Lived_Here.jpg?width=640",
-    "label": "Charles\nSpurgeon"
-   },
    "SouthWimbledon": {
     "plaque": "79439",
     "person": "Rose Lamartine Yates",
@@ -28578,15 +28529,15 @@
     "plaque_photo": null,
     "label": "Morgan\nPhillips"
    },
-   "Wimbledon": {
-    "plaque": "44019",
-    "person": "Margaret Elizabeth Noble",
-    "role": "writer",
-    "distance_m": 861,
-    "wikipedia": "https://en.wikipedia.org/wiki/Sister_Nivedita",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/S\u0153ur_Nivedita.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SISTER_NIVEDITA_(MARGARET_NOBLE)_1867-1911_Educationalist_and_Campaigner_for_Indian_Independence_lived_here.jpg?width=640",
-    "label": "Margaret\nElizabeth\nNoble"
+   "ClaphamSouth": {
+    "plaque": "552",
+    "person": "William Wilberforce",
+    "role": "statesman",
+    "distance_m": 878,
+    "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/William_wilberforce.jpg?width=640",
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Site_of_Broomwood_House_-_William_Wilberforce_LCC_brown_plaque_of_1903.jpg?width=640",
+    "label": "William\nWilberforce"
    },
    "StokeNewington": {
     "plaque": "50670",
@@ -28628,15 +28579,15 @@
     "plaque_photo": "https://farm66.staticflickr.com/65535/49633793188_6dba62fe17_z.jpg",
     "label": "Thomas a\nBecket"
    },
-   "TowerGateway": {
-    "plaque": "52359",
-    "person": "Arthur Elphinstone",
-    "role": "6th Lord Balmerino",
-    "distance_m": 277,
-    "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Elphinstone,_6th_Lord_Balmerino",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Elphinstone,_6th_Lord_Balmerinoch_-_Project_Gutenberg_eText_20948.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Site_of_the_Ancient_Scaffold_Trinity_Square_Gardens_London_EC3N.jpg?width=640",
-    "label": "Arthur\nElphinstone"
+   "StPauls": {
+    "plaque": "56294",
+    "person": "Jonathan Strong",
+    "role": "former slave",
+    "distance_m": 303,
+    "wikipedia": null,
+    "person_image": null,
+    "plaque_photo": null,
+    "label": "Jonathan\nStrong"
    },
    "LondonBridge": {
     "plaque": "9965",
@@ -28647,16 +28598,6 @@
     "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg/960px-John_Marshall_by_Henry_Inman%2C_1832.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "plaque_photo": "https://farm8.staticflickr.com/7291/8741961692_da0bd8db66_z.jpg",
     "label": "John\nMarshall"
-   },
-   "BaronsCourt": {
-    "plaque": "58727",
-    "person": "Emily Davison",
-    "role": "Suffragette",
-    "distance_m": 462,
-    "wikipedia": "https://en.wikipedia.org/wiki/Emily_Davison",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily_Davison_portrait.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/EMILY_WILDING_DAVISON_1872\u20131913_Teacher_and_Suffragette_lived_here.jpg?width=640",
-    "label": "Emily\nDavison"
    },
    "KingsCrossStPancras": {
     "plaque": "12797",
@@ -28718,16 +28659,6 @@
     "plaque_photo": null,
     "label": "C\u00e9cile\nNobrega"
    },
-   "ClaphamHighStreet": {
-    "plaque": "330",
-    "person": "Zachary Macaulay",
-    "role": "philanthropist",
-    "distance_m": 625,
-    "wikipedia": "https://en.wikipedia.org/wiki/Zachary_Macaulay",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zachary_Macaulay.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ZACHARY_MACAULAY_(1768-1838)_PHILANTHROPIST_AND_HIS_SON_THOMAS_BABINGTON_MACAULAY_AFTERWARDS_LORD_MACAULAY_(1800-1859)_lived_here.jpg?width=640",
-    "label": "Zachary\nMacaulay"
-   },
    "KentishTown": {
     "plaque": "470",
     "person": "Frances Buss",
@@ -28768,6 +28699,26 @@
     "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Mayers_Hyndman_1842-1921_Socialist_Leader_lived_and_died_here.jpg?width=640",
     "label": "Henry\nHyndman"
    },
+   "TowerGateway": {
+    "plaque": "51242",
+    "person": "Derek Jarman",
+    "role": "film director",
+    "distance_m": 792,
+    "wikipedia": "https://en.wikipedia.org/wiki/Derek_Jarman",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jarman.jpg?width=640",
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jarman_1942-1994_Film-maker,_artist_and_gay_rights_activist_lived_and_worked_here.jpg?width=640",
+    "label": "Derek\nJarman"
+   },
+   "CamdenTown": {
+    "plaque": "10091",
+    "person": "V. K. Krishna Menon",
+    "role": "campaigner for Indian Independence",
+    "distance_m": 822,
+    "wikipedia": "https://en.wikipedia.org/wiki/V._K._Krishna_Menon",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Krishna_Menon.jpg?width=640",
+    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/In_this_house_from_1924_to_1947_lived_V._K._Krishna_Menon_St._Pancras_Borough_Councillor_1934-1947_Honorary_Freeman_1955_High_Commissioner_for_India_1947-1952.jpg?width=640",
+    "label": "V. K.\nKrishna\nMenon"
+   },
    "StJohnsWood": {
     "plaque": "594",
     "person": "Thomas Cochrane",
@@ -28788,15 +28739,15 @@
     "plaque_photo": "https://farm4.staticflickr.com/3088/2542044667_4abef3cf1f_z.jpg",
     "label": "Anne\nIsabella\nMilbanke"
    },
-   "Farringdon": {
-    "plaque": "56294",
-    "person": "Jonathan Strong",
-    "role": "former slave",
-    "distance_m": 434,
-    "wikipedia": null,
-    "person_image": null,
-    "plaque_photo": null,
-    "label": "Jonathan\nStrong"
+   "ClaphamHighStreet": {
+    "plaque": "54642",
+    "person": "Princess Alexandra",
+    "role": null,
+    "distance_m": 991,
+    "wikipedia": "https://en.wikipedia.org/wiki/Princess_Alexandra_(born_1936)",
+    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/HRH_The_Princess_Alexandra_04_25_10.png?width=640",
+    "plaque_photo": "https://farm66.staticflickr.com/65535/50844640026_50735bc6af_z.jpg",
+    "label": "Princess\nAlexandra"
    },
    "CannonStreet": {
     "plaque": "50846",
@@ -28837,26 +28788,6 @@
     "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vera_Brittain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "plaque_photo": "https://farm6.staticflickr.com/5544/11371584163_b81b3dcb6f_z.jpg",
     "label": "Vera\nBrittain"
-   },
-   "WandsworthRoad": {
-    "plaque": "698",
-    "person": "William Wilberforce",
-    "role": "statesman",
-    "distance_m": 885,
-    "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/William_wilberforce.jpg?width=640",
-    "plaque_photo": "https://s0.geograph.org.uk/geophotos/04/30/84/4308477_f259ee4b.jpg",
-    "label": "William\nWilberforce"
-   },
-   "Bermondsey": {
-    "plaque": "51242",
-    "person": "Derek Jarman",
-    "role": "film director",
-    "distance_m": 885,
-    "wikipedia": "https://en.wikipedia.org/wiki/Derek_Jarman",
-    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jarman.jpg?width=640",
-    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jarman_1942-1994_Film-maker,_artist_and_gay_rights_activist_lived_and_worked_here.jpg?width=640",
-    "label": "Derek\nJarman"
    }
   }
  },

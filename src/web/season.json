@@ -1,18 +1,109 @@
 {
- "name": "Honours & distinctions",
- "group": "Politics, Government & Royalty",
- "when": null,
- "about": null,
+ "name": "Performing arts",
+ "group": "Arts & Literature",
+ "when": {
+  "month": 12,
+  "day": null,
+  "note": "panto season"
+ },
+ "about": {
+  "title": "Pantomime",
+  "extract": [
+   "Pantomime (informally panto) is a type of musical comedy stage production designed for family entertainment, generally combining broad and topical humour and cross-dressing actors with a story based on a well-known fairy tale, fable or folk tale. Pantomime is a participatory form of theatre developed in England in the 18th century in which the audience is encouraged and expected to sing along with certain parts of the music and to shout out phrases to the performers.",
+   "The origins of pantomime reach back to ancient Greek classical theatre. It developed partly from the 16th century commedia dell'arte tradition of Italy and partly from other European and British stage traditions, such as 17th-century masques and music hall. An important part of the pantomime, until the late 19th century, was the harlequinade. Modern pantomime is performed throughout the United Kingdom, Ireland and (to a lesser extent) in other English-speaking countries, especially during the Christmas and New Year season, and includes songs, gags, slapstick comedy and dancing."
+  ],
+  "url": "https://en.wikipedia.org/wiki/Pantomime"
+ },
  "stations": {
-  "Euston": {
-   "plaque": "51581",
-   "person": "John Alexander Christie",
-   "role": "Victoria Cross recipient",
-   "distance_m": 30,
-   "wikipedia": "https://en.wikipedia.org/wiki/John_Alexander_Christie",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Cross_Medal_without_Bar.png?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/47782255082_3502a2ec65_z.jpg",
-   "label": "John\nAlexander\nChristie"
+  "MorningtonCrescent": {
+   "plaque": "1898",
+   "person": "Willie Rushton",
+   "role": "satirist",
+   "distance_m": 21,
+   "wikipedia": "https://en.wikipedia.org/wiki/Willie_Rushton",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Willie_Rushton.jpg?width=640",
+   "plaque_photo": "https://s0.geograph.org.uk/geophotos/02/28/35/2283566_2a6cc7d5.jpg",
+   "label": "Willie\nRushton"
+  },
+  "CoventGarden": {
+   "plaque": "1957",
+   "person": "Charles Wyndham",
+   "role": "actor-manager",
+   "distance_m": 32,
+   "wikipedia": "https://en.wikipedia.org/wiki/Charles_Wyndham_(actor)",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Charles_Wyndham.jpg?width=640",
+   "plaque_photo": "https://farm4.staticflickr.com/3459/3984603401_fed81de1bb_z.jpg",
+   "label": "Charles\nWyndham"
+  },
+  "Shadwell": {
+   "plaque": "10381",
+   "person": "Jack (Kid) Berg",
+   "role": "Whitechapel Windmill",
+   "distance_m": 41,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kid_Berg",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Jack_Kid_Berg.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack-Berg-blue-plaque.png?width=640",
+   "label": "Jack (Kid)\nBerg"
+  },
+  "Marylebone": {
+   "plaque": "8211",
+   "person": "John Betjeman",
+   "role": "poet",
+   "distance_m": 42,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Betjeman",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_John_Betjeman_(1906-1984).jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/48643179026_92f58caf91_z.jpg",
+   "label": "John\nBetjeman"
+  },
+  "RussellSquare": {
+   "plaque": "12239",
+   "person": "David Letterman",
+   "role": "talk show host",
+   "distance_m": 46,
+   "wikipedia": "https://en.wikipedia.org/wiki/David_Letterman",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Letterman_with_his_Individual_Peabody_at_the_75th_Annual_Peabody_Awards_(cropped).jpg?width=640",
+   "plaque_photo": "https://farm9.staticflickr.com/8108/8573716639_126aee9f68_z.jpg",
+   "label": "David\nLetterman"
+  },
+  "BaronsCourt": {
+   "plaque": "55922",
+   "person": "Nikolai Gustavovich Legat",
+   "role": "ballet dancer",
+   "distance_m": 51,
+   "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Legat",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fille_Mal_Gardee_-Anna_Pavlova_as_Lise,_Nikolai_Legat_as_Colas_-circa_1910.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolai_Gustavovich_Legat_plaque_(Hammersmith_and_Fulham_Historic_Buildings_Group).jpg?width=640",
+   "label": "Nikolai\nGustavovich\nLegat"
+  },
+  "NorthwoodHills": {
+   "plaque": "4978",
+   "person": "Elton John",
+   "role": "rock legend",
+   "distance_m": 54,
+   "wikipedia": "https://en.wikipedia.org/wiki/Elton_John",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elton_John_2011_Shankbone_2.JPG?width=640",
+   "plaque_photo": null,
+   "label": "Elton John"
+  },
+  "Hammersmith": {
+   "plaque": "30958",
+   "person": "Rik Mayall",
+   "role": "comedian",
+   "distance_m": 56,
+   "wikipedia": "https://en.wikipedia.org/wiki/Rik_Mayall",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e1/Rik_Mayall_obit.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rik_Mayall_plaque_in_Hammersmith.jpg?width=640",
+   "label": "Rik Mayall"
+  },
+  "TottenhamCourtRoad": {
+   "plaque": "50954",
+   "person": "Eduardo Luigi Paolozzi",
+   "role": "sculptor",
+   "distance_m": 58,
+   "wikipedia": "https://en.wikipedia.org/wiki/Eduardo_Paolozzi",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/NewtonBlakePaolozzi1.jpg?width=640",
+   "plaque_photo": "https://farm5.staticflickr.com/4805/32869109948_9caf567b1e_z.jpg",
+   "label": "Eduardo\nLuigi\nPaolozzi"
   },
   "Borough": {
    "plaque": "71682",
@@ -24,35 +115,165 @@
    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Stock_Aitken_Waterman_plaque_7_Vine_Yard_London_SE1_1QL_London_Borough_of_Southwark.jpg?width=640",
    "label": "Pete\nWaterman"
   },
-  "Bank": {
-   "plaque": "43768",
-   "person": "Chad Varah",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 75,
-   "wikipedia": "https://en.wikipedia.org/wiki/Chad_Varah",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/6/6f/Varah190.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/49279220018_917c19b6ae_z.jpg",
-   "label": "Chad Varah"
+  "RegentsPark": {
+   "plaque": "691",
+   "person": "Marie Tempest",
+   "role": "actor",
+   "distance_m": 83,
+   "wikipedia": "https://en.wikipedia.org/wiki/Marie_Tempest",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Marie_Tempest%2C_stage_actress_%28SAYRE_9234%29.jpg/960px-Marie_Tempest%2C_stage_actress_%28SAYRE_9234%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Marie_Tempest_(1864-1942_Actress_lived_here_1899-1902_-_post_2020_restoration.jpg?width=640",
+   "label": "Marie\nTempest"
+  },
+  "ActonCentral": {
+   "plaque": "51960",
+   "person": "Adam Faith",
+   "role": "singer",
+   "distance_m": 88,
+   "wikipedia": "https://en.wikipedia.org/wiki/Adam_Faith",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_Faith_headshot.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_Faith_birthplace_plaque_4_East_Churchfield_Road_Acton_London_W3_7LL.jpg?width=640",
+   "label": "Adam Faith"
+  },
+  "LeicesterSquare": {
+   "plaque": "57691",
+   "person": "John Logie Baird",
+   "role": "television pioneer",
+   "distance_m": 91,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Logie_Baird",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Logie_Baird_in_1917.jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/52671876682_c1da795fb0_z.jpg",
+   "label": "John Logie\nBaird"
+  },
+  "BakerStreet": {
+   "plaque": "30556",
+   "person": "Kenneth Williams",
+   "role": "comic actor",
+   "distance_m": 97,
+   "wikipedia": "https://en.wikipedia.org/wiki/Kenneth_Williams",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kenneth_Williams_signature.svg/960px-Kenneth_Williams_signature.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kenneth_Williams_1926-1988_Comic_Actor_lived_here_in_Flat_62_1963-1970.jpg?width=640",
+   "label": "Kenneth\nWilliams"
   },
   "WoodLane": {
-   "plaque": "5926",
-   "person": "Michael Bentine",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 110,
-   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Bentine",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/1/1c/Michael_Bentine.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Bentine_plaque.jpg?width=640",
-   "label": "Michael\nBentine"
+   "plaque": "5972",
+   "person": "Harry Worth",
+   "role": "comedian",
+   "distance_m": 106,
+   "wikipedia": "https://en.wikipedia.org/wiki/Harry_Worth_(actor,_born_1917)",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/6/65/Harry_Worth.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry_Worth_plaque.jpg?width=640",
+   "label": "Harry Worth"
   },
   "OxfordCircus": {
-   "plaque": "10416",
+   "plaque": "33218",
+   "person": "British Broadcasting Corporation",
+   "role": "broadcaster",
+   "distance_m": 110,
+   "wikipedia": null,
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/BBC.svg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Broadcasting_Corporation_1942_-_1957.jpg?width=640",
+   "label": "British\nBroadcasting\nCorporation"
+  },
+  "HighStreetKensington": {
+   "plaque": "4350",
+   "person": "Mrs. Patrick Campbell",
+   "role": "actor",
+   "distance_m": 116,
+   "wikipedia": "https://en.wikipedia.org/wiki/Mrs_Patrick_Campbell",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/MrsPatrickCampbell-pre1897.jpg?width=640",
+   "plaque_photo": "https://farm9.staticflickr.com/8324/8386645567_38222e0ee1_z.jpg",
+   "label": "Mrs.\nPatrick\nCampbell"
+  },
+  "Rotherhithe": {
+   "plaque": "31509",
    "person": "Tommy Steele",
    "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 115,
+   "distance_m": 125,
    "wikipedia": "https://en.wikipedia.org/wiki/Tommy_Steele",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommy_Steel_1957.jpg?width=640",
-   "plaque_photo": "https://farm8.staticflickr.com/7157/6791373795_ba167d1a13_z.jpg",
+   "plaque_photo": "https://farm6.staticflickr.com/5592/14797805199_e2f4fd920e_z.jpg",
    "label": "Tommy\nSteele"
+  },
+  "WarwickAvenue": {
+   "plaque": "56008",
+   "person": "Fred Barnes",
+   "role": "music hall artiste",
+   "distance_m": 131,
+   "wikipedia": "https://en.wikipedia.org/wiki/Fred_Barnes_(performer)",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Fred_Jester_Barnes_sheet_music.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": null,
+   "label": "Fred Barnes"
+  },
+  "Richmond": {
+   "plaque": "55964",
+   "person": "Margi Clarke",
+   "role": null,
+   "distance_m": 134,
+   "wikipedia": "https://en.wikipedia.org/wiki/Margi_Clarke",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Margi_Clarke.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/52381798227_39ae4f39ee_z.jpg",
+   "label": "Margi\nClarke"
+  },
+  "GreenPark": {
+   "plaque": "74",
+   "person": "Frances Burney",
+   "role": "author",
+   "distance_m": 135,
+   "wikipedia": "https://en.wikipedia.org/wiki/Frances_Burney",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frances_d%27Arblay_(%27Fanny_Burney%27)_by_Edward_Francisco_Burney.jpg?width=640",
+   "plaque_photo": "https://farm3.staticflickr.com/2737/4535540814_2902f4f197_z.jpg",
+   "label": "Frances\nBurney"
+  },
+  "Monument": {
+   "plaque": "1332",
+   "person": "Alexander Pope",
+   "role": "poet",
+   "distance_m": 137,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Pope",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Pope_by_Michael_Dahl.jpg?width=640",
+   "plaque_photo": "https://farm8.staticflickr.com/7803/46508305865_ca7a1c067b_z.jpg",
+   "label": "Alexander\nPope"
+  },
+  "FinchleyRoad": {
+   "plaque": "9379",
+   "person": "Lindsay Anderson",
+   "role": "film director",
+   "distance_m": 137,
+   "wikipedia": "https://en.wikipedia.org/wiki/Lindsay_Anderson",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/b/b1/Lindsay_anderson.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lindsay_Anderson_plaque.jpg?width=640",
+   "label": "Lindsay\nAnderson"
+  },
+  "EdgwareRoad_940GZZLUERC": {
+   "plaque": "53259",
+   "person": "Austin Rudd",
+   "role": "music hall artiste",
+   "distance_m": 139,
+   "wikipedia": "https://en.wikipedia.org/wiki/Austin_Rudd",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Rudd_Family_Memorial_to_the_West_of_the_Church_of_Saint_Lawrence%2C_Morden_%2802%29.jpg/960px-Rudd_Family_Memorial_to_the_West_of_the_Church_of_Saint_Lawrence%2C_Morden_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Austin_Rudd_plaque.jpg?width=640",
+   "label": "Austin Rudd"
+  },
+  "WoodgrangePark": {
+   "plaque": "1995",
+   "person": "Stanley Holloway",
+   "role": "actor",
+   "distance_m": 140,
+   "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Holloway",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanley_Holloway.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanley-Holloway-blue-plaque-cropped.jpg?width=640",
+   "label": "Stanley\nHolloway"
+  },
+  "PiccadillyCircus": {
+   "plaque": "41161",
+   "person": "Mary Millington",
+   "role": "model",
+   "distance_m": 141,
+   "wikipedia": "https://en.wikipedia.org/wiki/Mary_Millington",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/37/Mary_Millington.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Come_Play_with_Me_starring_Mary_Millington_Britains_plaque_41_Great_Windmill_Street_W1D_7NB.jpg?width=640",
+   "label": "Mary\nMillington"
   },
   "Queensway": {
    "plaque": "12841",
@@ -64,25 +285,45 @@
    "plaque_photo": "https://farm66.staticflickr.com/65535/49853459918_f5cb990e1b_z.jpg",
    "label": "Eric Sykes"
   },
-  "Westminster": {
-   "plaque": "42549",
-   "person": "Thomas Wentworth",
-   "role": "Knight Bachelor",
-   "distance_m": 165,
-   "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Wentworth,_1st_Earl_of_Strafford",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Wentworth,_1st_Earl_of_Strafford_by_Sir_Anthony_Van_Dyck_(2).jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/54162602284_2ae479b861_z.jpg",
-   "label": "Thomas\nWentworth"
+  "BondStreet": {
+   "plaque": "10391",
+   "person": "Edward Lear",
+   "role": "artist",
+   "distance_m": 146,
+   "wikipedia": "https://en.wikipedia.org/wiki/Edward_Lear",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edwardlear.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Lear_green_plaque.jpg?width=640",
+   "label": "Edward Lear"
   },
-  "ClaphamSouth": {
-   "plaque": "112",
-   "person": "Jack Hobbs",
-   "role": "Knight Bachelor",
-   "distance_m": 181,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jack_Hobbs",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hobbs_in_Australia_in_1928_Version_2.jpg?width=640",
-   "plaque_photo": "https://farm5.staticflickr.com/4015/4499570928_2972835ef4_z.jpg",
-   "label": "Jack Hobbs"
+  "GreatPortlandStreet": {
+   "plaque": "41020",
+   "person": "Sidney Bechet",
+   "role": "saxophonist",
+   "distance_m": 180,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sidney_Bechet",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bechet.gif?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidney_Bechet_1897-1959_New_Orleans_Jazz_Pioneer_Saxophonist_&_Clarinetist_lived_here_1922.jpg?width=640",
+   "label": "Sidney\nBechet"
+  },
+  "WalthamstowCentral": {
+   "plaque": "57563",
+   "person": "Mark Watson",
+   "role": "comedian",
+   "distance_m": 186,
+   "wikipedia": "https://en.wikipedia.org/wiki/Mark_Watson",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Watson_Eleven_Book_Launch_(cropped).jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Watson_Comedian,_Author,_Solid_Gold_Legend_and_Not_a_Cult_Leader_Performed_Here_31st_March_2021.jpg?width=640",
+   "label": "Mark Watson"
+  },
+  "GoodgeStreet": {
+   "plaque": "57069",
+   "person": "Olaudah Equiano",
+   "role": "The African",
+   "distance_m": 187,
+   "wikipedia": "https://en.wikipedia.org/wiki/Olaudah_Equiano",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olaudah_Equiano_-_Project_Gutenberg_eText_15399.png?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Olaudah_Equiano_The_African_1745-1797_Abolitionist_lived_at_this_address_in_1788.jpg?width=640",
+   "label": "Olaudah\nEquiano"
   },
   "NottingHillGate": {
    "plaque": "4368",
@@ -94,45 +335,155 @@
    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballet_Rambert_blue_plaque.jpg?width=640",
    "label": "Marie\nRambert"
   },
-  "ChalkFarm": {
-   "plaque": "33135",
-   "person": "John Summerson",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 212,
-   "wikipedia": "https://en.wikipedia.org/wiki/John_Summerson",
-   "person_image": null,
-   "plaque_photo": "https://farm1.staticflickr.com/436/18978896283_76f672b986_z.jpg",
-   "label": "John\nSummerson"
+  "Highgate": {
+   "plaque": "1483",
+   "person": "Peter Sellers",
+   "role": "actor",
+   "distance_m": 211,
+   "wikipedia": "https://en.wikipedia.org/wiki/Peter_Sellers",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Sellers_at_home_in_Belgravia,_London,_1973.jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/49868275952_718585be33_z.jpg",
+   "label": "Peter\nSellers"
   },
-  "NewCrossGate": {
-   "plaque": "4398",
-   "person": "Barnes Wallis",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 219,
-   "wikipedia": "https://en.wikipedia.org/wiki/Barnes_Wallis",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Barnes_Wallis_(RNV).jpg?width=640",
-   "plaque_photo": "https://farm5.staticflickr.com/4107/5413305617_f8a9d5fc67_z.jpg",
-   "label": "Barnes\nWallis"
+  "EarlsCourt": {
+   "plaque": "634",
+   "person": "Ellen Terry",
+   "role": "actor",
+   "distance_m": 214,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ellen_Terry",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ellen_Terry_1892.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ELLEN_TERRY_1847-1928_ACTRESS_lived_here.jpg?width=640",
+   "label": "Ellen Terry"
   },
-  "Southgate": {
-   "plaque": "10479",
-   "person": "John Lawrence",
-   "role": "Knight Commander of the Order of the Bath",
+  "Pimlico": {
+   "plaque": "85441",
+   "person": "Laurence Olivier",
+   "role": "actor",
+   "distance_m": 214,
+   "wikipedia": "https://en.wikipedia.org/wiki/Laurence_Olivier",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurence_Olivier_-_1961_-_Boston.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/LAURENCE_OLIVIER_1907\u20131989_Actor_and_Director_lived_here_as_a_child.jpg?width=640",
+   "label": "Laurence\nOlivier"
+  },
+  "Hampstead": {
+   "plaque": "49",
+   "person": "Alastair Sim",
+   "role": "actor",
+   "distance_m": 215,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alastair_Sim",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alastair-sim-laird-in-geordie.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alastair_Sim_1900-1976_actor_lived_here_1953-1975.jpg?width=640",
+   "label": "Alastair\nSim"
+  },
+  "Blackfriars": {
+   "plaque": "41820",
+   "person": "William Shakespeare",
+   "role": "playwright",
+   "distance_m": 224,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/On_10th_March_1613_William_Shakespeare_purchased_lodgings_in_the_Blackfriars_Gatehouse_located_near_this_site.jpg?width=640",
+   "label": "William\nShakespeare"
+  },
+  "CrystalPalace": {
+   "plaque": "301",
+   "person": "Ira Aldridge",
+   "role": "Shakespearian actor",
    "distance_m": 227,
-   "wikipedia": "https://en.wikipedia.org/wiki/John_Lawrence,_1st_Baron_Lawrence",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Lawrence_by_Maull_and_Polybank.jpg?width=640",
-   "plaque_photo": null,
-   "label": "John\nLawrence"
+   "wikipedia": "https://en.wikipedia.org/wiki/Ira_Aldridge",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ira_AldridgebyNorthcote.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/IRA_ALDRIDGE_1807-1867_Shakespearian_Actor_'The_African_Roscius'_lived_here.jpg?width=640",
+   "label": "Ira\nAldridge"
   },
-  "RussellSquare": {
-   "plaque": "11587",
-   "person": "George Emlyn Williams",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 234,
-   "wikipedia": "https://en.wikipedia.org/wiki/Emlyn_Williams",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emlyn_Williams.jpg?width=640",
-   "plaque_photo": "https://farm9.staticflickr.com/8454/8032950779_f532a1081d_z.jpg",
-   "label": "George\nEmlyn\nWilliams"
+  "Embankment": {
+   "plaque": "600",
+   "person": "David Garrick",
+   "role": "actor",
+   "distance_m": 230,
+   "wikipedia": "https://en.wikipedia.org/wiki/David_Garrick",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Garrick_by_Thomas_Gainsborough.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Adelphi_LCC_stone_tablet.jpg?width=640",
+   "label": "David\nGarrick"
+  },
+  "KingsCrossStPancras": {
+   "plaque": "57260",
+   "person": "Lewis Allan Reed",
+   "role": "rock musician",
+   "distance_m": 237,
+   "wikipedia": "https://en.wikipedia.org/wiki/Lou_Reed",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lou_reed.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lou_Reed_Iggy_Pop_Mick_Rock_plaque_at_The_Scala_275_Pentonville_Road_London_N1_9NL.jpg?width=640",
+   "label": "Lewis Allan\nReed"
+  },
+  "GoldhawkRoad": {
+   "plaque": "94320",
+   "person": "Larry Grayson",
+   "role": null,
+   "distance_m": 247,
+   "wikipedia": "https://en.wikipedia.org/wiki/Larry_Grayson",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/'Shut_that_door',_Larry_Grayson_in_Nuneaton_-_geograph.org.uk_-_8136361_remix.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry_Grayson_plaque_Shepherd's_Bush_Empire_211_Shepherd's_Bush_Green_London_W12_8TT.jpg?width=640",
+   "label": "Larry\nGrayson"
+  },
+  "BelsizePark": {
+   "plaque": "701",
+   "person": "David Devant",
+   "role": "magician",
+   "distance_m": 259,
+   "wikipedia": "https://en.wikipedia.org/wiki/David_Devant",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Devant_magician.png?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Devant_1868-1941_Magician_lived_here_in_Flat_No.1.jpg?width=640",
+   "label": "David\nDevant"
+  },
+  "SouthKensington": {
+   "plaque": "574",
+   "person": "Nigel Playfair",
+   "role": "actor-manager",
+   "distance_m": 263,
+   "wikipedia": "https://en.wikipedia.org/wiki/Nigel_Playfair",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/5/50/Nigel_Playfair.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://farm8.staticflickr.com/7341/16430830175_9fbea93b3d_z.jpg",
+   "label": "Nigel\nPlayfair"
+  },
+  "BrentCross": {
+   "plaque": "115",
+   "person": "Harry Relph",
+   "role": "music hall comedian",
+   "distance_m": 264,
+   "wikipedia": "https://en.wikipedia.org/wiki/Little_Tich",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Tich,_1893.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Tich_(Harry_Relph)_1867-1928_music_hall_comedian_lived_and_died_here.jpg?width=640",
+   "label": "Harry Relph"
+  },
+  "Bermondsey": {
+   "plaque": "39829",
+   "person": "Paul McCartney",
+   "role": "composer",
+   "distance_m": 268,
+   "wikipedia": "https://en.wikipedia.org/wiki/Paul_McCartney",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_McCartney_black_and_white_2010.jpg?width=640",
+   "plaque_photo": null,
+   "label": "Paul\nMcCartney"
+  },
+  "MaidaVale": {
+   "plaque": "43798",
+   "person": "Alec Guinness",
+   "role": "Academy Award Winner",
+   "distance_m": 275,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alec_Guinness",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alec_Guinness_6_Allan_Warren.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Alec_Guinness_plaque.jpg?width=640",
+   "label": "Alec\nGuinness"
+  },
+  "GloucesterRoad": {
+   "plaque": "333",
+   "person": "Herbert Beerbohm Tree",
+   "role": "actor-manager",
+   "distance_m": 276,
+   "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Beerbohm_Tree",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beerbohm_Tree.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Herbert_Beerbohm_Tree_1853-1917_Actor-Manager_lived_here.jpg?width=640",
+   "label": "Herbert\nBeerbohm\nTree"
   },
   "HollandPark": {
    "plaque": "1178",
@@ -144,135 +495,315 @@
    "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dusty_Springfield_OBE_1939-1999_singer_lived_here_1968-1972.jpg?width=640",
    "label": "Dusty\nSpringfield"
   },
-  "LiverpoolStreet": {
-   "plaque": "4716",
-   "person": "Thomas Gresham",
-   "role": "Knight Bachelor",
+  "CanadaWater": {
+   "plaque": "1135",
+   "person": "Michael Caine",
+   "role": "film legend",
+   "distance_m": 286,
+   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Caine",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Caine_-_Viennale_2012_g.jpg?width=640",
+   "plaque_photo": "https://s0.geograph.org.uk/photos/49/73/497396_1f35d43e.jpg",
+   "label": "Michael\nCaine"
+  },
+  "Farringdon": {
+   "plaque": "8550",
+   "person": "Robert W. Paul",
+   "role": "cinema pioneer",
+   "distance_m": 288,
+   "wikipedia": "https://en.wikipedia.org/wiki/Robert_W._Paul",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_William_Paul.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_W._Paul_plaque.jpg?width=640",
+   "label": "Robert W.\nPaul"
+  },
+  "HydeParkCorner": {
+   "plaque": "1129",
+   "person": "Lillie Langtry",
+   "role": "actor",
    "distance_m": 292,
-   "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Gresham",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Gresham,_1544.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/In_a_house_on_this_site_lived_Sir_Thomas_Gresham_1519-1579.jpg?width=640",
-   "label": "Thomas\nGresham"
+   "wikipedia": "https://en.wikipedia.org/wiki/Lillie_Langtry",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lillie_langtry.JPG?width=640",
+   "plaque_photo": "https://farm3.staticflickr.com/2271/32990995945_9b82300605_z.jpg",
+   "label": "Lillie\nLangtry"
   },
-  "PiccadillyCircus": {
-   "plaque": "9168",
-   "person": "Frederick Stanley",
-   "role": "Knight Grand Cross of the Order of the Bath",
+  "CamdenTown": {
+   "plaque": "9236",
+   "person": "Humphrey Jennings",
+   "role": "documentary film maker",
    "distance_m": 293,
-   "wikipedia": "https://en.wikipedia.org/wiki/Frederick_Stanley,_16th_Earl_of_Derby",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lord_Stanley_of_Preston.jpg?width=640",
-   "plaque_photo": "https://farm8.staticflickr.com/7660/17154466266_0f99a034fe_z.jpg",
-   "label": "Frederick\nStanley"
+   "wikipedia": "https://en.wikipedia.org/wiki/Humphrey_Jennings",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Director_Humphrey_Jennings_stretches_to_touch_a_piece_of_sculpture_in_Poets%27_Corner_in_Westminster_Abbey%2C_as_he_suggests_a_shot_for_camera_operator_Chick_Fowle_of_the_Crown_Film_Unit_in_January_1941._D1861_%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "plaque_photo": "https://farm8.staticflickr.com/7448/8730850577_084fd93e05_z.jpg",
+   "label": "Humphrey\nJennings"
   },
-  "GreatPortlandStreet": {
-   "plaque": "32925",
-   "person": "Cedric Keith Simpson",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 295,
-   "wikipedia": "https://en.wikipedia.org/wiki/Keith_Simpson_(pathologist)",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedric_Keith_Simpson_CBE.JPG?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedric_Keith_Simpson_(City_of_Westminster).jpg?width=640",
-   "label": "Cedric\nKeith\nSimpson"
+  "ShepherdsBush": {
+   "plaque": "156",
+   "person": "Albert Chevalier",
+   "role": "music hall comedian",
+   "distance_m": 299,
+   "wikipedia": "https://en.wikipedia.org/wiki/Albert_Chevalier",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert-Chevalier.jpg?width=640",
+   "plaque_photo": "https://farm9.staticflickr.com/8702/17329526846_a551d1d5ee_z.jpg",
+   "label": "Albert\nChevalier"
   },
-  "HighamsPark": {
-   "plaque": "9660",
-   "person": "Vincent Crane Richmond",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 303,
-   "wikipedia": "https://en.wikipedia.org/wiki/Vincent_Crane_Richmond",
-   "person_image": null,
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lt._Col._Vincent_C._Richmond_O.B.E_(Waltham_Forest_Heritage).jpg?width=640",
-   "label": "Vincent\nCrane\nRichmond"
+  "HampsteadHeath": {
+   "plaque": "76511",
+   "person": "Monty Python",
+   "role": "film maker",
+   "distance_m": 300,
+   "wikipedia": "https://en.wikipedia.org/wiki/Monty_Python",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Monty_python_collage.jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/54543723451_9a24ce9c27_z.jpg",
+   "label": "Monty\nPython"
   },
-  "StPauls": {
-   "plaque": "8371",
-   "person": "Joanna Astley",
-   "role": "Dame",
+  "NineElms": {
+   "plaque": "83362",
+   "person": "Dus\u00e9 Mohamed Ali",
+   "role": "journalist",
    "distance_m": 304,
-   "wikipedia": null,
-   "person_image": null,
-   "plaque_photo": null,
-   "label": "Joanna\nAstley"
+   "wikipedia": "https://en.wikipedia.org/wiki/Dus\u00e9_Mohamed_Ali",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Duse_Mohamed.png?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/DUS\u00c9_MOHAMED_ALI_1866\u20131945_Journalist_and_Pan-Africanist_lived_in_Flat_55.jpg?width=640",
+   "label": "Dus\u00e9\nMohamed Ali"
   },
-  "GoodgeStreet": {
-   "plaque": "39174",
-   "person": "Dorothy Louise Thomas",
-   "role": "George Cross recipient",
-   "distance_m": 324,
-   "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Louise_Thomas",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/a/a7/Dorothy_Louise_Thomas.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/51755028249_1a038fdfbf_z.jpg",
-   "label": "Dorothy\nLouise\nThomas"
+  "CharingCross": {
+   "plaque": "40673",
+   "person": "John Maria Gatti ",
+   "role": "theatre owner",
+   "distance_m": 304,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Maria_Gatti",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Site_of_the_Adelphi_Theatre_Restaurant_owned_by_the_Swiss-Italian_Gatti_family.jpg/960px-Site_of_the_Adelphi_Theatre_Restaurant_owned_by_the_Swiss-Italian_Gatti_family.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "plaque_photo": "https://farm2.staticflickr.com/1677/23623631519_3a964ff3dc_z.jpg",
+   "label": "John Maria\nGatti"
   },
-  "CuttySarkForMaritimeGreenwich": {
-   "plaque": "11749",
-   "person": "James Stanhope",
-   "role": "Distinguished Service Order recipient",
-   "distance_m": 350,
-   "wikipedia": "https://en.wikipedia.org/wiki/James_Stanhope,_7th_Earl_Stanhope",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanhope7.JPG?width=640",
-   "plaque_photo": "https://farm9.staticflickr.com/8193/8145696595_1a9f304631_z.jpg",
-   "label": "James\nStanhope"
+  "MarbleArch": {
+   "plaque": "59809",
+   "person": "Lily Elsie",
+   "role": null,
+   "distance_m": 306,
+   "wikipedia": "https://en.wikipedia.org/wiki/Lily_Elsie",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lily_Elsie_(Mrs_Bullough)_by_Sir_James_Jebusa_Shannon.jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/53509279796_ae47827ebe_z.jpg",
+   "label": "Lily Elsie"
   },
-  "Arsenal": {
-   "plaque": "4954",
-   "person": "Michael Sobell",
-   "role": "Knight Bachelor",
-   "distance_m": 356,
-   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Sobell",
-   "person_image": null,
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Michael_Sobell_1892-1993_Recognising_his_contribution_towards_this_Centre_for_the_local_community.jpg?width=640",
-   "label": "Michael\nSobell"
+  "Angel": {
+   "plaque": "54869",
+   "person": "Derek Jarman",
+   "role": "film director",
+   "distance_m": 311,
+   "wikipedia": "https://en.wikipedia.org/wiki/Derek_Jarman",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jarman.jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/51789028657_82c0727113_z.jpg",
+   "label": "Derek\nJarman"
   },
-  "TottenhamCourtRoad": {
-   "plaque": "1098",
-   "person": "Jessie Matthews",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 360,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jessie_Matthews",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/There_Goes_the_Bride_(1932_film)_03.png?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessie_Matthews_OBE_1907-1981_musical_comedy_star_of_stage_and_films_was_born_in_Berwick_Street.JPG?width=640",
-   "label": "Jessie\nMatthews"
+  "Waterloo": {
+   "plaque": "49085",
+   "person": "Mona Inglesby",
+   "role": "prima ballerina",
+   "distance_m": 323,
+   "wikipedia": "https://en.wikipedia.org/wiki/Mona_Inglesby",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Inglesby_as_Giselle_43.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Open_Plaques_plaqueid=49085.jpg?width=640",
+   "label": "Mona\nInglesby"
   },
   "SloaneSquare": {
-   "plaque": "120",
-   "person": "John Jellicoe",
-   "role": "Sea Gallantry Medal recipient",
-   "distance_m": 366,
-   "wikipedia": "https://en.wikipedia.org/wiki/John_Jellicoe,_1st_Earl_Jellicoe",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Jellicoe_Admiral_of_the_fleet.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Admiral_of_the_Fleet_EARL_JELLICOE_O.M._1859-1935_lived_here.JPG?width=640",
-   "label": "John\nJellicoe"
+   "plaque": "9012",
+   "person": "No\u00ebl Coward",
+   "role": "songwriter",
+   "distance_m": 324,
+   "wikipedia": "https://en.wikipedia.org/wiki/No\u00ebl_Coward",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Noel_Coward_Allan_warren.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_No\u00ebl_Coward_author_composer_and_actor_lived_here_1930-1956.jpg?width=640",
+   "label": "No\u00ebl Coward"
   },
-  "StJamessPark": {
-   "plaque": "9216",
-   "person": "Arthur Sullivan",
-   "role": "Victoria Cross recipient",
-   "distance_m": 368,
-   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Sullivan_(Australian_soldier)",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthursullivan.JPG?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Sullivan_memorial_at_Wellington_Barracks.JPG?width=640",
-   "label": "Arthur\nSullivan"
+  "BowRoad": {
+   "plaque": "7444",
+   "person": "Charles Coborn",
+   "role": "music hall singer",
+   "distance_m": 326,
+   "wikipedia": "https://en.wikipedia.org/wiki/Charles_Coborn",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/1892_Charles_Coborn.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Coborn_DSCN3428.jpg?width=640",
+   "label": "Charles\nCoborn"
   },
-  "Holborn": {
-   "plaque": "53073",
-   "person": "Joseph Rotblat",
-   "role": "Knight Commander of The Most Distinguished Order of Saint Michael and Saint George",
-   "distance_m": 374,
-   "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Rotblat",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Josef_Rotblat_ID_badge.png?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Joseph_Rotblat_plaque_-_65_Great_Russell_Street_Holborn_London_WC1B_3BL.jpg?width=640",
-   "label": "Joseph\nRotblat"
+  "Westminster": {
+   "plaque": "2044",
+   "person": "Ignatius Sancho",
+   "role": "writer",
+   "distance_m": 329,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ignatius_Sancho",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignatius_Sancho,_1768.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignatius_Sancho_DSCN1761.jpg?width=640",
+   "label": "Ignatius\nSancho"
   },
-  "GreenPark": {
-   "plaque": "2001",
-   "person": "Wendy Richard",
-   "role": "Member of the Most Excellent Order of the British Empire",
-   "distance_m": 384,
-   "wikipedia": "https://en.wikipedia.org/wiki/Wendy_Richard",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Wendy_Richard%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm3.staticflickr.com/2691/4372113045_29e578f8bc_z.jpg",
-   "label": "Wendy\nRichard"
+  "ElversonRoad": {
+   "plaque": "9724",
+   "person": "Cecil Hepworth",
+   "role": "film pioneer",
+   "distance_m": 333,
+   "wikipedia": "https://en.wikipedia.org/wiki/Cecil_Hepworth",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cecil_M._Hepworth_1915.jpg?width=640",
+   "plaque_photo": null,
+   "label": "Cecil\nHepworth"
+  },
+  "LambethNorth": {
+   "plaque": "9721",
+   "person": "Philip Ben Greet",
+   "role": "actor-manager",
+   "distance_m": 341,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ben_Greet",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Greet_as_Boomblehardt.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SIR_PHILIP_BEN_GREET_1857-1936_Actor-manager_lived_here_1920-1936.jpg?width=640",
+   "label": "Philip Ben\nGreet"
+  },
+  "Kennington": {
+   "plaque": "3478",
+   "person": "Charlie Chaplin",
+   "role": "comic genius",
+   "distance_m": 342,
+   "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Tramp_Essanay.jpg?width=640",
+   "plaque_photo": "https://farm8.staticflickr.com/7141/6549728721_4a2561145e_z.jpg",
+   "label": "Charlie\nChaplin"
+  },
+  "KilburnHighRoad": {
+   "plaque": "53456",
+   "person": "William Friese-Greene",
+   "role": "cinematograph pioneer",
+   "distance_m": 349,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Friese-Greene",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Williamfriesegreen.jpg?width=640",
+   "plaque_photo": null,
+   "label": "William\nFriese-\nGreene"
+  },
+  "LancasterGate": {
+   "plaque": "374",
+   "person": "Tommy Handley",
+   "role": "radio comedian",
+   "distance_m": 354,
+   "wikipedia": "https://en.wikipedia.org/wiki/Tommy_Handley",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Thomas_Reginald_%27Tommy%27_Handley_-_BBC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/TOMMY_HANDLEY_1892-1949_Radio_Comedian_lived_here.jpg?width=640",
+   "label": "Tommy\nHandley"
+  },
+  "Temple": {
+   "plaque": "459",
+   "person": "Ivor Novello",
+   "role": "composer",
+   "distance_m": 362,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ivor_Novello",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivor_Novello.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivor_Novello_Blue_Plaque_-_11_Aldwych.JPG?width=640",
+   "label": "Ivor\nNovello"
+  },
+  "WoodsidePark": {
+   "plaque": "1897",
+   "person": "Spike Milligan",
+   "role": "author",
+   "distance_m": 376,
+   "wikipedia": "https://en.wikipedia.org/wiki/Spike_Milligan",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/31/Spike_Milligan_1990.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://farm6.staticflickr.com/5216/5479976889_b70eda27db_z.jpg",
+   "label": "Spike\nMilligan"
+  },
+  "ShoreditchHighStreet": {
+   "plaque": "65",
+   "person": "Bud Flanagan",
+   "role": "comedian",
+   "distance_m": 389,
+   "wikipedia": "https://en.wikipedia.org/wiki/Bud_Flanagan",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/4/46/Bud-flanagan.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bud_Flanagan_1896-1968_Comedian_and_Leader_of_the_Crazy_Gang_born_here.jpg?width=640",
+   "label": "Bud\nFlanagan"
+  },
+  "LeytonstoneHighRoad": {
+   "plaque": "4250",
+   "person": "Alfred Hitchcock",
+   "role": "film director",
+   "distance_m": 392,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hitchcock,_Alfred_02.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Joseph_Hitchcock_(Waltham_Forest_Heritage).jpg?width=640",
+   "label": "Alfred\nHitchcock"
+  },
+  "WestbournePark": {
+   "plaque": "10990",
+   "person": "Joe Strummer",
+   "role": "musician",
+   "distance_m": 395,
+   "wikipedia": "https://en.wikipedia.org/wiki/Joe_Strummer",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/11scenestrummer09.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Strummer_memorial_plaque_in_London.jpg?width=640",
+   "label": "Joe\nStrummer"
+  },
+  "Stockwell": {
+   "plaque": "321",
+   "person": "Lilian Baylis",
+   "role": "manager of the Old Vic theatre",
+   "distance_m": 401,
+   "wikipedia": "https://en.wikipedia.org/wiki/Lilian_Baylis",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian_Baylis.jpg?width=640",
+   "plaque_photo": "https://farm1.staticflickr.com/403/19444913293_b9e1814614_z.jpg",
+   "label": "Lilian\nBaylis"
+  },
+  "GoldersGreen": {
+   "plaque": "39757",
+   "person": "Marie Lloyd",
+   "role": "music hall artiste",
+   "distance_m": 411,
+   "wikipedia": "https://en.wikipedia.org/wiki/Marie_Lloyd",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Lloyd_by_Langfier_Ltd.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Lloyd_(1870-1922)_music_hall_artiste_lived_here.jpg?width=640",
+   "label": "Marie Lloyd"
+  },
+  "HighburyIslington": {
+   "plaque": "450",
+   "person": "Samuel Phelps",
+   "role": "tragedian",
+   "distance_m": 414,
+   "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Phelps",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel_Phelps.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel_Phelps_1804-1878_tragedian_lived_here_(LCC_plaque).jpg?width=640",
+   "label": "Samuel\nPhelps"
+  },
+  "Wimbledon": {
+   "plaque": "42042",
+   "person": "Jon Pertwee",
+   "role": "actor",
+   "distance_m": 414,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jon_Pertwee",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jon_Pertwee.jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/55045532332_3e1942a5d9_z.jpg",
+   "label": "Jon Pertwee"
+  },
+  "TufnellPark": {
+   "plaque": "43799",
+   "person": "Roger Lloyd Pack",
+   "role": "actor",
+   "distance_m": 415,
+   "wikipedia": "https://en.wikipedia.org/wiki/Roger_Lloyd-Pack",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Roger_Lloyd-Pack_in_2011.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Lloyd_Pack_1944-2014_Actor_lived_here_1987-2014.jpg?width=640",
+   "label": "Roger Lloyd\nPack"
+  },
+  "ChalkFarm": {
+   "plaque": "619",
+   "person": "Jos\u00e9 Rizal",
+   "role": "writer",
+   "distance_m": 425,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jos\u00e9_Rizal",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jose_rizal_01.jpg?width=640",
+   "plaque_photo": "https://farm2.staticflickr.com/1930/44872849834_77f61e5ec1_z.jpg",
+   "label": "Jos\u00e9 Rizal"
+  },
+  "ClaphamSouth": {
+   "plaque": "492",
+   "person": "Gus Elen",
+   "role": "music hall comedian",
+   "distance_m": 437,
+   "wikipedia": "https://en.wikipedia.org/wiki/Gus_Elen",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gus_Elen_1900.jpg?width=640",
+   "plaque_photo": "https://farm1.staticflickr.com/592/23368738066_d06e570ec8_z.jpg",
+   "label": "Gus Elen"
   },
   "FulhamBroadway": {
    "plaque": "9886",
@@ -294,206 +825,536 @@
    "plaque_photo": null,
    "label": "Bobby Moore"
   },
-  "Leytonstone": {
-   "plaque": "43801",
-   "person": "David Bailey",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 446,
-   "wikipedia": "https://en.wikipedia.org/wiki/David_Bailey",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Bailey_at_East_End_exhibition_opening.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Bailey_(Waltham_Forest_Heritage).jpg?width=640",
-   "label": "David\nBailey"
+  "Victoria": {
+   "plaque": "220",
+   "person": "Edith Evans",
+   "role": "actor",
+   "distance_m": 444,
+   "wikipedia": "https://en.wikipedia.org/wiki/Edith_Evans",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Edith_Evans_Allan_Warren.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_EDITH_EVANS_1888-1976_Actress_lived_here.JPG?width=640",
+   "label": "Edith Evans"
   },
-  "EalingBroadway": {
-   "plaque": "10009",
-   "person": "Mervyn Mansell",
-   "role": "Member of the Most Excellent Order of the British Empire",
-   "distance_m": 456,
-   "wikipedia": null,
-   "person_image": null,
-   "plaque_photo": "https://farm2.staticflickr.com/1744/41822865885_3aa8d78a37_z.jpg",
-   "label": "Mervyn\nMansell"
+  "OldStreet": {
+   "plaque": "57382",
+   "person": "Andrew Weatherall",
+   "role": "disc jockey",
+   "distance_m": 445,
+   "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Weatherall",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Weatherall.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy_Weatherall_plaque_graffiti.jpg?width=640",
+   "label": "Andrew\nWeatherall"
   },
-  "ShoreditchHighStreet": {
-   "plaque": "1757",
-   "person": "Miriam Moses",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 464,
-   "wikipedia": null,
-   "person_image": null,
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Miriam_Moses_OBE_JP_(Stepney).jpg?width=640",
-   "label": "Miriam\nMoses"
-  },
-  "BondStreet": {
-   "plaque": "49578",
-   "person": "Thomas Riversdale Colyer-Fergusson",
-   "role": "Victoria Cross recipient",
-   "distance_m": 470,
-   "wikipedia": "https://en.wikipedia.org/wiki/Riversdale_Colyer-Fergusson",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Thomas_Riversdale_Colyer-Fergusson_VC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Captain_Thomas_Riversdale_Colyer-Fergusson_plaque.jpg?width=640",
-   "label": "Thomas\nRiversdale\nColyer-\nFergusson"
-  },
-  "Queensbury": {
-   "plaque": "10847",
-   "person": "Jet Harris",
-   "role": "Member of the Most Excellent Order of the British Empire",
-   "distance_m": 487,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jet_Harris",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Jet_Harris_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jet_Harris_MBE_plaque.jpg?width=640",
-   "label": "Jet Harris"
-  },
-  "MaidaVale": {
-   "plaque": "3085",
-   "person": "Arthur Fleischmann",
-   "role": "Knight Grand Cross of the First Class",
-   "distance_m": 494,
-   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Fleischmann",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fleischmann_\"I_Wish\"_(1946).jpg?width=640",
-   "plaque_photo": "https://farm5.staticflickr.com/4133/5026644262_5a9a4fbe28_z.jpg",
-   "label": "Arthur\nFleischmann"
-  },
-  "Homerton": {
-   "plaque": "40333",
-   "person": "Maria Dickin",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 503,
-   "wikipedia": "https://en.wikipedia.org/wiki/Maria_Dickin",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/a/aa/Maria_Dickin_1950.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm1.staticflickr.com/697/21906627463_73968f0015_z.jpg",
-   "label": "Maria\nDickin"
-  },
-  "LeytonMidlandRoad": {
-   "plaque": "9642",
-   "person": "John Travers Cornwell",
-   "role": "Victoria Cross recipient",
-   "distance_m": 532,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jack_Cornwell",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Travers_Cornwell,_Boy_1st_class_(1900-1916),_by_Ambrose_McEvoy.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack_Cornwell_(Waltham_Forest_Heritage).jpg?width=640",
-   "label": "John\nTravers\nCornwell"
-  },
-  "KensingtonOlympia": {
-   "plaque": "5184",
-   "person": "Frankie Howerd",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 620,
-   "wikipedia": "https://en.wikipedia.org/wiki/Frankie_Howerd",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankie_Howerd_Allan_Warren.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankie_Howerd_plaque.jpg?width=640",
-   "label": "Frankie\nHowerd"
-  },
-  "WarwickAvenue": {
-   "plaque": "3792",
-   "person": "Philip Jones",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 640,
-   "wikipedia": "https://en.wikipedia.org/wiki/Philip_Jones_(musician)",
-   "person_image": null,
-   "plaque_photo": "https://farm66.staticflickr.com/65535/54884707218_07c41e36af_z.jpg",
-   "label": "Philip\nJones"
-  },
-  "SouthKensington": {
-   "plaque": "63862",
-   "person": "Anthony Smith (rescuer)",
-   "role": "George Cross recipient",
-   "distance_m": 813,
-   "wikipedia": "https://en.wikipedia.org/wiki/Anthony_Smith_(rescuer)",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Cross.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony_Smith_GC_and_Albert_Littlejohn_B.E.M._memorial_250_Kings_Road_Chelsea_London_SW3_5UE.jpg?width=640",
-   "label": "Anthony\nSmith\n(rescuer)"
-  },
-  "Highgate": {
-   "plaque": "53721",
-   "person": "Harold Wilson",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 831,
-   "wikipedia": "https://en.wikipedia.org/wiki/Harold_Wilson",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold_Wilson_(cropped).jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbara_Castle_1910-2002_Highgate_Pink_Plaque_Project.jpg?width=640",
-   "label": "Harold\nWilson"
-  },
-  "Monument": {
-   "plaque": "5294",
-   "person": "Ralph Douglas Binney",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 229,
-   "wikipedia": null,
-   "person_image": null,
-   "plaque_photo": "https://farm1.staticflickr.com/528/31795825711_ea126bf8a3_z.jpg",
-   "label": "Ralph\nDouglas\nBinney"
-  },
-  "WhiteCity": {
-   "plaque": "5928",
-   "person": "Jimmy Edwards",
-   "role": "Distinguished Flying Cross recipient",
-   "distance_m": 244,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Edwards",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jimmy_Edwards_at_CHRIS_SHAW's_Book_Launch.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jimmy_Edwards_plaque.jpg?width=640",
-   "label": "Jimmy\nEdwards"
-  },
-  "KingsCrossStPancras": {
-   "plaque": "42359",
-   "person": "Rowland Hill",
-   "role": "Knight Commander of the Order of the Bath",
-   "distance_m": 528,
-   "wikipedia": "https://en.wikipedia.org/wiki/Rowland_Hill",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rowland_Hill_photo_crop.jpg?width=640",
-   "plaque_photo": "https://farm1.staticflickr.com/660/32089489962_04ec5753b0_z.jpg",
-   "label": "Rowland\nHill"
-  },
-  "RegentsPark": {
-   "plaque": "5936",
-   "person": "Arthur Askey",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 578,
-   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Askey",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/3e/Arthur_Askey.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": null,
-   "label": "Arthur\nAskey"
+  "Clapton": {
+   "plaque": "54714",
+   "person": "Harold Pinter",
+   "role": "playwright",
+   "distance_m": 455,
+   "wikipedia": "https://en.wikipedia.org/wiki/Harold_Pinter",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold-pinter-atp.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold_Pinter_CH_CBE_1930-2008_plaque_(Clapton_Pond_Neighbourhood_Action_Group).jpg?width=640",
+   "label": "Harold\nPinter"
   },
   "Knightsbridge": {
-   "plaque": "53831",
-   "person": "Jeremy Lloyd",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 628,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Lloyd",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/3b/Jeremy_Lloyd.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/50005495262_30f77f3cc4_z.jpg",
-   "label": "Jeremy\nLloyd"
+   "plaque": "7441",
+   "person": "Jane Austen",
+   "role": "novelist",
+   "distance_m": 455,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/CassandraAusten-JaneAusten(c.1810)_hires.jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/49709860532_c9dda2d177_z.jpg",
+   "label": "Jane Austen"
   },
-  "HighStreetKensington": {
-   "plaque": "50780",
-   "person": "William Beveridge",
-   "role": "Knight Commander of the Order of the Bath",
-   "distance_m": 633,
-   "wikipedia": "https://en.wikipedia.org/wiki/William_Beveridge",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Beveridge_D_17134.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SIR_WILLIAM_BEVERIDGE_1879-1963_Architect_of_the_Welfare_State_lived_here_1914-1921.jpg?width=640",
-   "label": "William\nBeveridge"
+  "Oval": {
+   "plaque": "3482",
+   "person": "Max Wall",
+   "role": "entertainer",
+   "distance_m": 458,
+   "wikipedia": "https://en.wikipedia.org/wiki/Max_Wall",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/9/91/Comic_%26_actor_Max_Wall.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Wall_entertainer_1908-1990_was_born_here.jpg?width=640",
+   "label": "Max Wall"
   },
-  "LeytonstoneHighRoad": {
-   "plaque": "41101",
-   "person": "Thomas Fowell Buxton",
-   "role": "Knight Grand Cross Order of St Michael and St George",
-   "distance_m": 948,
-   "wikipedia": "https://en.wikipedia.org/wiki/Sir_Fowell_Buxton,_3rd_Baronet",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/ThomasFowellBuxton.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Fowell_Buxton_and_Edward_North_Buxton_(Borough_of_Leyton_Ratepayers_Association).jpg?width=640",
-   "label": "Thomas\nFowell\nBuxton"
+  "ClaphamCommon": {
+   "plaque": "8450",
+   "person": "Marie Kendall",
+   "role": "music hall artiste",
+   "distance_m": 464,
+   "wikipedia": "https://en.wikipedia.org/wiki/Marie_Kendall",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Miss_Marie_Kendall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_kendall%27s_plaque_2011.jpg?width=640",
+   "label": "Marie\nKendall"
+  },
+  "KensingtonOlympia": {
+   "plaque": "1643",
+   "person": "Michael Powell",
+   "role": "film director",
+   "distance_m": 465,
+   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Powell",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/0/0e/MichaelPowell.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://farm3.staticflickr.com/2686/4313974564_cd691c0533_z.jpg",
+   "label": "Michael\nPowell"
+  },
+  "HighamsPark": {
+   "plaque": "11888",
+   "person": "John Dankworth",
+   "role": "Commander of the Most Excellent Order of the British Empire",
+   "distance_m": 471,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Dankworth",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John-dankworth-buxton-opera-house.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_John_Dankworth_CBE_(Waltham_Forest_Heritage).jpg?width=640",
+   "label": "John\nDankworth"
+  },
+  "Leytonstone": {
+   "plaque": "9664",
+   "person": "Fanny Cradock",
+   "role": "TV cookery expert",
+   "distance_m": 480,
+   "wikipedia": "https://en.wikipedia.org/wiki/Fanny_Cradock",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fanny_Cradock_Allan_Warren.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fanny_Craddock_(Waltham_Forest_Heritage).jpg?width=640",
+   "label": "Fanny\nCradock"
+  },
+  "Haggerston": {
+   "plaque": "51048",
+   "person": "Herbert Campbell",
+   "role": "comedian",
+   "distance_m": 488,
+   "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Campbell",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbell_and_Nicholls_1888.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Herbert_Campbell_(1844-1904)_comedian_lived_here.jpg?width=640",
+   "label": "Herbert\nCampbell"
+  },
+  "PutneyBridge": {
+   "plaque": "1859",
+   "person": "Fred Russell",
+   "role": "father of modern ventriloquism",
+   "distance_m": 489,
+   "wikipedia": "https://en.wikipedia.org/wiki/Fred_Russell_(ventriloquist)",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/FredRussellBluePlaque.jpg?width=640",
+   "plaque_photo": "https://farm6.staticflickr.com/5601/15264391409_0efe23403c_z.jpg",
+   "label": "Fred\nRussell"
+  },
+  "TurnhamGreen": {
+   "plaque": "76382",
+   "person": "Michael Flanders",
+   "role": "songwriter",
+   "distance_m": 493,
+   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Flanders",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Flanders_and_Donald_Swann_1966.JPG?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Flanders_OBE_1922_-_1975_Actor,_Songwriter,_Performer,_Broadcaster_Lived_here_1971_-_1975.jpg?width=640",
+   "label": "Michael\nFlanders"
+  },
+  "PeckhamRye": {
+   "plaque": "210",
+   "person": "Alan Cobham",
+   "role": "aviator",
+   "distance_m": 505,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alan_Cobham",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Cobham_(Bain_Collection).jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_ALAN_COBHAM_1894-1973_Aviator_was_born_here.jpg?width=640",
+   "label": "Alan Cobham"
+  },
+  "Hoxton": {
+   "plaque": "8593",
+   "person": "Ben Jonson",
+   "role": "duelist",
+   "distance_m": 513,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ben_Jonson",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Jonson_by_Abraham_van_Blyenberch.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Site_of_Pimlico_Hostelry_and_Pleasure_Gardens_London_N1.jpg?width=640",
+   "label": "Ben Jonson"
+  },
+  "Limehouse": {
+   "plaque": "8318",
+   "person": "Victor McLaglen",
+   "role": "Oscar winner",
+   "distance_m": 517,
+   "wikipedia": "https://en.wikipedia.org/wiki/Victor_McLaglen",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor_McLaglen_in_Sea_Devils_trailer.jpg?width=640",
+   "plaque_photo": "https://farm4.staticflickr.com/3761/9426235937_7e1ec984e0_z.jpg",
+   "label": "Victor\nMcLaglen"
+  },
+  "EalingCommon": {
+   "plaque": "1842",
+   "person": "Sid James",
+   "role": "comic actor",
+   "distance_m": 522,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sid_James",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Sid_James_B%26W.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://farm3.staticflickr.com/2627/3877518936_ea33422d09_z.jpg",
+   "label": "Sid James"
+  },
+  "StJamessPark": {
+   "plaque": "3069",
+   "person": "Michael Balcon",
+   "role": "film producer",
+   "distance_m": 543,
+   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Balcon",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Becky_Sharp_%281935%29_8_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://farm1.staticflickr.com/914/42503500765_cda1ab6200_z.jpg",
+   "label": "Michael\nBalcon"
+  },
+  "ChiswickPark": {
+   "plaque": "8222",
+   "person": "Patrick Hamilton",
+   "role": "playwright",
+   "distance_m": 548,
+   "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Hamilton_(writer)",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Patrick_Hamilton_%28writer%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://farm6.staticflickr.com/5764/21005569058_b86f49deeb_z.jpg",
+   "label": "Patrick\nHamilton"
+  },
+  "ActonTown": {
+   "plaque": "10007",
+   "person": "Arthur Haynes",
+   "role": "comedian",
+   "distance_m": 562,
+   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Haynes",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/4/49/Arthur_Haynes.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/49675917663_7708e1b9c8_z.jpg",
+   "label": "Arthur\nHaynes"
+  },
+  "Canonbury": {
+   "plaque": "490",
+   "person": "George Leybourne",
+   "role": "music hall comedian",
+   "distance_m": 580,
+   "wikipedia": "https://en.wikipedia.org/wiki/George_Leybourne",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/92/GeorgeLeybourne1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Leybourne_Blue_Plaque.jpg?width=640",
+   "label": "George\nLeybourne"
+  },
+  "WoodStreet": {
+   "plaque": "9819",
+   "person": "Ian Dury",
+   "role": "musician",
+   "distance_m": 582,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ian_Dury",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ian_Dury_1.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Blake_Ian_Drury_Peter_Greenaway_Ken_Russell_(Waltham_Forest_Heritage).jpg?width=640",
+   "label": "Ian Dury"
+  },
+  "DenmarkHill": {
+   "plaque": "39270",
+   "person": "Fred Karno",
+   "role": "acrobat",
+   "distance_m": 589,
+   "wikipedia": "https://en.wikipedia.org/wiki/Fred_Karno",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fredkarno.jpg?width=640",
+   "plaque_photo": null,
+   "label": "Fred Karno"
+  },
+  "QueensPark": {
+   "plaque": "7508",
+   "person": "Norman Wisdom",
+   "role": "comedian",
+   "distance_m": 596,
+   "wikipedia": "https://en.wikipedia.org/wiki/Norman_Wisdom",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Norman_Wisdom_Peel_IoM_2005_-CCR27366-.jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/50038660117_3917d9da38_z.jpg",
+   "label": "Norman\nWisdom"
+  },
+  "LondonFields": {
+   "plaque": "8599",
+   "person": "Nelson Lee",
+   "role": "actor",
+   "distance_m": 621,
+   "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Lee",
+   "person_image": null,
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson_Lee_Actor,_theatre_manager_&_pantomime_writer_Lived_here_1851-1872.jpg?width=640",
+   "label": "Nelson Lee"
+  },
+  "TootingBroadway": {
+   "plaque": "501",
+   "person": "Harry Lauder",
+   "role": "music hall artiste",
+   "distance_m": 644,
+   "wikipedia": "https://en.wikipedia.org/wiki/Harry_Lauder",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry_Lauder_001.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SIR_HARRY_LAUDER_1870-1950_Music_Hall_Artiste_lived_here_1903-1911.jpg?width=640",
+   "label": "Harry\nLauder"
+  },
+  "Balham": {
+   "plaque": "49674",
+   "person": "Margaret Rutherford",
+   "role": "actor",
+   "distance_m": 718,
+   "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Rutherford",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dame_Margaret_Rutherford_1960_publicity_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": null,
+   "label": "Margaret\nRutherford"
+  },
+  "WestFinchley": {
+   "plaque": "54484",
+   "person": "Joseph Grimaldi",
+   "role": "clown",
+   "distance_m": 727,
+   "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Grimaldi",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Grimaldi.jpg?width=640",
+   "plaque_photo": null,
+   "label": "Joseph\nGrimaldi"
+  },
+  "ClaphamJunction": {
+   "plaque": "81184",
+   "person": "Elsa Lanchester",
+   "role": null,
+   "distance_m": 729,
+   "wikipedia": "https://en.wikipedia.org/wiki/Elsa_Lanchester",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/BrideofFrankenstein13B.jpg?width=640",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/55151495543_1a2e7a2a63_z.jpg",
+   "label": "Elsa\nLanchester"
+  },
+  "WandsworthRoad": {
+   "plaque": "39456",
+   "person": "Dorothy Dene",
+   "role": "artist's model",
+   "distance_m": 790,
+   "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Dene",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dorothy_Dene_1880s.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/DOROTHY_DENE_1859_-_1899_ARTIST%27S_MODEL_AND_STAGE_ACTRESS_LIVED_HERE_1881_-_1887.jpg?width=640",
+   "label": "Dorothy\nDene"
+  },
+  "Archway": {
+   "plaque": "9240",
+   "person": "Andrew Marvell",
+   "role": "Member of Parliament",
+   "distance_m": 820,
+   "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Marvell",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Marvell.jpg?width=640",
+   "plaque_photo": "https://farm8.staticflickr.com/7231/7335730154_a2bee2ecd1_z.jpg",
+   "label": "Andrew\nMarvell"
+  },
+  "Gunnersbury": {
+   "plaque": "43948",
+   "person": "Donald Pleasence",
+   "role": "actor",
+   "distance_m": 840,
+   "wikipedia": "https://en.wikipedia.org/wiki/Donald_Pleasence",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Donald_Pleasence_Allan_Warren_edit.jpg?width=640",
+   "plaque_photo": "https://farm1.staticflickr.com/907/39992257910_125eea95ed_z.jpg",
+   "label": "Donald\nPleasence"
+  },
+  "WembleyPark": {
+   "plaque": "421",
+   "person": "Arthur Lucan",
+   "role": "entertainer",
+   "distance_m": 844,
+   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Lucan",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/b/bd/Arthur-lucan.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ARTHUR_LUCAN_(ARTHUR_TOWLE)_1887-1954_Entertainer_and_creator_of_Old_Mother_Riley_lived_here.jpg?width=640",
+   "label": "Arthur\nLucan"
+  },
+  "HendonCentral": {
+   "plaque": "9731",
+   "person": "Birt Acres",
+   "role": "film pioneer",
+   "distance_m": 907,
+   "wikipedia": "https://en.wikipedia.org/wiki/Birt_Acres",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Birt_Acres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": null,
+   "label": "Birt Acres"
+  },
+  "RavenscourtPark": {
+   "plaque": "10016",
+   "person": "Edouard Espinosa",
+   "role": "founder of the BBO",
+   "distance_m": 910,
+   "wikipedia": "https://en.wikipedia.org/wiki/Edouard_Espinosa",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/East_Sheen_Cemetery%2C_Espinosa_memorials.jpg/960px-East_Sheen_Cemetery%2C_Espinosa_memorials.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/49716474258_c59e473cb1_z.jpg",
+   "label": "Edouard\nEspinosa"
+  },
+  "BlackhorseRoad": {
+   "plaque": "10440",
+   "person": "Alan King",
+   "role": "British Army or Royal Marines Sergeant",
+   "distance_m": 927,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alan_King",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Alan_king_1966.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": null,
+   "label": "Alan King"
+  },
+  "CrouchHill": {
+   "plaque": "9576",
+   "person": "Lilian Harvey",
+   "role": "actor",
+   "distance_m": 961,
+   "wikipedia": "https://en.wikipedia.org/wiki/Lilian_Harvey",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian_Harvey_Argentinean_Magazine_AD.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian_Harvey_1906-1968_Actress_born_here.jpg?width=640",
+   "label": "Lilian\nHarvey"
+  },
+  "WhiteCity": {
+   "plaque": "5970",
+   "person": "Ernie Wise",
+   "role": "comedian",
+   "distance_m": 180,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ernie_Wise",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Ernie_Wise_1960.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernie_Wise_plaque.jpg?width=640",
+   "label": "Ernie Wise"
+  },
+  "WestBrompton": {
+   "plaque": "42207",
+   "person": "Rita Ora",
+   "role": "popular singer",
+   "distance_m": 283,
+   "wikipedia": "https://en.wikipedia.org/wiki/Rita_Ora",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rita_Ora_2012.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rita_Ora_singer_and_actress_fled_the_war_in_Kosovo_and_studied_here_after_arriving_in_the_UK_in_1991.jpg?width=640",
+   "label": "Rita Ora"
+  },
+  "WestKensington": {
+   "plaque": "10313",
+   "person": "John Le Mesurier",
+   "role": "BAFTA Award recipient",
+   "distance_m": 373,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Le_Mesurier",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e3/John_Le_Mesurier.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Le_Mesurier_-_Barons_Keep_Gliddon_Road_Barons_Court_London_W14_9AT.jpg?width=640",
+   "label": "John Le\nMesurier"
+  },
+  "FinchleyRoadFrognal": {
+   "plaque": "7436",
+   "person": "Gracie Fields",
+   "role": "singer",
+   "distance_m": 520,
+   "wikipedia": "https://en.wikipedia.org/wiki/Gracie_Fields",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Gracie_Fields_Allan_Warren.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Gracie_Fields_plaque.jpg?width=640",
+   "label": "Gracie\nFields"
+  },
+  "Euston": {
+   "plaque": "41762",
+   "person": "Alison Steadman",
+   "role": "actor",
+   "distance_m": 527,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alison_Steadman",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/You'll_Have_Had_Your_Tea_-_Alison_Steadman.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike_Leigh_OBE_British_writer_and_director_of_film_and_theatre._Also_Alison_Steadman_OBE_actress_of_stage,_screen_and_film_lived_here.jpg?width=640",
+   "label": "Alison\nSteadman"
+  },
+  "RectoryRoad": {
+   "plaque": "56460",
+   "person": "Arnold Wesker",
+   "role": "playwright",
+   "distance_m": 536,
+   "wikipedia": "https://en.wikipedia.org/wiki/Arnold_Wesker",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_Wesker.jpg?width=640",
+   "plaque_photo": null,
+   "label": "Arnold\nWesker"
+  },
+  "SouthWimbledon": {
+   "plaque": "10415",
+   "person": "Hetty King",
+   "role": "music hall artiste",
+   "distance_m": 613,
+   "wikipedia": "https://en.wikipedia.org/wiki/Hetty_King",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/King,_Hetty_-_1910_(male_impersonator).jpg?width=640",
+   "plaque_photo": null,
+   "label": "Hetty King"
+  },
+  "EdgwareRoad_940GZZLUERB": {
+   "plaque": "2198",
+   "person": "Arthur Lowe",
+   "role": "comedy actor",
+   "distance_m": 653,
+   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Lowe",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Arthur_Lowe%27s_signature.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "plaque_photo": "https://farm66.staticflickr.com/65535/49676938857_3e601c825d_z.jpg",
+   "label": "Arthur Lowe"
+  },
+  "Vauxhall": {
+   "plaque": "88018",
+   "person": "Paul O'Grady",
+   "role": "broadcaster",
+   "distance_m": 730,
+   "wikipedia": "https://en.wikipedia.org/wiki/Paul_O'Grady",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_O'Grady,_April_2009_cropped.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_O'Grady_plaque_Victoria_Mansions_London_SW8_1XX.jpg?width=640",
+   "label": "Paul\nO'Grady"
   },
   "ShepherdsBushMarket": {
-   "plaque": "5990",
-   "person": "Paul Eddington",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 470,
-   "wikipedia": "https://en.wikipedia.org/wiki/Paul_Eddington",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/7/70/Paul_Eddington_2.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Eddington_plaque.jpg?width=640",
-   "label": "Paul\nEddington"
+   "plaque": "29922",
+   "person": "William Hartnell",
+   "role": "actor",
+   "distance_m": 465,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Hartnell",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/William_Hartnell%2C_Picturegoer%2C_1945.jpg/960px-William_Hartnell%2C_Picturegoer%2C_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "plaque_photo": null,
+   "label": "William\nHartnell"
+  },
+  "WarrenStreet": {
+   "plaque": "2121",
+   "person": "Edward R. Murrow",
+   "role": "broadcaster",
+   "distance_m": 487,
+   "wikipedia": "https://en.wikipedia.org/wiki/Edward_R._Murrow",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_R._Murrow_-_still.jpg?width=640",
+   "plaque_photo": "https://farm3.staticflickr.com/2624/4117042233_4cce79c961_z.jpg",
+   "label": "Edward R.\nMurrow"
+  },
+  "Holborn": {
+   "plaque": "40720",
+   "person": "Pablo Picasso",
+   "role": "painter",
+   "distance_m": 493,
+   "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_de_Picasso,_1908.jpg?width=640",
+   "plaque_photo": "https://farm2.staticflickr.com/1660/25407141954_1351bbf77f_z.jpg",
+   "label": "Pablo\nPicasso"
+  },
+  "Bayswater": {
+   "plaque": "415",
+   "person": "Max Beerbohm",
+   "role": "artist",
+   "distance_m": 650,
+   "wikipedia": "https://en.wikipedia.org/wiki/Max_Beerbohm",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Beerbohm_1901_retouched.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SIR_MAX_BEERBOHM_1872-1956_ARTIST_AND_WRITER_born_here.jpg?width=640",
+   "label": "Max\nBeerbohm"
+  },
+  "StokeNewington": {
+   "plaque": "5436",
+   "person": "Jessica Tandy",
+   "role": "star of Driving Miss Daisy",
+   "distance_m": 694,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jessica_Tandy",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica_Tandy_and_Hume_Cronyn.jpg?width=640",
+   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica_Tandy_1909-1994_Actress_and_star_of_'Driving_Miss_Daisy'_was_born_here.jpg?width=640",
+   "label": "Jessica\nTandy"
+  },
+  "CamdenRoad": {
+   "plaque": "592",
+   "person": "Dylan Thomas",
+   "role": "poet",
+   "distance_m": 702,
+   "wikipedia": "https://en.wikipedia.org/wiki/Dylan_Thomas",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dylan_Thomas_by_Jessica_Dismorr_1935.jpg?width=640",
+   "plaque_photo": "https://farm5.staticflickr.com/4120/4812217267_89a04decb2_z.jpg",
+   "label": "Dylan\nThomas"
+  },
+  "RoyalOak": {
+   "plaque": "10353",
+   "person": "Bing Crosby",
+   "role": "singer",
+   "distance_m": 800,
+   "wikipedia": "https://en.wikipedia.org/wiki/Bing_Crosby",
+   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bing_Crosby,_1942.jpg?width=640",
+   "plaque_photo": null,
+   "label": "Bing Crosby"
+  },
+  "LatimerRoad": {
+   "plaque": "58911",
+   "person": "Pauline Boty",
+   "role": "artist",
+   "distance_m": 916,
+   "wikipedia": "https://en.wikipedia.org/wiki/Pauline_Boty",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/1/18/Pauline_Boty_by_David_Bailey.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "plaque_photo": null,
+   "label": "Pauline\nBoty"
   }
  },
- "note": "This week's map - next on the calendar is December - panto season"
+ "note": "December - panto season"
 }

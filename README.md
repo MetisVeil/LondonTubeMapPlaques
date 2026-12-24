@@ -2,7 +2,7 @@
 
 **[View the live map](https://metisveil.github.io/LondonTubeMapPlaques/)**
 
-[![The tube map of central London on a dark background, with each station renamed after a writer commemorated near it](docs/map.png)](https://metisveil.github.io/LondonTubeMapPlaques/)
+[![The tube map of central London on a dark background, with stations renamed after women commemorated near them, for International Women's Day](docs/map.png)](https://metisveil.github.io/LondonTubeMapPlaques/)
 
 London has thousands of commemorative plaques, scattered in a way that makes them
 hard to visit on purpose. This project attributes each one to its nearest

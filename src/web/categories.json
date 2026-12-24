@@ -14722,20 +14722,19 @@
   }
  },
  {
-  "name": "Queer London",
+  "name": "Pride Month",
   "group": "Special",
   "when": {
-   "month": 2,
+   "month": 6,
    "day": null,
-   "note": "LGBT+ History Month"
+   "note": "Pride, marking the Stonewall uprising of 1969"
   },
   "about": {
-   "title": "LGBTQ History Month",
+   "title": "Pride Month",
    "extract": [
-    "Lesbian, Gay, Bisexual, Transgender and Queer/Questioning (LGBTQ) History Month is an annual month-long observance of the history of lesbian, gay, bisexual, transgender and queer people, and the history of the gay rights and related civil rights movements. It was founded in 1994 by Missouri high-school history teacher Rodney Wilson. LGBTQ History Month provides role models, builds community, and represents a civil rights statement about the contributions of the LGBTQ community. As of 2022, LGBTQ History Month is a month-long celebration that is specific to Australia, Canada, Cuba, Finland, Germany, Hungary, Russia, China, Spain, Italy, the United Kingdom and the United States.",
-    "In the United States, Canada, Armenia, Romania, the Netherlands, Southeast Asia, and Australia, it is celebrated in October to coincide with National Coming Out Day on 11 October and to commemorate the first and second Marches on Washington in 1979 and 1987 for LGBTQ rights. In the United Kingdom it is observed during February; in the UK this coincides with a major celebration of the 2003 abolition of Section 28. In Berlin, the capital of Germany, it is known as Queer History Month and is celebrated in May."
+    "Pride Month, sometimes specified as LGBTQIA+ Pride Month, is a month-long observance dedicated to the celebration of LGBTQ pride, commemorating the contributions of lesbian, gay, bisexual, transgender and queer (LGBTQ) culture and community. In the United States, Pride Month is observed in June, coinciding with the anniversary of the 1969 Stonewall riots, a series of gay liberation protests."
    ],
-   "url": "https://en.wikipedia.org/wiki/LGBTQ_History_Month"
+   "url": "https://en.wikipedia.org/wiki/Pride_Month"
   },
   "stations": {
    "ClaphamJunction": {
@@ -15424,7 +15423,7 @@
   "name": "Black London",
   "group": "Special",
   "when": {
-   "month": 10,
+   "month": 2,
    "day": null,
    "note": "Black History Month"
   },

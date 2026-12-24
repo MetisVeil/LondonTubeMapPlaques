@@ -145,7 +145,7 @@ def upcoming(themes: list[dict], today: datetime.date) -> list[tuple]:
 
 
 def occasion_text(occasion: dict) -> str:
-    """"11 November - Remembrance Day", or "October - Black History Month"."""
+    """"11 November - Remembrance Day", or "February - Black History Month"."""
     month = MONTHS[occasion["month"] - 1].title()
     date = f'{occasion["day"]} {month}' if occasion["day"] else month
     return f'{date} - {occasion["note"]}' if occasion["note"] else date
@@ -186,19 +186,20 @@ def bare_weeks(themes: list[dict], year: int) -> int:
 def in_season(themes: list[dict], today: datetime.date) -> dict | None:
     """The theme to open the map with: an occasion if one is near, else a turn.
 
-    A dated occasion takes the week it falls in, a month-long one takes its
-    month, and every other week goes to a theme that has no occasion of its own.
+    A month-long occasion takes the whole of its month, a dated one the week up
+    to its day, and the rest goes to themes that have no occasion of their own.
+    The month comes first, so a date inside one never opens the map by itself.
     Whose turn it is comes from the week number, so every build in the same week
     agrees without anything being remembered between them.
     """
-    dated = [pair for pair in upcoming(themes, today) if pair[1]["when"]["day"]]
-    if dated and dated[0][0] - today < LOOKAHEAD:
-        return dated[0][1]
-
     for theme in themes:
         occasion = theme["when"]
         if occasion and not occasion["day"] and occasion["month"] == today.month:
             return theme
+
+    dated = [pair for pair in upcoming(themes, today) if pair[1]["when"]["day"]]
+    if dated and dated[0][0] - today < LOOKAHEAD:
+        return dated[0][1]
 
     # Everything else takes a turn - bar the Special maps, which are shown on
     # their own occasions rather than by rotation, and the thin ones.
@@ -367,6 +368,14 @@ if __name__ == "__main__":
     assert in_season(year, day(2025, 12, 30))["name"] in ("A", "B")    # reaches over new year
     assert in_season(year, day(2027, 3, 4))["name"] == "IWD"     # and finds it next year
     assert in_season([], day(2026, 3, 2)) is None
+
+    # A month-long theme keeps its whole month, dates inside it or just after it included.
+    june = [{"name": "Reform", "group": "Arts", "when": when("7 June"), "stations": full},
+            {"name": "NHS", "group": "Arts", "when": when("5 July"), "stations": full},
+            {"name": "Pride", "group": "Special", "when": when("June"), "stations": full}]
+    assert {in_season(june, day(2027, 6, d))["name"] for d in range(1, 31)} == {"Pride"}
+    assert in_season(june, day(2027, 5, 31)) is None
+    assert in_season(june, day(2027, 7, 1))["name"] == "NHS"
 
     assert why(year[0], year, day(2026, 3, 2)) == "8 March"  # the fixture has no note
     assert occasion_text(when("8 March - International Women's Day")) == (

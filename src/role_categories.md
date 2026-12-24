@@ -12,9 +12,9 @@
   - about: International Men's Day
   - subject_type: man
 
-- Queer London
-  - when: February - LGBT+ History Month
-  - about: LGBT History Month
+- Pride Month
+  - when: June - Pride, marking the Stonewall uprising of 1969
+  - about: Pride Month
   - series: Studio Voltaire Rainbow Plaques
   - wikipedia: LGBTQ
   - wikipedia: Lesbian
@@ -23,7 +23,7 @@
   - except: LGBTQ history
 
 - Black London
-  - when: October - Black History Month
+  - when: February - Black History Month
   - about: Black History Month
   - organisation: Nubian Jak
   - wikipedia: Black British

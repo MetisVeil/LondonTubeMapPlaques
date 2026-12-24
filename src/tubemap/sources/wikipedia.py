@@ -72,6 +72,34 @@ def reply(response: requests.Response) -> dict:
     return body
 
 
+def lookup(titles: list[str], size: int, **asking: str):
+    """Ask about many titles, `size` at a time, yielding for each batch:
+
+      * the title each one leads to, after any redirects
+      * the pages that came back. Properties continue independently, so a page can
+        arrive in several pieces, each with only some of them.
+    """
+    for start in range(0, len(titles), size):
+        batch = titles[start:start + size]
+        params = {"action": "query", "format": "json", "redirects": "1",
+                  "titles": "|".join(batch), **asking}
+        renamed, pieces = {}, []
+
+        while True:
+            body = reply(session.post(API, data=params, timeout=60))
+            query = body.get("query", {})
+            for hop in query.get("normalized", []) + query.get("redirects", []):
+                renamed[hop["from"]] = hop["to"]
+            pieces += query.get("pages", {}).values()
+
+            if "continue" not in body:
+                break
+            params.update(body["continue"])
+
+        yield {title: follow(title, renamed) for title in batch}, pieces
+        time.sleep(PAUSE_S)
+
+
 def fetch_articles(titles: list[str], paragraphs: int = 1,
                    licence: str = "free") -> dict[str, dict]:
     """Look up many articles at once: the opening, the lead image, and the URL.
@@ -84,44 +112,24 @@ def fetch_articles(titles: list[str], paragraphs: int = 1,
     """
     found, resolved = {}, {}
 
-    for start in range(0, len(titles), TITLE_BATCH):
-        batch = titles[start:start + TITLE_BATCH]
-        params = {"action": "query", "format": "json", "redirects": "1",
-                  "titles": "|".join(batch), "prop": "extracts|pageimages|pageprops",
-                  "exintro": "1", "explaintext": "1", "ppprop": "disambiguation",
-                  "piprop": "thumbnail", "pithumbsize": str(THUMB_PX), "pilimit": "max",
-                  "pilicense": licence}
-        renamed, pages = {}, {}
+    for leads_to, pieces in lookup(
+            titles, TITLE_BATCH, prop="extracts|pageimages|pageprops",
+            exintro="1", explaintext="1", ppprop="disambiguation",
+            piprop="thumbnail", pithumbsize=str(THUMB_PX), pilimit="max", pilicense=licence):
+        pages = {}
+        for page in pieces:
+            if "missing" in page:
+                continue
+            known = pages.setdefault(page["title"], {})
+            if page.get("extract"):
+                known["extract"] = page["extract"]
+            if page.get("thumbnail"):
+                known["image"] = page["thumbnail"]["source"]
+            if "disambiguation" in page.get("pageprops", {}):
+                known["disambiguation"] = True
 
-        # Properties continue independently, so a page arrives in pieces that
-        # are merged until the reply says the batch is done.
-        while True:
-            body = reply(session.post(API, data=params, timeout=60))
-
-            query = body.get("query", {})
-            for hop in query.get("normalized", []) + query.get("redirects", []):
-                renamed[hop["from"]] = hop["to"]
-
-            for page in query.get("pages", {}).values():
-                if "missing" in page:
-                    continue
-                known = pages.setdefault(page["title"], {})
-                if page.get("extract"):
-                    known["extract"] = page["extract"]
-                if page.get("thumbnail"):
-                    known["image"] = page["thumbnail"]["source"]
-                if "disambiguation" in page.get("pageprops", {}):
-                    known["disambiguation"] = True
-
-            if "continue" not in body:
-                break
-            params.update(body["continue"])
-
-        for title in batch:
-            resolved[title] = follow(title, renamed)
-        found.update({title: pages[resolved[title]] for title in batch
-                      if resolved[title] in pages})
-        time.sleep(PAUSE_S)
+        resolved |= leads_to
+        found.update({asked: pages[title] for asked, title in leads_to.items() if title in pages})
 
     return {asked: {
         "title": resolved[asked],

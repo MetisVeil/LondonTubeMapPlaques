@@ -8,7 +8,7 @@ Adding a theme means editing the markdown, not this. Its shape is three levels:
       - subject_type: woman       or a column and value, for anything not a role
       - occupation: musician      or what Wikidata says the subject did
       - wikipedia: jazz musicians or a Wikipedia category the subject is in
-      - when: 25 August - Carnival    and the day, or month, it is the map for
+      - when: 31 August - Carnival    and the day, or month, it is the map for
       - about: Notting Hill Carnival  the article explaining that occasion
       - except: film scores       less anything a loose match wrongly reached
 
@@ -34,6 +34,7 @@ CATEGORY = re.compile(r"^-\s+(.+?)\s*$")
 ENTRY = re.compile(r"^\s+-\s+(.+?)\s*$")
 FILTER = re.compile(r"^(\w+):\s*(.+)$")
 DASH = re.compile(r"\s[-–—]\s")
+ORDINAL = re.compile(r"^\d+(?:st|nd|rd|th)\s+")
 
 # What a "field: value" entry can match on, as the SQL test it becomes. Listed so
 # that a typo is refused. `organisations` holds a JSON array, hence the LIKE.
@@ -53,8 +54,13 @@ MONTHS = ["january", "february", "march", "april", "may", "june", "july",
 
 
 def normalise(role: str) -> str:
-    """Fold a role to match on. The dump uses curly apostrophes, the file straight ones."""
-    return unicodedata.normalize("NFKC", role).replace("’", "'").strip().lower()
+    """Fold a role to match on, whichever of the dump and the file it came from.
+
+    The dump uses curly apostrophes, and numbers the holders of a title: "58th Prime
+    Minister" one month was plain "Prime Minister" the month before.
+    """
+    folded = unicodedata.normalize("NFKC", role).replace("’", "'").strip().lower()
+    return ORDINAL.sub("", folded)
 
 
 def parse(path) -> list[dict]:
@@ -178,27 +184,28 @@ def in_season(themes: list[dict], today: datetime.date) -> dict | None:
 
 
 def whole_groups(categories: list[dict]) -> list[dict]:
-    """A category per group, merging the rules of everything under it."""
+    """A category per group, covering every plaque that anything under it covers.
+
+    The plaques are merged rather than the rules, or one category's exceptions would
+    also remove people whom another category in the group rightly has.
+    """
     merged = collections.OrderedDict()
     for category in categories:
         if category["group"] is None or category["group"] == "Special":
             continue
         whole = merged.setdefault(category["group"],
                                   {"name": category["group"], "group": None,
-                                   "when": None, "about": None,
-                                   "roles": [], "filters": [], "facts": [], "except": []})
-        whole["roles"] += category["roles"]
-        whole["filters"] += category["filters"]
-        whole["facts"] += category["facts"]
-        whole["except"] += category["except"]
+                                   "when": None, "about": None, "plaques": set()})
+        whole["plaques"] |= category["plaques"]
     return list(merged.values())
 
 
-def plaques_for(conn: sqlite3.Connection, category: dict) -> list[str]:
+def plaques_for(conn: sqlite3.Connection, category: dict) -> set[str]:
     """The ids of the plaques a category covers: people who match any rule, less its exceptions."""
     where, params = [], []
     if category["roles"]:
-        where.append("lower(replace(lead_subject_primary_role, char(8217), char(39))) IN (%s)"
+        conn.create_function("normalise", 1, normalise, deterministic=True)
+        where.append("normalise(COALESCE(lead_subject_primary_role, '')) IN (%s)"
                      % ",".join("?" * len(category["roles"])))
         params += category["roles"]
     for test, value in category["filters"]:
@@ -216,12 +223,12 @@ def plaques_for(conn: sqlite3.Connection, category: dict) -> list[str]:
                   "AND value LIKE '%' || ? || '%'))")
         params.append(value)
 
-    return [row[0] for row in conn.execute(
+    return {row[0] for row in conn.execute(
         f"SELECT id FROM current_plaques WHERE ({clause}) "
-        "AND lead_subject_type IN ('man', 'woman')", params)]
+        "AND lead_subject_type IN ('man', 'woman')", params)}
 
 
-def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
+def assign(conn: sqlite3.Connection, plaque_ids: set[str]) -> dict[str, dict]:
     """Give each station one plaque from `plaque_ids`, and each plaque one station.
 
     The nearest pairings are taken first, and the rest fall back to the second or
@@ -239,7 +246,7 @@ def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
         WHERE a.plaque_id IN ({",".join("?" * len(plaque_ids))})
           AND p.lead_subject_name IS NOT NULL
         ORDER BY a.rank, a.distance_m
-    """, plaque_ids).fetchall()
+    """, list(plaque_ids)).fetchall()
 
     known = person_articles.portraits(conn)
 
@@ -249,7 +256,9 @@ def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
     for uid, plaque, rank, metres, person, role, wiki, portrait in pairs:
         if uid in chosen or (wiki or person) in used:
             continue
-        image = portrait or known.get(wiki)
+        # Wikipedia's first: it is looked up every build, where the plaque's own link can
+        # be to a file that has since been deleted.
+        image = known.get(wiki) or portrait
         chosen[uid] = {"plaque": plaque, "person": person, "role": role,
                        "distance_m": round(metres), "wikipedia": wiki,
                        "person_image": image}
@@ -283,12 +292,14 @@ def explain(conn: sqlite3.Connection, titles: list[str]) -> dict[str, dict]:
 def build(conn: sqlite3.Connection, path) -> list[dict]:
     """Read the markdown and resolve every category to its station-by-station names."""
     categories = parse(path)
+    for category in categories:
+        category["plaques"] = plaques_for(conn, category)
     everything = whole_groups(categories) + categories
     abouts = explain(conn, [c["about"] for c in categories if c["about"]])
 
     built = []
     for category in everything:
-        stations = assign(conn, plaques_for(conn, category))
+        stations = assign(conn, category["plaques"])
         if stations:
             built.append({"name": category["name"], "group": category["group"],
                           "when": category["when"], "stations": stations,

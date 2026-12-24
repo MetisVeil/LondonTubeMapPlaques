@@ -10,8 +10,16 @@ import numpy as np
 import polars as pl
 
 from . import distances
+from .. import db
 
 TABLE = "plaque_stations"
+COLUMNS = """
+    plaque_id   TEXT NOT NULL,
+    station_uid TEXT NOT NULL,
+    rank        INTEGER NOT NULL,
+    distance_m  REAL NOT NULL,
+    PRIMARY KEY (plaque_id, rank)
+"""
 
 # Stations kept for each plaque. More than one, because a map that wants a
 # different person at every station needs somewhere to fall back to.
@@ -59,29 +67,13 @@ def match(stations: pl.DataFrame, plaques: pl.DataFrame,
     return pairs.filter(pl.col("distance_m") <= max_distance).sort(["plaque_id", "rank"])
 
 
-def store(conn: sqlite3.Connection, pairs: pl.DataFrame, table: str = TABLE) -> None:
-    """Replace the table with `pairs`, indexed for looking up a station's plaques."""
-    conn.executescript(f'''
-        DROP TABLE IF EXISTS "{table}";
-        CREATE TABLE "{table}" (
-            plaque_id   TEXT NOT NULL,
-            station_uid TEXT NOT NULL,
-            rank        INTEGER NOT NULL,
-            distance_m  REAL NOT NULL,
-            PRIMARY KEY (plaque_id, rank)
-        );
-    ''')
-    conn.executemany(f'INSERT INTO "{table}" VALUES (?, ?, ?, ?)', pairs.rows())
-    conn.execute(f'CREATE INDEX "{table}_station" ON "{table}" (station_uid, rank, distance_m)')
-    conn.commit()
-
-
 def build(conn: sqlite3.Connection, nearest: int = NEAREST,
           max_distance: float = MAX_DISTANCE_M) -> dict:
     """Attribute every plaque to its nearest stations, and report how it went."""
     stations, plaques = read(conn)
     pairs = match(stations, plaques, nearest, max_distance)
-    store(conn, pairs)
+    db.replace_table(conn, TABLE, COLUMNS, pairs.rows())
+    conn.execute(f'CREATE INDEX "{TABLE}_station" ON "{TABLE}" (station_uid, rank, distance_m)')
 
     closest = pairs.filter(pl.col("rank") == 1)
     return {

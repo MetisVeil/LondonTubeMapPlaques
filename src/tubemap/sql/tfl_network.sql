@@ -32,8 +32,7 @@ SELECT
     s.Name                     AS name,
     c.latitude,
     c.longitude,
-    COUNT(DISTINCT p.line_id)  AS n_lines,
-    group_concat(DISTINCT p.line_id) AS line_ids
+    COUNT(DISTINCT p.line_id)  AS n_lines
 FROM (SELECT DISTINCT line_id, station_uid FROM tfl_network_stops) p
 JOIN current_stations s ON s.UniqueId = p.station_uid
 LEFT JOIN tfl_coordinates c ON c.StationUniqueId = p.station_uid

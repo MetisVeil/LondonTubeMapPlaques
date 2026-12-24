@@ -15,10 +15,17 @@ URL the plaque carries, for `derived.categories` to match against.
 import sqlite3
 import time
 
+from .. import db
 from ..sources import wikipedia
 from .person_articles import subjects
 
 TABLE = "subject_facts"
+COLUMNS = """
+    subject TEXT NOT NULL,   -- the plaque's lead_subject_wikipedia URL
+    kind    TEXT NOT NULL,   -- 'occupation' or 'wikipedia'
+    value   TEXT NOT NULL,
+    PRIMARY KEY (subject, kind, value)
+"""
 
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 
@@ -55,35 +62,16 @@ def from_wikipedia(titles: list[str]) -> tuple[dict, dict]:
     """
     items, categories, canonical = {}, {}, {}
 
-    for start in range(0, len(titles), TITLE_BATCH):
-        batch = titles[start:start + TITLE_BATCH]
-        params = {"action": "query", "format": "json", "redirects": "1",
-                  "prop": "pageprops|categories", "ppprop": "wikibase_item",
-                  "cllimit": "max", "clshow": "!hidden", "titles": "|".join(batch)}
-        renamed = {}
-
-        while True:
-            body = wikipedia.reply(
-                wikipedia.session.get(wikipedia.API, params=params, timeout=60))
-            query = body.get("query", {})
-
-            for hop in query.get("normalized", []) + query.get("redirects", []):
-                renamed[hop["from"]] = hop["to"]
-
-            for page in query.get("pages", {}).values():
-                title = page["title"]
-                if item := page.get("pageprops", {}).get("wikibase_item"):
-                    items[title] = item
-                categories.setdefault(title, []).extend(
-                    c["title"].removeprefix("Category:") for c in page.get("categories", []))
-
-            if "continue" not in body:
-                break
-            params.update(body["continue"])
-
-        for title in batch:
-            canonical[title] = wikipedia.follow(title, renamed)
-        time.sleep(PAUSE_S)
+    for leads_to, pieces in wikipedia.lookup(
+            titles, TITLE_BATCH, prop="pageprops|categories", ppprop="wikibase_item",
+            cllimit="max", clshow="!hidden"):
+        canonical |= leads_to
+        for page in pieces:
+            title = page["title"]
+            if item := page.get("pageprops", {}).get("wikibase_item"):
+                items[title] = item
+            categories.setdefault(title, []).extend(
+                c["title"].removeprefix("Category:") for c in page.get("categories", []))
 
     return {t: items.get(c) for t, c in canonical.items()}, \
            {t: categories.get(c, []) for t, c in canonical.items()}
@@ -117,22 +105,6 @@ def from_wikidata(item_ids: list[str]) -> dict[str, set[str]]:
     return found
 
 
-def store(conn: sqlite3.Connection, facts: list[tuple[str, str, str]], table: str = TABLE) -> None:
-    """Replace the table with `facts`."""
-    conn.executescript(f'''
-        DROP TABLE IF EXISTS "{table}";
-        CREATE TABLE "{table}" (
-            subject TEXT NOT NULL,   -- the plaque's lead_subject_wikipedia URL
-            kind    TEXT NOT NULL,   -- 'occupation' or 'wikipedia'
-            value   TEXT NOT NULL,
-            PRIMARY KEY (subject, kind, value)
-        );
-    ''')
-    conn.executemany(f'INSERT OR IGNORE INTO "{table}" VALUES (?, ?, ?)', facts)
-    conn.execute(f'CREATE INDEX "{table}_lookup" ON "{table}" (kind, value)')
-    conn.commit()
-
-
 def build(conn: sqlite3.Connection) -> dict:
     """Look up every subject and store what came back.
 
@@ -144,17 +116,18 @@ def build(conn: sqlite3.Connection) -> dict:
     items, categories = from_wikipedia(sorted(set(pages.values())))
     occupations = from_wikidata(sorted({i for i in items.values() if i}))
 
-    facts = []
+    facts = set()
     for url, title in pages.items():
         for occupation in occupations.get(items.get(title), ()):
-            facts.append((url, "occupation", occupation))
+            facts.add((url, "occupation", occupation))
         for category in categories.get(title, ()):
-            facts.append((url, "wikipedia", category))
+            facts.add((url, "wikipedia", category))
 
     if not facts:
         return {"looked up": 0, "kept": "existing facts - nothing came back"}
 
-    store(conn, facts)
+    db.replace_table(conn, TABLE, COLUMNS, facts)
+    conn.execute(f'CREATE INDEX "{TABLE}_lookup" ON "{TABLE}" (kind, value)')
     return {
         "subjects": f"{len(pages)} with a Wikipedia page",
         "identified": f"{sum(1 for i in items.values() if i)} found on Wikidata",

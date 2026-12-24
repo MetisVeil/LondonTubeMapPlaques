@@ -200,13 +200,7 @@ def build(conn: sqlite3.Connection, scale: float = SCALE) -> dict:
 
     return {
         "stations": {
-            keys[uid]: {
-                "label": label(station["name"]),
-                "uid": uid,
-                "lat": station["lat"],
-                "lon": station["lon"],
-            }
-            for uid, station in stations.items()
+            keys[uid]: {"label": label(station["name"])} for uid, station in stations.items()
         },
         "lines": drawn,
     }

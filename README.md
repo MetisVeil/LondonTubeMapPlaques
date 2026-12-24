@@ -60,8 +60,8 @@ A build downloads the feeds into `src/data/london.db`, matches each plaque to it
 three nearest stations within a kilometre, looks up the people and stations on
 Wikipedia, and writes the five files in `src/web/data/`. If Wikipedia or Wikidata
 is down it keeps what the last build found; if TfL or Open Plaques is, or sends a
-file with more than a tenth of its rows missing, it stops and changes nothing on
-the site.
+file with a whole line or more than a tenth of its rows missing, it stops and
+changes nothing on the site.
 
 ## Add a themed map
 
@@ -72,7 +72,7 @@ Edit `config/role_categories.md`. No code changes are needed.
 - Music                                     a themed map
   - composer                                a role, as the plaque words it
   - occupation: musician                    or any rule from the table below
-  - when: 25 August - Notting Hill Carnival
+  - when: 31 August - Notting Hill Carnival
 ```
 
 A map takes every man or woman who matches **any** of its rules.

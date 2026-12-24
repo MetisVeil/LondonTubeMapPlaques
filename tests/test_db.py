@@ -7,7 +7,7 @@ from pathlib import Path
 
 import polars as pl
 
-from tubemap.db import get_connection, ingest, ingest_csv, start_load
+from tubemap.db import get_connection, ingest, ingest_csv, replace_table, start_load
 
 
 class Ingest(unittest.TestCase):
@@ -58,6 +58,13 @@ class Ingest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "90 of 180 rows are missing"):
             load(range(90), "new")
         assert conn.execute("SELECT COUNT(*) FROM current_stops").fetchone() == (180,)
+
+    def test_a_table_that_cannot_be_replaced_is_left_as_it_was(self):
+        conn = get_connection(":memory:")
+        replace_table(conn, "facts", "id TEXT PRIMARY KEY, name TEXT", [("a", "Angel")])
+        with self.assertRaises(sqlite3.IntegrityError):
+            replace_table(conn, "facts", "id TEXT PRIMARY KEY", [("b",), ("b",)])
+        assert conn.execute("SELECT * FROM facts").fetchall() == [("a", "Angel")]
 
     def test_csv_values_are_kept_as_written(self):
         conn = get_connection(":memory:")

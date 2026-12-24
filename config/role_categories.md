@@ -35,13 +35,17 @@
   - except: Activists for African-American
 
 - Exiles & emigres
-  - when: 20 June - World Refugee Day, and Refugee Week around it
-  - about: Refugee Week
+  - when: 22 October - the edict that drove the Huguenots out of France was published on this day in 1685
+  - about: Edict of Fontainebleau
   - series: I am a Refugee
   - wikipedia: emigrants to the United Kingdom
-  - wikipedia: refugees
+  - wikipedia: Refugees in
+  - wikipedia: Austrian refugees
+  - wikipedia: Hungarian refugees
+  - wikipedia: Jewish refugees
+  - wikipedia: Polish refugees
   - wikipedia: exiles
-  - wikipedia: Stateless
+  - wikipedia: Stateless people
   - political exile
   - Holocaust survivor
   - Holocaust victim
@@ -230,7 +234,7 @@
   - disc jockey
 
 - Music
-  - when: 25 August - Notting Hill Carnival, on the bank holiday weekend
+  - when: 31 August - Notting Hill Carnival, on the bank holiday weekend
   - about: Notting Hill Carnival
   - occupation: musician
   - occupation: singer
@@ -281,7 +285,7 @@
 ## 2. Science, Medicine & Engineering
 
 - Scientist
-  - when: 22 June - the Royal Observatory at Greenwich was founded on this day in 1675
+  - when: 10 August - the first stone of the Royal Observatory at Greenwich was laid on this day in 1675
   - about: Royal Observatory, Greenwich
   - scientist
   - man of science
@@ -426,8 +430,8 @@
 ## 3. Politics, Government & Royalty
 
 - Politician & government
-  - when: 7 June - the Great Reform Act became law on this day in 1832
-  - about: Reform Act 1832
+  - when: 3 April - Robert Walpole, seen as the first prime minister, took office on this day in 1721
+  - about: Robert Walpole
   - politician
   - statesman
   - Member of Parliament
@@ -601,6 +605,7 @@
   - about: International Workers' Day
   - occupation: activist
   - wikipedia: suffrag
+  - except: anti-suffrag
   - wikipedia: trade unionists
   - social reformer
   - reformer

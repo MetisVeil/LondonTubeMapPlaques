@@ -179,5 +179,14 @@ def load(conn: sqlite3.Connection) -> dict[str, dict]:
         counts[spec["table"]] = db.ingest(
             conn, frame, spec["table"], spec["key"], spec["attrs"], load_id
         )
+
+    # Any one line is less than the tenth of the rows that `ingest` lets go. If TfL
+    # really has closed one, skip this for the one build that loads the change.
+    lost = [line_id for (line_id,) in conn.execute("""
+        SELECT line_id FROM route_sequence WHERE valid_to_load = ?
+        EXCEPT SELECT line_id FROM current_route_sequence""", (load_id,))]
+    if lost:
+        raise ValueError(f"TfL sent no stops for {', '.join(lost)}, "
+                         "which looks broken, so nothing was changed")
     conn.commit()
     return counts

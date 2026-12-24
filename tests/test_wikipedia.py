@@ -30,3 +30,21 @@ class Wikipedia(unittest.TestCase):
                 with self.subTest(lookup.__name__), \
                         self.assertRaisesRegex(requests.RequestException, "ratelimited"):
                     lookup(["Ada Lovelace"])
+
+    def test_a_page_that_arrives_in_pieces_is_put_back_together(self):
+        def sent(*pieces: dict) -> mock._patch:
+            bodies = [{"query": {"pages": {"1": {"title": "Ada Lovelace", **piece}}},
+                       "continue": {"next": "1"}} for piece in pieces]
+            del bodies[-1]["continue"]
+            return mock.patch.object(wikipedia.session, "post", side_effect=[
+                mock.Mock(**{"json.return_value": body}) for body in bodies])
+
+        with mock.patch.object(wikipedia, "PAUSE_S", 0):
+            with sent({"extract": "Ada was."}, {"thumbnail": {"source": "ada.jpg"}}):
+                ada = fetch_articles(["Ada Lovelace"])["Ada Lovelace"]
+            assert (ada["extract"], ada["image"]) == (["Ada was."], "ada.jpg")
+
+            with sent({"pageprops": {"wikibase_item": "Q7259"}, "categories": [{"title": "Category:A"}]},
+                      {"categories": [{"title": "Category:B"}]}):
+                assert subject_facts.from_wikipedia(["Ada Lovelace"]) == (
+                    {"Ada Lovelace": "Q7259"}, {"Ada Lovelace": ["A", "B"]})

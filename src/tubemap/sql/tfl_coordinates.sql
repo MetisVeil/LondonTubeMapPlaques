@@ -14,8 +14,7 @@ CREATE VIEW tfl_coordinates AS
 SELECT
     StationUniqueId,
     AVG(Lat)  AS latitude,
-    AVG(Lon)  AS longitude,
-    COUNT(*)  AS n_points
+    AVG(Lon)  AS longitude
 FROM current_station_points
 WHERE COALESCE(AreaName, '') NOT LIKE '%Bus%'
 GROUP BY StationUniqueId;

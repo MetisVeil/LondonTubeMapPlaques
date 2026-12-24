@@ -4,9 +4,10 @@ import math
 import sqlite3
 import tempfile
 import unittest
+from unittest import mock
 
 from tubemap import db
-from tubemap.derived import categories, mapdata, plaque_stations
+from tubemap.derived import categories, mapdata, person_articles, plaque_stations
 
 METRES_PER_DEGREE = 6_371_000 * math.pi / 180
 
@@ -81,6 +82,7 @@ class Themes(unittest.TestCase):
                         for uid, role, columns in (
                             ("by role", "Composer", {}),
                             ("by role, curly apostrophe", "children\u2019s author", {}),
+                            ("by role, numbered", "58th Prime Minister", {}),
                             ("by colour", "baker", {"colour": "green"}),
                             ("by occupation", "baker", {"lead_subject_wikipedia": "wiki/Ella"}),
                             ("by category", "baker", {"lead_subject_wikipedia": "wiki/Ronnie"}),
@@ -94,13 +96,15 @@ class Themes(unittest.TestCase):
             ("wiki/Max", "wikipedia", "Composers of film scores")])
 
         with tempfile.NamedTemporaryFile("w", suffix=".md") as file:
-            file.write("## Arts\n- Music\n  - composer\n  - children's author\n  - colour: green\n"
+            file.write("## Arts\n- Music\n  - composer\n  - children's author\n  - prime minister\n"
+                       "  - colour: green\n"
                        "  - occupation: musician\n  - wikipedia: jazz\n  - except: film scores\n")
             file.flush()
             music, = categories.parse(file.name)
 
         assert set(categories.plaques_for(conn, music)) == {
-            "by role", "by role, curly apostrophe", "by colour", "by occupation", "by category"}
+            "by role", "by role, curly apostrophe", "by role, numbered", "by colour",
+            "by occupation", "by category"}
 
     def names(self, *plaques: dict) -> dict[str, str]:
         """Who each station gets when every one of `plaques` fits the theme."""
@@ -128,11 +132,36 @@ class Themes(unittest.TestCase):
             "ANG": "Ada"}
 
     def test_a_group_covers_everything_under_it_but_special_ones(self):
-        def theme(name: str, group: str, role: str) -> dict:
-            return {"name": name, "group": group, "roles": [role],
-                    "filters": [], "facts": [], "except": []}
+        def theme(name: str, group: str, *plaques: str) -> dict:
+            return {"name": name, "group": group, "plaques": set(plaques)}
 
-        arts, = categories.whole_groups([theme("Music", "Arts", "composer"),
-                                         theme("Stage", "Arts", "actor"),
-                                         theme("Women", "Special", "anyone")])
-        assert (arts["name"], arts["roles"]) == ("Arts", ["composer", "actor"])
+        arts, = categories.whole_groups([theme("Music", "Arts", "Holst", "Chaplin"),
+                                         theme("Stage", "Arts", "Chaplin", "Garrick"),
+                                         theme("Women", "Special", "Ada")])
+        assert (arts["name"], arts["plaques"]) == ("Arts", {"Holst", "Chaplin", "Garrick"})
+
+    def test_an_exception_in_one_category_leaves_the_rest_of_its_group_alone(self):
+        conn = london(*({**plaque(uid, at(0, metres), wikipedia=f"wiki/{uid}"),
+                         "lead_subject_primary_role": role}
+                        for uid, metres, role in (("Chaplin", 10, "actor"), ("Korngold", 590, "composer"))))
+        conn.executemany("INSERT INTO subject_facts VALUES (?, 'wikipedia', 'Composers of film scores')",
+                         [("wiki/Chaplin",), ("wiki/Korngold",)])
+        plaque_stations.build(conn)
+        with tempfile.NamedTemporaryFile("w", suffix=".md") as file, \
+                mock.patch.object(categories, "explain", return_value={}):
+            file.write("## Arts\n- Music\n  - composer\n  - except: film scores\n- Stage\n  - actor\n")
+            file.flush()
+            built = {theme["name"]: [p["person"] for p in theme["stations"].values()]
+                     for theme in categories.build(conn, file.name)}
+        assert built == {"Arts": ["Chaplin"], "Stage": ["Chaplin"]}
+
+    def test_wikipedias_portrait_comes_before_the_plaques_own(self):
+        conn = london(*({**plaque(uid, at(0, metres), wikipedia=f"wiki/{uid}"),
+                         "lead_subject_image": "deleted.jpg"}
+                        for uid, metres in (("Nehru", 10), ("Nobody", 590))))
+        plaque_stations.build(conn)
+        db.replace_table(conn, person_articles.TABLE, person_articles.COLUMNS,
+                         [("wiki/Nehru", "Nehru", "url", "current.jpg", None)])
+        chosen = categories.assign(conn, {"Nehru", "Nobody"})
+        assert {p["person"]: p["person_image"] for p in chosen.values()} == {
+            "Nehru": "current.jpg", "Nobody": "deleted.jpg"}

@@ -6,7 +6,8 @@ from unittest import mock
 
 import requests
 
-from tubemap.derived.person_articles import build, portraits, store, subjects
+from tubemap import db
+from tubemap.derived.person_articles import COLUMNS, TABLE, build, portraits, subjects
 from tubemap.sources import wikipedia
 
 
@@ -32,8 +33,9 @@ class PersonArticles(unittest.TestCase):
             == "Bridget O'Connor"
 
         assert portraits(conn) == {}         # no table yet
-        store(conn, [("u", "Ada Lovelace", "url", "portrait.jpg", "Ada was."),
-                     ("v", "Nobody", "url", None, "Nobody was.")])
+        db.replace_table(conn, TABLE, COLUMNS, [
+            ("u", "Ada Lovelace", "url", "portrait.jpg", "Ada was."),
+            ("v", "Nobody", "url", None, "Nobody was.")])
         assert portraits(conn) == {"u": "portrait.jpg"}
 
         # An outage reaches tubemap.build, which reports it, and the last articles stay.

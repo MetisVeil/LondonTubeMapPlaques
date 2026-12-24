@@ -7,9 +7,17 @@ already carries the subject's Wikipedia URL.
 import sqlite3
 from urllib.parse import unquote
 
+from .. import db
 from ..sources import wikipedia
 
 TABLE = "person_articles"
+COLUMNS = """
+    subject TEXT PRIMARY KEY,   -- plaques.lead_subject_wikipedia, as stored
+    title   TEXT NOT NULL,      -- the article it resolved to
+    url     TEXT NOT NULL,
+    image   TEXT,               -- the lead portrait, if it has one
+    summary TEXT                -- the article's opening paragraph
+"""
 
 # Portraits picked by hand, by article title, for the few pages that show one
 # Wikipedia's API does not count as the page's image. Used only if it has none.
@@ -27,22 +35,6 @@ def subjects(conn: sqlite3.Connection) -> dict[str, str]:
             for (url,) in conn.execute(
                 "SELECT DISTINCT lead_subject_wikipedia FROM current_plaques "
                 "WHERE lead_subject_wikipedia IS NOT NULL")}
-
-
-def store(conn: sqlite3.Connection, rows: list[tuple], table: str = TABLE) -> None:
-    """Replace the table with `rows`."""
-    conn.executescript(f'''
-        DROP TABLE IF EXISTS "{table}";
-        CREATE TABLE "{table}" (
-            subject TEXT PRIMARY KEY,   -- plaques.lead_subject_wikipedia, as stored
-            title   TEXT NOT NULL,      -- the article it resolved to
-            url     TEXT NOT NULL,
-            image   TEXT,               -- the lead portrait, if it has one
-            summary TEXT                -- the article's opening paragraph
-        );
-    ''')
-    conn.executemany(f'INSERT OR REPLACE INTO "{table}" VALUES (?, ?, ?, ?, ?)', rows)
-    conn.commit()
 
 
 def portraits(conn: sqlite3.Connection, table: str = TABLE) -> dict[str, str]:
@@ -80,7 +72,7 @@ def build(conn: sqlite3.Connection) -> dict:
     if not rows:
         return {"subjects": len(pages), "kept": "existing articles - nothing came back"}
 
-    store(conn, rows)
+    db.replace_table(conn, TABLE, COLUMNS, rows)
     return {
         "subjects": f"{len(rows)} of {len(pages)} matched to an article",
         "portraits": sum(1 for row in rows if row[3]),

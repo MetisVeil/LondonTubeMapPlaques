@@ -321,6 +321,12 @@ function show(theme) {
 
 // ---------- Menus ----------
 
+// How many stations a theme names on the map as drawn: with the overground
+// hidden, the people at its stations are not there to be found.
+function filled(theme) {
+  return Object.keys(theme.stations).filter(function (key) { return callsAt[key]; }).length;
+}
+
 function buildMenu() {
   menu.innerHTML = '';
   const groups = {};
@@ -360,7 +366,7 @@ function buildMenu() {
     year.forEach(function (theme) {
       const month = MONTHS[theme.when.month - 1];
       item((theme.when.day ? theme.when.day + ' ' + month : 'All ' + month) +
-           ' &middot; ' + theme.name, Object.keys(theme.stations).length, theme,
+           ' &middot; ' + theme.name, filled(theme), theme,
            theme.name === showingNow);
     });
   }
@@ -368,7 +374,7 @@ function buildMenu() {
   Object.keys(groups).forEach(function (name) {
     heading(name);
     groups[name].forEach(function (theme) {
-      item(theme.name, Object.keys(theme.stations).length, theme,
+      item(theme.name, filled(theme), theme,
            theme.name === showingNow);
     });
   });
@@ -412,6 +418,7 @@ options.onclick = function (event) {
 overgroundBox.onchange = function () {
   overground = overgroundBox.checked;
   draw(true);
+  if (themes) buildMenu();      // its counts are of the stations drawn
   if (selected) present(selected);
 };
 
@@ -449,10 +456,11 @@ function articles() {
   if (asked) return asked;
 
   // Either file failing leaves the panel a paragraph short rather than
-  // breaking it, which is why they settle separately.
+  // breaking it, which is why they settle separately. The next click then
+  // asks again.
   asked = Promise.all([
-    d3.json('./data/stations.json').catch(function () { return {}; }),
-    d3.json('./data/people.json').catch(function () { return {}; })
+    d3.json('./data/stations.json').catch(function () { asked = null; return stationProse; }),
+    d3.json('./data/people.json').catch(function () { asked = null; return personProse; })
   ]).then(function (loaded) {
     stationProse = loaded[0];
     personProse = loaded[1];
@@ -470,7 +478,8 @@ function escaped(text) {
 
 function card(image, title, hint, body, href) {
   selection.html(
-    (image ? '<img class="portrait" src="' + escaped(image) + '" alt="" />' : '') +
+    (image ? '<img class="portrait" src="' + escaped(image) +
+             '" alt="" onerror="this.remove()" />' : '') +
     '<div class="copy"><div class="name">' + escaped(title) + '</div>' +
     (hint ? '<div class="hint">' + escaped(hint) + '</div>' : '') +
     (body ? '<p class="summary">' + escaped(body) + '</p>' : '') +

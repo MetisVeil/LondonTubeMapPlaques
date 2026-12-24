@@ -140,6 +140,20 @@ def ingest_csv(conn: sqlite3.Connection, csv_path: Path, table: str,
                   table, key_cols, attr_cols, load_id)
 
 
+def replace_table(conn: sqlite3.Connection, table: str, columns: str, rows) -> None:
+    """Rebuild a derived table from `rows`, all or nothing: a failure leaves the old one.
+
+    `columns` is the inside of its CREATE TABLE.
+    """
+    conn.commit()
+    with conn:
+        conn.execute("BEGIN")       # sqlite3 only opens one by itself for the INSERT
+        conn.execute(f'DROP TABLE IF EXISTS "{table}"')
+        conn.execute(f'CREATE TABLE "{table}" ({columns})')
+        marks = ", ".join("?" * len(conn.execute(f'SELECT * FROM "{table}"').description))
+        conn.executemany(f'INSERT INTO "{table}" VALUES ({marks})', rows)
+
+
 def apply_sql(conn: sqlite3.Connection, sql_dir: Path = SQL_DIR) -> list[str]:
     """Run every .sql file in `sql_dir`, in filename order.
 

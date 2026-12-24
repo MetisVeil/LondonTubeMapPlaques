@@ -123,7 +123,9 @@ rebuilds the data, commits it and deploys that.
 
 To run your own copy: fork it, set Pages to deploy from GitHub Actions, optionally
 add a `TFL_APP_KEY` secret, and put your own contact address in `HEADERS` in
-`src/tubemap/sources/wikipedia.py`.
+`src/tubemap/sources/wikipedia.py`. To count visits, put your
+[GoatCounter](https://www.goatcounter.com) code and the address of your site in
+`src/web/analytics.js`.
 
 The database is kept in the Actions cache, with a 90-day backup as the
 `london-db` artifact. To fetch it:

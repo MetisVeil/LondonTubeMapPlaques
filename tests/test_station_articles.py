@@ -2,7 +2,7 @@
 
 import unittest
 
-from utils.derived.station_articles import candidates, choose
+from tubemap.derived.station_articles import candidates, choose
 
 
 class StationArticles(unittest.TestCase):

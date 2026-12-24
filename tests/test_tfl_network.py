@@ -3,8 +3,8 @@
 import unittest
 from unittest import mock
 
-from utils.sources import tfl_network
-from utils.sources.tfl_network import _runs, _stop
+from tubemap.sources import tfl_network
+from tubemap.sources.tfl_network import _runs, _stop
 
 
 class TflNetwork(unittest.TestCase):

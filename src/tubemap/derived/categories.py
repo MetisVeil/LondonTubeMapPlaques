@@ -1,7 +1,6 @@
 """Turn config/role_categories.md into the themed maps the page offers.
 
-The markdown is the thing to edit when adding a category - nothing here needs
-changing to add one. Its shape is three levels:
+Adding a theme means editing the markdown, not this. Its shape is three levels:
 
     ## Arts & Literature          a group, which becomes a map of its own
     - Music                       a category within it
@@ -13,8 +12,8 @@ changing to add one. Its shape is three levels:
       - about: Notting Hill Carnival  the article explaining that occasion
       - except: film scores       less anything a loose match wrongly reached
 
-`build(conn)` reads it, works out which plaque belongs at which station for each
-category, and hands back something the page can switch between.
+`build(conn)` works out which plaque belongs at which station for each of them.
+`in_season` picks the one the page opens with.
 """
 
 import collections
@@ -36,10 +35,8 @@ ENTRY = re.compile(r"^\s+-\s+(.+?)\s*$")
 FILTER = re.compile(r"^(\w+):\s*(.+)$")
 DASH = re.compile(r"\s[-–—]\s")
 
-# What a "field: value" entry is allowed to match on, as the test it becomes.
-# Listed rather than built from the field name so a typo names a field that does
-# not exist rather than quietly matching nothing. `organisations` holds a JSON
-# array, so the one plaque body that erected it is looked for inside the string.
+# What a "field: value" entry can match on, as the SQL test it becomes. Listed so
+# that a typo is refused. `organisations` holds a JSON array, hence the LIKE.
 FIELDS = {"subject_type": '"lead_subject_type" = ?',
           "gender": '"lead_subject_sex" = ?',
           "colour": '"colour" = ?',
@@ -47,10 +44,8 @@ FIELDS = {"subject_type": '"lead_subject_type" = ?',
           "series": '"series" = ?',
           "organisation": '"organisations" LIKE \'%\' || ? || \'%\''}
 
-# Entries answered by `derived.subject_facts` rather than by the plaque itself.
-# An occupation is matched whole, because it comes from a fixed vocabulary; a
-# Wikipedia category is matched loosely, because "LGBTQ" has to find "British
-# LGBTQ writers" and "20th-century English LGBTQ people" alike.
+# Entries answered by `derived.subject_facts` rather than by the plaque itself. A
+# Wikipedia category is matched loosely, so "LGBTQ" finds "British LGBTQ writers".
 FACTS = {"occupation": "value = ?", "wikipedia": "value LIKE '%' || ? || '%'"}
 
 MONTHS = ["january", "february", "march", "april", "may", "june", "july",
@@ -101,10 +96,8 @@ def parse(path) -> list[dict]:
 def when(text: str) -> dict:
     """"8 March - International Women's Day" -> the date, and what falls on it.
 
-    A day and a month for an occasion that happens on one - most of them - or a
-    month on its own for the few that really do run all month, like Black
-    History Month. The note is what the page says when it opens the map, so it
-    is written here beside the rules rather than in a calendar of its own.
+    A month on its own is an occasion that runs all month. The note is what the
+    page says when it opens the map.
     """
     date, *note = DASH.split(text, maxsplit=1)
     day, _, month = date.strip().rpartition(" ")
@@ -116,22 +109,19 @@ def when(text: str) -> dict:
 
 # How far ahead a build looks for an occasion, which gives each one the week up
 # to and including its day. It must never be shorter than the gap between builds,
-# set in .github/workflows/deploy.yml, or a date could fall where no build was
-# looking. Builds are daily, so a few can fail before an occasion is missed.
+# set in .github/workflows/deploy.yml, or an occasion could be missed.
 LOOKAHEAD = datetime.timedelta(days=7)
 
-# A theme has to fill this much of the map to be worth a turn on its own. An
-# occasion is shown whatever its size - that is the point of it - but a rotation
-# has no such excuse, and Law's fourteen stations make a map that looks broken.
+# How many stations a theme has to fill to be worth a turn on its own. Fewer make
+# a map that looks broken. An occasion is shown whatever its size.
 ENOUGH = 40
 
 
 def upcoming(themes: list[dict], today: datetime.date) -> list[tuple]:
     """Every theme with an occasion, in the order those occasions next come round.
 
-    A month-long occasion is dated to the 1st, which is when it starts. Anything
-    already past is next year's, so that a date in early January is still found
-    from the end of December.
+    Anything already past is next year's, so that a date in early January is
+    still found from the end of December.
     """
     dates = []
     for theme in themes:
@@ -155,9 +145,7 @@ def occasion_text(occasion: dict) -> str:
 def why(theme: dict, themes: list[dict], today: datetime.date) -> str:
     """The line the page shows under the theme's name: why this map, today.
 
-    An occasion says itself. A theme taking its turn has no date of its own, so
-    it borrows the calendar's next one - which is the only thing that explains
-    why the map changes at all on a week nothing falls in.
+    A theme taking its turn has no date of its own, so it names the next one.
     """
     if theme["when"]:
         return occasion_text(theme["when"])
@@ -168,30 +156,12 @@ def why(theme: dict, themes: list[dict], today: datetime.date) -> str:
     return f"This week's map - next on the calendar is {occasion_text(ahead[0][1]['when'])}"
 
 
-def bare_weeks(themes: list[dict], year: int) -> int:
-    """How many of the year's weeks open on a rotation rather than an occasion.
-
-    What the calendar does not reach, in other words - the gaps a new `when:`
-    would fill. Asked of every day rather than of the Monday, because an
-    occasion takes the seven days up to itself and so can land mid-week.
-    """
-    first = datetime.date.fromisocalendar(year, 1, 1)
-    weeks = 0
-    for week in range(52):
-        days = (first + datetime.timedelta(weeks=week, days=day) for day in range(7))
-        chosen = (in_season(themes, day) for day in days)
-        weeks += not any(theme and theme["when"] for theme in chosen)
-    return weeks
-
-
 def in_season(themes: list[dict], today: datetime.date) -> dict | None:
     """The theme to open the map with: an occasion if one is near, else a turn.
 
-    A month-long occasion takes the whole of its month, a dated one the week up
-    to its day, and the rest goes to themes that have no occasion of their own.
-    The month comes first, so a date inside one never opens the map by itself.
-    Whose turn it is comes from the week number, so every build in the same week
-    agrees without anything being remembered between them.
+    A month-long occasion takes the whole of its month, ahead of any date inside
+    it, and a dated one the week up to its day. Otherwise the week number picks,
+    so every build in a week agrees without anything being remembered.
     """
     for theme in themes:
         occasion = theme["when"]
@@ -202,19 +172,13 @@ def in_season(themes: list[dict], today: datetime.date) -> dict | None:
     if dated and dated[0][0] - today < LOOKAHEAD:
         return dated[0][1]
 
-    # Everything else takes a turn - bar the Special maps, which are shown on
-    # their own occasions rather than by rotation, and the thin ones.
     spare = [t for t in themes if not t["when"] and t["group"] != "Special"
              and len(t.get("stations", ())) >= ENOUGH]
     return spare[today.isocalendar()[1] % len(spare)] if spare else None
 
 
 def whole_groups(categories: list[dict]) -> list[dict]:
-    """Add a category per group, merging everything under it.
-
-    Several of the categories are small - five stations for Education - which
-    makes a thin map on its own but a good one combined with its neighbours.
-    """
+    """A category per group, merging the rules of everything under it."""
     merged = collections.OrderedDict()
     for category in categories:
         if category["group"] is None or category["group"] == "Special":
@@ -230,8 +194,8 @@ def whole_groups(categories: list[dict]) -> list[dict]:
     return list(merged.values())
 
 
-def plaques_for(conn: sqlite3.Connection, category: dict, people_only: bool = True) -> list[str]:
-    """The ids of the plaques a category covers."""
+def plaques_for(conn: sqlite3.Connection, category: dict) -> list[str]:
+    """The ids of the plaques a category covers: people who match any rule, less its exceptions."""
     where, params = [], []
     if category["roles"]:
         where.append("lower(replace(lead_subject_primary_role, char(8217), char(39))) IN (%s)"
@@ -245,33 +209,23 @@ def plaques_for(conn: sqlite3.Connection, category: dict, people_only: bool = Tr
                      f"WHERE kind = '{kind}' AND {FACTS[kind]})")
         params.append(value)
 
-    # A category is a union of its rules: any role in the list, or any filter.
     clause = " OR ".join(where)
-
-    # ...less whatever it disowns. Matching a Wikipedia category loosely is what
-    # makes one line cover a whole family of them, and this is the price: now
-    # and then it reaches something it should not, and that is said here rather
-    # than by giving up and listing people by hand.
     for value in category["except"]:
         clause = (f"({clause}) AND (lead_subject_wikipedia IS NULL OR lead_subject_wikipedia "
                   "NOT IN (SELECT subject FROM subject_facts WHERE kind = 'wikipedia' "
                   "AND value LIKE '%' || ? || '%'))")
         params.append(value)
 
-    if people_only:
-        clause = f"({clause}) AND lead_subject_type IN ('man', 'woman')"
-
     return [row[0] for row in conn.execute(
-        f"SELECT id FROM current_plaques WHERE {clause}", params)]
+        f"SELECT id FROM current_plaques WHERE ({clause}) "
+        "AND lead_subject_type IN ('man', 'woman')", params)]
 
 
 def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
     """Give each station one plaque from `plaque_ids`, and each plaque one station.
 
-    Both directions matter. A station wants a single name on it, and a person
-    should appear once rather than at every station they happen to be near - so
-    the nearest pairings are taken first and the rest fall back to the second or
-    third station stored for them, which is what those were kept for.
+    The nearest pairings are taken first, and the rest fall back to the second or
+    third station stored for them.
     """
     if not plaque_ids:
         return {}
@@ -287,13 +241,10 @@ def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
         ORDER BY a.rank, a.distance_m
     """, plaque_ids).fetchall()
 
-    # The portraits `person_articles` already fetched for everybody the plaques
-    # name, once for the whole build rather than per person per category.
     known = person_articles.portraits(conn)
 
-    # Keyed by the person rather than the plaque: Dickens has twenty plaques and
-    # Hendrix three, and a map that reads them as different people would put the
-    # same name on three stations.
+    # Keyed by the person rather than the plaque: Dickens has twenty plaques, and
+    # should still appear only once.
     chosen, used = {}, set()
     for uid, plaque, rank, metres, person, role, wiki, portrait in pairs:
         if uid in chosen or (wiki or person) in used:
@@ -310,8 +261,7 @@ def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
 def explain(conn: sqlite3.Connection, titles: list[str]) -> dict[str, dict]:
     """The opening of each occasion's article, by the title the markdown gives it.
 
-    Looked up together and stored, so that when Wikipedia cannot be reached the
-    maps go on saying what the last build found.
+    Stored, so that an outage leaves what the last build found.
     """
     conn.execute("CREATE TABLE IF NOT EXISTS occasion_articles "
                  "(title TEXT PRIMARY KEY, about TEXT NOT NULL)")

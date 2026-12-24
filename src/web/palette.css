@@ -1,0 +1,29 @@
+/* One palette, flipped by the class on the body. Only the paper and the ink
+   change here; the lines keep TfL's colours, which the page lifts where one is
+   too dark to make out. */
+:root {
+  --paper: #fff;
+  --ink: #10137e;
+  --panel: rgba(255, 255, 255, 0.94);
+  --solid: #fff;
+  --edge: #d4d7e5;
+  --muted: #6b6f85;
+  --faint: #8b8fa3;
+  --hover: #eef0fa;
+  --shadow: rgba(16, 19, 126, 0.14);
+}
+
+body.dark {
+  /* Checkboxes and scrollbars are the browser's to draw, not ours. */
+  color-scheme: dark;
+
+  --paper: #15171c;
+  --ink: #e6e9f5;
+  --panel: rgba(28, 31, 38, 0.94);
+  --solid: #1c1f26;
+  --edge: #3a3f4b;
+  --muted: #9aa1b6;
+  --faint: #848b9f;
+  --hover: #262a33;
+  --shadow: rgba(0, 0, 0, 0.5);
+}

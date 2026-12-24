@@ -25,7 +25,7 @@ Rebuild it from the live feeds (Python 3.12):
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-PYTHONPATH=src .venv/bin/python -m handler.main
+PYTHONPATH=src .venv/bin/python -m tubemap.build
 ```
 
 Run the tests, which need no network:
@@ -44,12 +44,12 @@ config/
   role_categories.md      the themed maps: edit this to add or change one
   layout_overrides.json   hand-placed stations, applied over the generated layout
 src/
-  handler/main.py         the build, start to finish
-  utils/sources/          downloads: Open Plaques, TfL stations, TfL routes, Wikipedia
-  utils/db.py             SQLite storage that keeps every past version of a row
-  utils/sql/              views over that database
-  utils/derived/          everything worked out from it: distances, layout, themes, articles
-  web/                    the page, plain HTML with no build step
+  tubemap/build.py        the build, start to finish
+  tubemap/sources/        downloads: Open Plaques, TfL stations, TfL routes, Wikipedia
+  tubemap/db.py           SQLite storage that keeps every past version of a row
+  tubemap/sql/            views over that database
+  tubemap/derived/        everything worked out from it: distances, layout, themes, articles
+  web/                    the page, plain HTML and JavaScript with no build step
   web/data/               written by the build and committed: do not edit by hand
 tests/
 ```
@@ -57,8 +57,9 @@ tests/
 A build downloads the feeds into `src/data/london.db`, matches each plaque to its
 three nearest stations within a kilometre, looks up the people and stations on
 Wikipedia, and writes the five files in `src/web/data/`. If Wikipedia or Wikidata
-is down it keeps what the last build found; if TfL or Open Plaques is, it stops
-and changes nothing on the site.
+is down it keeps what the last build found; if TfL or Open Plaques is, or sends a
+file with more than a tenth of its rows missing, it stops and changes nothing on
+the site.
 
 ## Add a themed map
 
@@ -89,7 +90,9 @@ A month-long map takes its whole month, ahead of any single day inside it.
 ## Move a station
 
 Add it to `config/layout_overrides.json`, keyed as in `src/web/data/map.json`.
-`shiftNormal` holds a line to one side where it shares track with another.
+`labelPos` is the side its name goes on, as a compass point, and `shiftNormal`
+holds a line to one side where it shares track with another. The build stops if a
+name is not on the map, or two stations are put in the same place.
 
 ```json
 {
@@ -120,13 +123,15 @@ rebuilds the data, commits it and deploys that.
 
 To run your own copy: fork it, set Pages to deploy from GitHub Actions, optionally
 add a `TFL_APP_KEY` secret, and put your own contact address in `HEADERS` in
-`src/utils/sources/wikipedia.py`.
+`src/tubemap/sources/wikipedia.py`.
 
 The database is kept in the Actions cache, with a 90-day backup as the
 `london-db` artifact. To fetch it:
 `gh run download --name london-db --dir src/data`.
 
 ## Credits and licences
+
+The code is under the [MIT licence](LICENSE). What it builds on has its own terms:
 
 * **[Open Plaques](https://openplaques.org)** - the plaques, public domain under
   [PDDL 1.0](https://opendatacommons.org/licenses/pddl/1-0/). They are volunteers:

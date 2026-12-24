@@ -1,17 +1,14 @@
 """Turn geographic station positions into the octilinear geometry d3-tube-map draws.
 
-The library will not draw an arbitrary polyline. Every segment has to run along
-one of the eight compass directions, and a change of direction has to happen at
-its own node, placed exactly one incoming plus one outgoing step past the last
-node of the run. Its own London data obeys a further rule that is implied rather
-than enforced: a station is never a corner. Every one of the corners in
-`example/london-tube.json` is an unnamed node between two stations.
+Octilinear means every line runs along one of the eight compass directions. The
+library draws nothing else, and a change of direction has to happen at its own
+node, exactly one incoming plus one outgoing step past the last node of the run.
+Its sample data also never puts a station on a corner, so neither does this.
 
-So the shape of a line here is: straight runs with the stations sitting on them,
-joined by unnamed bend nodes. `chain` builds that for one branch and `validate`
-re-derives the library's own direction pass over the result, which turns a
-geometry mistake into a build error naming the offending pair of coordinates
-rather than an exception in the browser.
+So a line here is straight runs with the stations sitting on them, joined by
+unnamed bend nodes. `place` puts the stations on a grid, `chain` joins up one
+branch, `directions` checks the result against the library's own rules, and
+`label_positions` finds room for the names.
 """
 
 import collections
@@ -27,42 +24,33 @@ COMPASS = {
 EARTH_RADIUS_M = 6_371_000.0
 LONDON_LAT = 51.5
 
-# Beck's map devotes most of its area to the centre and squeezes the ends of the
-# lines in. Raising radial distance to a power under 1 does the same thing: it
-# leaves the middle roughly alone and pulls Chesham, Epping and Reading in hard.
-# Without it the grid would have to be ~1000 cells wide to keep Covent Garden
-# and Leicester Square apart, and the result would be mostly empty space.
+# Distances from the centre are raised to this power, which leaves the middle
+# roughly alone and pulls the ends of the lines in, as Beck's map does. Without
+# it the grid would need to be ~1000 cells wide, most of them empty.
 COMPRESSION = 0.5
 
-# The library draws a line offset from its own coordinates by shiftNormal, so
-# this is needed to know where the ink actually lands.
+# Grid cells per line width, which is the unit the library's shifts are in.
 LINE_WIDTH_MULTIPLIER = 0.8
 
-# Label sizes in grid units, measured off the rendered page. The library draws
-# text at 1.96 line widths, and a line width is 0.8 of a grid cell.
+# Label sizes in grid cells, measured off the rendered page.
 LABEL_CHAR_WIDTH = 0.9
 LABEL_LINE_HEIGHT = 1.7
 LABEL_OFFSET = 1.5
 
-# The library anchors text differently on each of the eight sides, and the box
-# worked out here is close to that rather than exactly it. Padding the box
-# absorbs the difference, so a label that is modelled as clear really is clear.
+# The library anchors text slightly differently on each side. The padding absorbs
+# the difference, so a label that is modelled as clear really is clear.
 LABEL_PADDING = 0.8
 
 # How far out to try pushing a label when the space beside its station is busy.
 LABEL_OFFSETS = (1.5, 2.5, 3.5, 4.5)
 
-# And how far to slide it sideways, which is what frees up a label boxed in by a
-# line running the same way it wants to sit.
+# And how far to slide it sideways.
 LABEL_NUDGES = (0.0, 1.6, -1.6)
 
-# Placing every label in one greedy sweep leaves whoever went last with the
-# scraps. A few passes of re-placing the worst offenders against everything else
-# clears up most of what the first sweep gets wrong.
+# How many times to re-place the labels, worst first, once all of them are down.
 LABEL_PASSES = 3
 
-# Tie-break only. Sideways reads most naturally next to a station, and the
-# diagonals are the untidiest, so they go last.
+# Tie-break only: sideways reads most naturally, diagonals least.
 LABEL_PREFERENCE = ["E", "W", "N", "S", "NE", "SE", "NW", "SW"]
 
 # Four 45 degree corners add up to a full reversal, which is the worst a line
@@ -130,8 +118,7 @@ def place(stations: dict[str, tuple[float, float]], edges: list[tuple[str, str]]
           scale: float) -> dict[str, tuple[int, int]]:
     """Assign every station an integer grid cell, no two alike.
 
-    Stations are placed busiest first so that interchanges - the ones whose
-    position the eye actually checks - get the cell they asked for, and the
+    Busiest first, so that interchanges get the cell they asked for and the
     quieter stations shuffle around them.
     """
     points = {uid: project(lat, lon) for uid, (lat, lon) in stations.items()}
@@ -161,15 +148,10 @@ def place(stations: dict[str, tuple[float, float]], edges: list[tuple[str, str]]
 def _solve(dirs: list[tuple], remaining: tuple, minimums: list[int], sweep: int = 7):
     """Yield every way of splitting `remaining` into steps along each direction.
 
-    Two directions pin the answer exactly; any beyond that are underdetermined,
-    so the extra runs are swept over a short range and the last independent pair
-    solved for. Which pair is held back decides where the length ends up: solving
-    the first and last run puts it in those, solving an adjacent pair puts it in
-    the middle instead. Both reach the same station by different shapes, and only
-    the caller's scoring can say which draws better - so every distribution is
-    offered rather than the first that happens to fit. Returning that first one
-    is what used to send a line on a long detour past a station when a straight
-    run at the same drawn length was sitting in another pair's sweep.
+    Two directions pin the answer exactly. With more, the extra runs are swept
+    over a short range and one pair solved for. Which pair is held back decides
+    where the length ends up, and only the caller's scoring can say which draws
+    better, so every split is offered rather than the first that fits.
     """
     def pair(u, v, target):
         det = u[0] * v[1] - u[1] * v[0]
@@ -250,10 +232,9 @@ def route(start: tuple, end: tuple, entry: tuple | None, onward: tuple = (0, 0),
     last run always has at least one step, which is what keeps the arriving
     station off a corner and lets the next edge pick up cleanly.
 
-    Sequences are tried shortest first, and every way of distributing the steps
-    along one is scored, so a straight run wins over a route that wanders. `onward` points at the station after this one: preferring an exit
-    that already faces that way keeps the next edge from having to turn back on
-    itself, which is what makes the deep searches rare.
+    Sequences with the fewest corners are tried first, and every way of splitting
+    the steps along them is scored. `onward` points at the station after this one,
+    as an exit that already faces it saves the next edge from turning back.
 
     Returns runs as (direction, steps); a change of direction between two of them
     implies a corner node. None if nothing fits.
@@ -262,14 +243,12 @@ def route(start: tuple, end: tuple, entry: tuple | None, onward: tuple = (0, 0),
     frontier = [[entry]] if entry else [[d] for d in COMPASS.values()]
 
     def score(legs):
-        # Shortest drawn line first. That is what puts diagonals on the map: a
-        # 45 degree run covers a corner in fewer steps than a staircase of
-        # axial ones, which is exactly the preference Beck's map shows.
+        # Shortest drawn line first, which is what puts diagonals on the map: a
+        # 45 degree run covers a corner in fewer steps than two axial ones.
         drawn = sum(steps for _, steps in legs)
         hug = sum(steps * _alignment(displacement, d) for d, steps in legs)
         return (len(legs), drawn, -(hug + 3 * _alignment(onward, legs[-1][0])))
 
-    # Four turns is a full reversal, which is as far as a line ever has to bend.
     for _ in range(MAX_TURNS + 1):
         solved = [legs for dirs in frontier
                   for legs in _legs(dirs, displacement, first_run_min)]
@@ -283,8 +262,7 @@ def route(start: tuple, end: tuple, entry: tuple | None, onward: tuple = (0, 0),
 def chain(path: list[tuple[int, int]], names: list[str]) -> list[dict]:
     """Build one branch's node list: stations on straight runs, corners between them.
 
-    Raises if two stations cannot be joined, naming them, so a layout that the
-    library would reject fails the build instead of the browser.
+    Raises if two stations cannot be joined, naming them.
     """
     nodes = [{"coords": list(path[0]), "name": names[0]}]
     position, arriving = path[0], None
@@ -330,11 +308,8 @@ def opposed(a: str, b: str) -> bool:
 def directions(nodes: list[dict]) -> list[str]:
     """Return the direction the line is travelling at each node.
 
-    This is a port of populateLineDirections from d3-tube-map's curve.js, so it
-    raises on exactly what the library would raise on - which is the point: a
-    geometry mistake fails the build here rather than the browser. The
-    directions it works out are worth keeping, because the library decides where
-    to put an interchange marker from them.
+    A port of populateLineDirections from d3-tube-map's curve.js. It raises on
+    exactly what the library would, so a mistake fails the build, not the browser.
     """
     found, direction = [], None
 
@@ -364,20 +339,11 @@ def directions(nodes: list[dict]) -> list[str]:
     return found
 
 
-def validate(nodes: list[dict]) -> None:
-    """Raise if the library would refuse to draw this branch."""
-    directions(nodes)
-
-
 def cells(nodes: list[dict], shift_normal: float = 0.0):
     """Yield every grid cell a branch's line passes through, not just its nodes.
 
-    Nodes only appear where a run starts, ends or turns, so a label placed by
-    node positions alone happily lands on top of a long straight stretch of line.
-
-    A line that shares track with another is drawn alongside its own coordinates
-    rather than on them, by shiftNormal line widths along the normal, so that
-    offset is applied here too - otherwise the label dodges where the line isn't.
+    `shift_normal` is how many line widths to one side of its own coordinates the
+    library will draw the line, so these are the cells the ink lands on.
     """
     for before, after in zip(nodes, nodes[1:]):
         (x, y), (to_x, to_y) = before["coords"], after["coords"]
@@ -394,10 +360,8 @@ def cells(nodes: list[dict], shift_normal: float = 0.0):
 def label_shift(extra: tuple, dir_name: str, shift_normal: float) -> list[float]:
     """The labelShiftCoords that put a label exactly where it was placed.
 
-    drawLabels adds `labelShiftNormal` along the station's own normal before it
-    applies textPos, so that term is cancelled here and the wanted displacement
-    put in its place. Without the cancellation a label belonging to a line drawn
-    alongside its coordinates lands a couple of cells from where it was scored.
+    The library also moves a label sideways along with its line, so that is
+    cancelled here. Otherwise the label lands a couple of cells from its place.
     """
     tangent = COMPASS[dir_name]
     length = math.hypot(*tangent)
@@ -409,12 +373,7 @@ def label_shift(extra: tuple, dir_name: str, shift_normal: float) -> list[float]
 
 def label_box(cell: tuple, direction: tuple, text: str, extra: tuple = (0.0, 0.0),
               padding: float = LABEL_PADDING) -> tuple:
-    """Return the rectangle a label would occupy, in grid units.
-
-    The sizes are measured off the rendered page rather than guessed: the library
-    draws labels at 1.96 line widths and a line width is 0.8 of a cell, which
-    comes out at about 0.82 of a cell per character and 1.67 per line of text.
-    """
+    """Return the rectangle a label would occupy, in grid cells."""
     rows = text.split("\n")
     width = max(len(row) for row in rows) * LABEL_CHAR_WIDTH
     height = len(rows) * LABEL_LINE_HEIGHT
@@ -451,16 +410,12 @@ def label_choices(cell: tuple, text: str):
 def label_positions(stations: dict[str, tuple], occupied: set) -> dict[str, tuple]:
     """Decide where each station's name sits, as (side, displacement).
 
-    `stations` maps each station to its cell and the text that will be drawn, so
-    a long name is known to need more room than a short one. A label is scored on
-    what its rectangle would cover: the lines of the map, and the other labels.
-    Landing on another label is weighted worse than crossing a line - two names
-    on top of each other are unreadable, whereas a name over a line is untidy.
+    `stations` maps each station to its cell and the text that will be drawn. A
+    label is scored on what its rectangle would cover, and landing on another
+    label costs more than crossing a line: one is unreadable, the other untidy.
 
-    Crowded stations choose first, because a station hemmed in by track has only
-    one or two places its name can go, and its roomier neighbours have plenty.
-    Then the worst-placed labels are re-placed a few times over, which is what
-    fixes the ones that only had bad options left when their turn came.
+    Crowded stations choose first, as they have the fewest places to put a name.
+    Then all are re-placed a few times, worst first, against everything else.
     """
     def crowding(cell):
         return sum(1 for c in box_cells((cell[0] - 7, cell[1] - 7, cell[0] + 7, cell[1] + 7))
@@ -469,8 +424,7 @@ def label_positions(stations: dict[str, tuple], occupied: set) -> dict[str, tupl
     taken = collections.Counter()
 
     def cost(side, reach, nudge, cells):
-        # Reaching and sliding both buy room, but a label that wanders stops
-        # obviously belonging to its station, so they are charged for.
+        # A label that wanders stops obviously belonging to its station.
         return (3 * sum(taken[c] for c in cells)
                 + sum(c in occupied for c in cells)
                 + 1.2 * reach + 0.6 * abs(nudge)

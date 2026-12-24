@@ -1,10 +1,7 @@
 """Where the stations are: TfL's detailed station data feed, a zip of CSVs.
 
-`load(conn)` is the entry point - it downloads the feed and versions it into the
-database, where the `tfl_coordinates` view averages out a position per station.
-
-The companion source is `tfl_network`, which carries how the stations connect.
-This one knows nothing about lines; that one knows nothing about positions.
+`load(conn)` is the entry point. The `tfl_coordinates` view averages a position
+per station out of it; `tfl_network` is the source for how stations connect.
 """
 
 import sqlite3
@@ -61,11 +58,7 @@ def read_feed_version(dest_dir: Path = DATA_DIR) -> str:
 
 
 def load(conn: sqlite3.Connection, dest_dir: Path = DATA_DIR) -> dict[str, dict]:
-    """Download the feed and version it into the database.
-
-    Returns the per-table counts of row versions inserted and closed, so an
-    unchanged feed reports zeros across the board.
-    """
+    """Download the feed and version it into the database."""
     download(dest_dir)
     load_id = db.start_load(conn, SOURCE, read_feed_version(dest_dir))
 

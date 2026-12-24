@@ -1,19 +1,15 @@
 """Look up what Wikipedia and Wikidata already know about each plaque's subject.
 
-Open Plaques' roles are free text - 1,091 different spellings of a job, growing
-every time a plaque is added - so a category written against them is a list
-somebody has to keep extending by hand. These two sources are the way out of
-that:
+Open Plaques' roles are free text, with over a thousand spellings of a job, so a
+theme written against them needs extending by hand. These two do not:
 
-  * Wikidata's occupations are a controlled vocabulary with a subclass tree, so
-    asking for `writer` also answers for poets, novelists and playwrights, and
-    for whatever occupation is coined next year.
-  * Wikipedia's categories are the crowd's own taxonomy, and cover what Wikidata
-    deliberately leaves sparse - who was a refugee, who was part of a movement.
+  * Wikidata's occupations have a subclass tree, so asking for `writer` also
+    answers for poets, novelists and playwrights.
+  * Wikipedia's categories cover what Wikidata leaves sparse, like who was a
+    refugee or part of a movement.
 
-`build(conn)` stores both as plain (subject, kind, value) rows, keyed by the
-Wikipedia URL the plaque already carries. `derived.categories` matches against
-them; nothing else needs to know where a fact came from.
+`build(conn)` stores both as (subject, kind, value) rows, keyed by the Wikipedia
+URL the plaque carries, for `derived.categories` to match against.
 """
 
 import sqlite3
@@ -30,15 +26,13 @@ WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 PAUSE_S = 0.5
 
 # Titles per Wikipedia request, which is the documented ceiling, and items per
-# Wikidata query, which is well short of one. Wikidata cuts a query off after 60
-# seconds by sending half an answer with a 200 on it; two hundred items can take
-# most of that, and fifty take about ten.
+# Wikidata query, which has to finish well inside 60 seconds: past that Wikidata
+# sends half an answer with a 200 on it. Fifty take about ten.
 TITLE_BATCH = 50
 ITEM_BATCH = 50
 
-# The occupations a category is allowed to ask for, and the word the markdown
-# uses for each. Every one is the top of a subclass tree rather than a leaf:
-# `Q639669 musician` is what makes a jazz saxophonist a musician here.
+# The occupations a category may ask for, and the word the markdown uses for
+# each. Every one is the top of a subclass tree rather than a leaf.
 #
 # `scientist` is the loose one - Wikidata's tree under it reaches historians and
 # economists - so prefer a narrower word where one fits.
@@ -56,9 +50,8 @@ OCCUPATIONS = {
 def from_wikipedia(titles: list[str]) -> tuple[dict, dict]:
     """Fetch each title's Wikidata id and its categories.
 
-    A title in the plaque data can be an old name for a page, so the reply is
-    followed back through `normalized` and `redirects` to whatever the page is
-    called now - that is the name the categories arrive under.
+    A plaque can carry an old name for a page, so each title is followed through
+    `redirects` to the current one, which the categories arrive under.
     """
     items, categories, canonical = {}, {}, {}
 
@@ -70,9 +63,8 @@ def from_wikipedia(titles: list[str]) -> tuple[dict, dict]:
         renamed = {}
 
         while True:
-            reply = wikipedia.session.get(wikipedia.API, params=params, timeout=60)
-            reply.raise_for_status()
-            body = reply.json()
+            body = wikipedia.reply(
+                wikipedia.session.get(wikipedia.API, params=params, timeout=60))
             query = body.get("query", {})
 
             for hop in query.get("normalized", []) + query.get("redirects", []):
@@ -100,8 +92,7 @@ def from_wikipedia(titles: list[str]) -> tuple[dict, dict]:
 def from_wikidata(item_ids: list[str]) -> dict[str, set[str]]:
     """Which of `OCCUPATIONS` each item has, following the subclass tree up.
 
-    P106 is the occupation, P279* is "or anything that is a kind of it", so one
-    query covers every specialisation of the twenty words we offer.
+    P106 is the occupation, and P279* is "or anything that is a kind of it".
     """
     targets = " ".join("wd:" + q for q in OCCUPATIONS)
     found: dict[str, set[str]] = {}
@@ -145,9 +136,8 @@ def store(conn: sqlite3.Connection, facts: list[tuple[str, str, str]], table: st
 def build(conn: sqlite3.Connection) -> dict:
     """Look up every subject and store what came back.
 
-    The table is only replaced once the whole lookup has succeeded: a rebuild
-    that runs while Wikipedia is unreachable should leave the last build's facts
-    in place rather than emptying every category that depends on them.
+    The table is only replaced once the whole lookup has succeeded, so an outage
+    leaves the last build's facts in place.
     """
     pages = subjects(conn)
 

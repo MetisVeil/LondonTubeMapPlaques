@@ -11,7 +11,7 @@ on:
     # Daily, so that a run which fails or never starts costs a day rather than
     # a week of the wrong map. It also keeps the cached database in use: GitHub
     # deletes a cache nothing has read for seven days. The gap between runs must
-    # stay under LOOKAHEAD in utils/derived/categories.py.
+    # stay under LOOKAHEAD in tubemap/derived/categories.py.
     - cron: "0 4 * * *" # 04:00 UTC every day
   workflow_dispatch:
 
@@ -35,7 +35,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      # The newest commit on the branch, not the one that started this run: a run
+      # that waited behind another would otherwise deploy older data over newer.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       # The steps marked "!= 'push'" are the rebuild. A push has nothing to
       # rebuild: it only installs, runs the tests and deploys.
@@ -80,7 +84,7 @@ jobs:
         env:
           PYTHONPATH: src
           TFL_APP_KEY: ${{ secrets.TFL_APP_KEY }}
-        run: python -m handler.main
+        run: python -m tubemap.build
 
       - name: Back up the database
         if: github.event_name != 'push'
@@ -100,6 +104,7 @@ jobs:
           git add src/web/data
           git diff --cached --quiet && echo "feeds unchanged" && exit 0
           git commit -m "data: refresh TfL and Open Plaques feeds [skip ci]"
+          git pull --rebase # someone may have pushed while this was building
           git push
 
       - uses: actions/configure-pages@v5

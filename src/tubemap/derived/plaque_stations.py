@@ -1,11 +1,7 @@
 """Work out which station each plaque belongs to.
 
-`build(conn)` is the entry point - it reads the plaques and the stations on the
-map, measures every pairing with `distances`, and stores the nearest few
-stations for each plaque.
-
-The result is derived rather than fetched, so unlike a source it is rebuilt from
-scratch on every run instead of being versioned.
+`build(conn)` is the entry point. Its table is derived rather than fetched, so it
+is rebuilt from scratch on every run instead of being versioned.
 """
 
 import sqlite3
@@ -17,23 +13,17 @@ from . import distances
 
 TABLE = "plaque_stations"
 
-# How many stations to keep for each plaque. More than one because the closest
-# station is not always the one a person would actually use, and a map that
-# wants a different plaque per station needs somewhere to fall back to.
+# Stations kept for each plaque. More than one, because a map that wants a
+# different person at every station needs somewhere to fall back to.
 NEAREST = 3
 
 # Past this a plaque is not really "at" a station. A kilometre is about a twelve
-# minute walk and takes in 88% of London's plaques; the tail runs to 37km, out
-# where the Elizabeth line reaches Reading and there are no plaques nearby.
+# minute walk, and takes in nearly nine in ten of London's plaques.
 MAX_DISTANCE_M = 1000
 
 
 def read(conn: sqlite3.Connection) -> tuple[pl.DataFrame, pl.DataFrame]:
-    """Read the stations on the map and the plaques that can be placed on it.
-
-    Roughly one plaque in thirty has never been given a position, and those
-    cannot be attributed to anything, so they are left out here.
-    """
+    """The stations on the map, and the plaques that have a position."""
     stations = pl.read_database(
         "SELECT uid, latitude, longitude FROM tfl_network_stations "
         "WHERE latitude IS NOT NULL AND longitude IS NOT NULL", conn)
@@ -50,13 +40,8 @@ def read(conn: sqlite3.Connection) -> tuple[pl.DataFrame, pl.DataFrame]:
 
 def match(stations: pl.DataFrame, plaques: pl.DataFrame,
           nearest: int = NEAREST, max_distance: float = MAX_DISTANCE_M) -> pl.DataFrame:
-    """Return the nearest few stations to each plaque, one row per pairing.
-
-    `distance_matrix` gives every station against every plaque in one go - 421
-    by 3675 here - and the ranking is then just a partial sort down each column.
-    """
-    metres = distances.distance_matrix(stations, plaques,
-                                       "latitude", "longitude", "latitude", "longitude")
+    """Return the nearest few stations to each plaque, one row per pairing."""
+    metres = distances.distance_matrix(stations, plaques)
 
     nearest = min(nearest, metres.shape[0])
     closest = np.argsort(metres, axis=0)[:nearest]            # (nearest, n_plaques)

@@ -1,23 +1,13 @@
 """Find each station's own Wikipedia article, and keep its opening and its photo.
 
-The map's other panel is about the person a station stands in for; this is the
-one for the station itself, which until now the page could say nothing about
-beyond a Naptan id and a pair of coordinates.
-
 The work is almost all in the title. Wikipedia files London's stations under
-three different conventions - "Oval tube station", "Stratford station", "Abbey
-Road DLR station" - and the bare name is usually taken by the district, so
-guessing wrong is easy and quiet. Two things settle it:
+three conventions - "Oval tube station", "Stratford station", "Abbey Road DLR
+station" - and a wrong guess is quiet: "Aldgate station" is in Somerset.
 
-  * `List of London Underground stations` names the article for every one of the
-    272 tube stations, which is authoritative and covers the ambiguous ones -
-    "Aldgate station" is a closed station in Somerset.
-  * everything else - the Overground, the DLR, the Elizabeth line - is tried
-    against the naming conventions in turn, and the first candidate that both
+  * Tube stations are looked up in `List of London Underground stations`, which
+    names the article for every one of them.
+  * Everything else is tried against the conventions in turn, and the first that
     exists and reads as a station wins.
-
-`build(conn)` resolves them all, fetches the opening paragraph and lead image in
-batches, and stores the lot. `derived.mapdata` writes it out for the page.
 """
 
 import collections
@@ -32,24 +22,13 @@ TABLE = "station_articles"
 # ExCel" - which Wikipedia does not always repeat in the article title.
 FOR = re.compile(r"\s+for\s+.*$")
 
-# The naming conventions, in the order they are worth trying. Most of them
-# redirect to each other, so the order only decides the handful of names where
-# more than one lands somewhere real:
-#
-#   * "railway station" before "station", because everything left once the tube
-#     list has been consulted is on the National Rail side of things, and the
-#     shorter name is the one that tends to be a disambiguation page. It is what
-#     gets West Hampstead its own article rather than the survey of all three
-#     stations in West Hampstead.
-#   * a DLR station asks to be one outright, because "Abbey Road station" is a
-#     National Rail station in Sussex where "Abbey Road DLR station" can only be
-#     the one on the map.
+# In the order worth trying. "railway station" comes before "station" because the
+# shorter name is often a disambiguation page, and a DLR station asks to be one
+# outright because its plain name can belong to a station elsewhere.
 SUFFIXES = [" railway station", " station", " tube station", " DLR station"]
 DLR_SUFFIXES = [" DLR station", " station", " railway station"]
 
-# Tried after all of those, for the stations whose plain name belongs to
-# somewhere else entirely: there are Sydenhams in Belfast and Melbourne, and the
-# undecorated title is the page that lists them.
+# Tried last, for a name shared with other cities: there is a Sydenham in Belfast.
 IN_LONDON = [" railway station (London)", " station (London)"]
 
 
@@ -72,15 +51,10 @@ def stations(conn: sqlite3.Connection) -> dict[str, dict]:
 def candidates(station: dict, listed: dict[str, list[str]]) -> list[str]:
     """The article names to try for a station, best guess first.
 
-    The list is consulted only for a station the Underground actually calls at,
-    because a name on it is not proof of anything: Bethnal Green and West
-    Hampstead each name a tube station and a separate Overground one a few
-    streets away, and the Overground ones have articles of their own.
-
-    Where the list names more than one article for a station - the two Edgware
-    Roads, and the pairs of platforms that Wikipedia splits Hammersmith and
-    Paddington into - the one naming the most of the lines actually through it
-    goes first.
+    The list is only for stations the Underground calls at: Bethnal Green is both
+    a tube station and a separate Overground one, with an article each. Where it
+    names several articles, as for the two Edgware Roads, the one naming the most
+    of this station's lines goes first.
     """
     if "tube" in station["modes"] and (named := listed.get(station["name"])):
         lines = {line.lower() for line in station["lines"]}
@@ -95,12 +69,8 @@ def candidates(station: dict, listed: dict[str, list[str]]) -> list[str]:
 def choose(tried: list[str], articles: dict[str, dict]) -> dict | None:
     """The first candidate with an article behind it that is about a station.
 
-    Two things to get past. The title test keeps the districts out: "Cyprus
-    station" is an article, "Cyprus" is a place in the Mediterranean, and only
-    one of them belongs in a panel about a stop on the DLR. The disambiguation
-    test keeps out the pages that exist precisely because the name is shared -
-    "Woolwich station may refer to:" is a photographless sentence, and the
-    Elizabeth line one is a paragraph further on.
+    The title test is there because a guess can redirect somewhere that is not a
+    station, such as Cyprus the country rather than Cyprus on the DLR.
     """
     for title in tried:
         article = articles.get(title)
@@ -130,9 +100,7 @@ def build(conn: sqlite3.Connection) -> dict:
     """Resolve every station to an article and store what came back.
 
     Like `subject_facts`, the table is only replaced once the lookup has
-    succeeded: a rebuild that runs while Wikipedia is unreachable should leave
-    the last build's articles in place rather than emptying every panel. The same
-    goes for the list of names, without which every tube station would be a guess.
+    succeeded, which includes the list of names the tube stations depend on.
     """
     known = stations(conn)
     listed = wikipedia.station_titles()
@@ -142,8 +110,6 @@ def build(conn: sqlite3.Connection) -> dict:
 
     tried = {uid: candidates(station, listed) for uid, station in known.items()}
 
-    # One lookup for every distinct guess, which is also the test of whether the
-    # guess exists at all - a separate existence pass would cost the same again.
     articles = wikipedia.fetch_articles(
         sorted({title for names in tried.values() for title in names}))
 

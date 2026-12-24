@@ -13,36 +13,8 @@
       rel="stylesheet"
       type="text/css"
     />
+    <link rel="stylesheet" href="./palette.css" />
     <style>
-      /* The map's palette, kept in step with tubeMap.css. This page cannot
-         share that stylesheet: it locks the document to the window height and
-         hides overflow, which is right for a map and wrong for prose. */
-      :root {
-        --paper: #fff;
-        --ink: #10137e;
-        --panel: rgba(255, 255, 255, 0.94);
-        --solid: #fff;
-        --edge: #d4d7e5;
-        --muted: #6b6f85;
-        --faint: #8b8fa3;
-        --hover: #eef0fa;
-        --shadow: rgba(16, 19, 126, 0.14);
-      }
-
-      body.dark {
-        color-scheme: dark;
-
-        --paper: #15171c;
-        --ink: #e6e9f5;
-        --panel: rgba(28, 31, 38, 0.94);
-        --solid: #1c1f26;
-        --edge: #3a3f4b;
-        --muted: #9aa1b6;
-        --faint: #848b9f;
-        --hover: #262a33;
-        --shadow: rgba(0, 0, 0, 0.5);
-      }
-
       * {
         box-sizing: border-box;
       }
@@ -340,12 +312,6 @@
         color: var(--muted);
       }
 
-      td.count {
-        text-align: right;
-        color: var(--faint);
-        font-variant-numeric: tabular-nums;
-      }
-
       /* The tick beside a map's name, in that month's colour. */
       td .tick {
         display: inline-block;
@@ -417,16 +383,17 @@
       <p class="standfirst">
         Every plaque in London that has a position on it gets attributed to the
         stations nearest it, and the Underground is redrawn with people's names
-        where the station names usually go. None of it is placed by hand. This
-        page goes through it in the order a build does.
+        where the station names usually go. Which plaque goes where is worked
+        out by the build, never by hand. This page goes through it in the order a
+        build does.
       </p>
 
       <div class="numbers">
-        <div><b>3,781</b><span>plaques catalogued</span></div>
-        <div><b>3,238</b><span>near a station</span></div>
-        <div><b>421</b><span>stations drawn</span></div>
+        <div><b>3,700+</b><span>plaques catalogued</span></div>
+        <div><b>3,200+</b><span>near a station</span></div>
+        <div><b>420+</b><span>stations drawn</span></div>
         <div><b>19</b><span>lines</span></div>
-        <div><b>35</b><span>themed maps</span></div>
+        <div><b>30+</b><span>themed maps</span></div>
       </div>
 
       <section style="--line: #b36305">
@@ -479,8 +446,8 @@
         <ul>
           <li>
             <strong>Open Plaques</strong>, whose London dump is a CSV
-            republished as plaques are added. It holds 3,781 plaques, of which
-            3,675 carry coordinates. The rest have never been positioned, so
+            republished as plaques are added. It holds over 3,700 plaques, nearly
+            all with coordinates. The rest have never been positioned, so
             there is nothing to attribute them to. The data is public domain
             under PDDL 1.0.
           </li>
@@ -501,8 +468,8 @@
           categories an article sits in, the opening paragraphs explaining a
           calendar occasion, and the portrait and opening paragraph beside each
           name. The plaque already carries the subject's Wikipedia URL, so there
-          is nothing to look up but the content: 2,047 of the 2,049 subjects the
-          plaques name have an article behind them.
+          is nothing to look up but the content: nearly every one of the two
+          thousand or so subjects with a link has an article behind it.
         </p>
         <p>
           Wikipedia answers for the stations themselves too, which is what the
@@ -513,12 +480,11 @@
           station</em>, <em>Abbey Road DLR station</em> &mdash; and the bare name
           is usually taken by the district instead.
           <a href="https://en.wikipedia.org/wiki/List_of_London_Underground_stations" target="_blank" rel="noopener">List
-          of London Underground stations</a> names the article for all 272 tube
-          stations outright; the Overground, DLR and Elizabeth line stops are
+          of London Underground stations</a> names the article for every tube
+          station outright; the Overground, DLR and Elizabeth line stops are
           tried against each convention in turn, and the first name that both
           exists, reads as a station and is not one of Wikipedia's
-          disambiguation pages wins. All 421 resolve, every one of them with a
-          photograph.
+          disambiguation pages wins.
         </p>
 
         <h3>Nothing is overwritten</h3>
@@ -536,7 +502,7 @@
             The join between TfL's two feeds is not quite clean. The API calls
             Euston <code>940GZZLUEUS</code> while the station files list it
             under its hub code, <code>HUBEUS</code>. Falling back to the parent
-            station id is what resolves every stop on all 19 lines onto a row
+            station id is what resolves every stop on every line onto a row
             that actually has coordinates.
           </p>
         </div>
@@ -545,18 +511,17 @@
       <section style="--line: #ffd300">
         <h2>Which station a plaque belongs to</h2>
         <p>
-          Every station is measured against every plaque, which comes to 421 by
-          3,675 great-circle distances, computed as a single matrix. Ranking is
+          Every station is measured against every plaque, which comes to about
+          1.5 million great-circle distances, computed as a single matrix. Ranking is
           then a sort down each column, and the three nearest stations are kept
           for each plaque.
         </p>
         <p>
           Anything more than a kilometre from the nearest station is dropped. A
-          kilometre is roughly a twelve-minute walk and takes in 88% of the
-          positioned plaques. The tail runs out to 37 km, where the Elizabeth
-          line reaches Reading and there are no plaques for miles. What survives
-          is 3,238 plaques, covering 295 of the 421 stations, at a median walk
-          of 324 m.
+          kilometre is roughly a twelve-minute walk and takes in nearly nine in
+          ten of the positioned plaques, at a median walk of a little over 300 m.
+          They cover about 70% of the stations: at the far ends of the lines,
+          many have no plaque anywhere near them.
         </p>
         <p>
           Three stations get kept rather than one because the closest station is
@@ -616,11 +581,10 @@
           </li>
         </ul>
         <p>
-          The last build reported no overlapping labels and 56 sitting close to
-          a line. That overlap count is exact. The line count is pessimistic,
-          because it treats a line as filling every cell it crosses. Anywhere
-          the automatic result can be beaten by eye, a small overrides file is
-          applied last, so hand-tuning survives a rebuild.
+          Every build reports how many labels overlap, and how many sit close to a
+          line. Where the automatic result can be beaten by eye, a small overrides
+          file places a station by hand instead. A few dozen of them are, mostly
+          towards the ends of the lines, and they survive a rebuild.
         </p>
         <div class="aside">
           <p>
@@ -645,8 +609,8 @@
         <ul>
           <li>
             <strong>A role</strong>, matched against what the plaque itself
-            records. This is free text, filled in for 3,186 plaques and running
-            to 1,091 distinct spellings of a job, so matching folds case and
+            records. This is free text, running to over a thousand distinct
+            spellings of a job, so matching folds case and
             turns curly apostrophes into straight ones.
           </li>
           <li>
@@ -675,8 +639,8 @@
           many plaques commemorating churches, public houses and bomb sites,
           which have no business on a map about people. Every group also gets a
           combined map of everything under it, since several categories are thin
-          on their own and good together. There are 35 maps in all: the eight
-          groups, their categories, and five that stand alone.
+          on their own and good together. The remaining few, such as Women of
+          London, belong to no group and stand alone.
         </p>
 
         <h3>One name per station, one station per name</h3>
@@ -686,8 +650,8 @@
           happened to live near. Pairings are taken nearest first, and a person
           whose closest station is already spoken for falls back to the second
           or third station kept for them. That fallback is worth real coverage:
-          Music fills 131 stations, where only about 80 have a musician as their
-          single nearest plaque.
+          Music fills well over a hundred stations, far more than have a musician
+          as their single nearest plaque.
         </p>
         <p>
           Matching is keyed on the person rather than the plaque. Dickens has
@@ -699,7 +663,7 @@
       <section style="--line: #0098d4">
         <h2>How the calendar works</h2>
         <p>
-          Twenty-three of the maps carry a date. Opening the page does not give you
+          Most of the maps carry a date. Opening the page does not give you
           the plain tube map, it gives you whichever map is in season, already
           chosen. That choice is made by the build rather than in the browser,
           because the build knows how long its own answer has to last.
@@ -722,8 +686,7 @@
             goes to a map with no occasion of its own, picked by the week
             number, so every build in the same week agrees without anything
             being remembered between them. Maps covering fewer than 40 stations
-            sit the rotation out. Law has fourteen, which makes a map that just
-            looks broken.
+            sit the rotation out, because a map that thin just looks broken.
           </li>
         </ul>
         <p>
@@ -739,7 +702,6 @@
                 <th>When</th>
                 <th>Map</th>
                 <th>The occasion</th>
-                <th>Stations</th>
               </tr>
             </thead>
             <tbody>
@@ -747,139 +709,116 @@
                 <td class="day">10 Jan</td>
                 <td><span class="tick" style="background: #b36305"></span>Engineering</td>
                 <td>the first Underground train ran on this day in 1863</td>
-                <td class="count">115</td>
               </tr>
               <tr>
                 <td class="day">23 Jan</td>
                 <td><span class="tick" style="background: #b36305"></span>Business</td>
                 <td>the Royal Exchange opened on this day in 1571</td>
-                <td class="count">84</td>
               </tr>
               <tr>
                 <td class="day">All Feb</td>
                 <td><span class="tick" style="background: #e32017"></span>Black London</td>
                 <td>Black History Month</td>
-                <td class="count">58</td>
               </tr>
               <tr>
                 <td class="day">8 Mar</td>
                 <td><span class="tick" style="background: #ffd300"></span>Women of London</td>
                 <td>International Women's Day</td>
-                <td class="count">147</td>
               </tr>
               <tr>
                 <td class="day">25 Mar</td>
                 <td><span class="tick" style="background: #ffd300"></span>Law</td>
                 <td>Lady Day, when the English legal year began until 1752</td>
-                <td class="count">16</td>
               </tr>
               <tr>
                 <td class="day">23 Apr</td>
                 <td><span class="tick" style="background: #00782a"></span>Writer / Literary figure</td>
                 <td>Shakespeare's birthday, and World Book Day</td>
-                <td class="count">199</td>
               </tr>
               <tr>
                 <td class="day">1 May</td>
                 <td><span class="tick" style="background: #6950a1"></span>Social reform &amp; activism</td>
                 <td>May Day</td>
-                <td class="count">148</td>
               </tr>
               <tr>
                 <td class="day">10 May</td>
                 <td><span class="tick" style="background: #6950a1"></span>Visual artist</td>
                 <td>the National Gallery opened on this day in 1824</td>
-                <td class="count">101</td>
               </tr>
               <tr>
                 <td class="day">29 May</td>
                 <td><span class="tick" style="background: #6950a1"></span>Exploration &amp; travel</td>
                 <td>Everest was climbed on this day in 1953</td>
-                <td class="count">16</td>
               </tr>
               <tr>
                 <td class="day">All Jun</td>
                 <td><span class="tick" style="background: #0098d4"></span>Pride Month</td>
                 <td>Pride, marking the Stonewall uprising of 1969</td>
-                <td class="count">68</td>
               </tr>
               <tr>
                 <td class="day">7 Jun</td>
                 <td><span class="tick" style="background: #0098d4"></span>Politician &amp; government</td>
                 <td>the Great Reform Act became law on this day in 1832</td>
-                <td class="count">68</td>
               </tr>
               <tr>
                 <td class="day">20 Jun</td>
                 <td><span class="tick" style="background: #0098d4"></span>Exiles &amp; emigres</td>
                 <td>World Refugee Day, and Refugee Week around it</td>
-                <td class="count">75</td>
               </tr>
               <tr>
                 <td class="day">22 Jun</td>
                 <td><span class="tick" style="background: #0098d4"></span>Scientist</td>
                 <td>the Royal Observatory at Greenwich was founded on this day in 1675</td>
-                <td class="count">71</td>
               </tr>
               <tr>
                 <td class="day">5 Jul</td>
                 <td><span class="tick" style="background: #9b0056"></span>Medicine &amp; healthcare</td>
                 <td>the NHS began on this day in 1948</td>
-                <td class="count">53</td>
               </tr>
               <tr>
                 <td class="day">27 Jul</td>
                 <td><span class="tick" style="background: #9b0056"></span>Sportsperson</td>
                 <td>London 2012 opened on this day, mid-Wimbledon</td>
-                <td class="count">79</td>
               </tr>
               <tr>
                 <td class="day">25 Aug</td>
                 <td><span class="tick" style="background: #00a4a7"></span>Music</td>
                 <td>Notting Hill Carnival, on the bank holiday weekend</td>
-                <td class="count">136</td>
               </tr>
               <tr>
                 <td class="day">7 Sep</td>
                 <td><span class="tick" style="background: #003688"></span>Emergency services</td>
                 <td>the Blitz began on this day in 1940</td>
-                <td class="count">32</td>
               </tr>
               <tr>
                 <td class="day">20 Sep</td>
                 <td><span class="tick" style="background: #003688"></span>Architecture &amp; design</td>
                 <td>Open House, when London's buildings open their doors</td>
-                <td class="count">66</td>
               </tr>
               <tr>
                 <td class="day">29 Sep</td>
                 <td><span class="tick" style="background: #003688"></span>Religion</td>
                 <td>Michaelmas, the quarter day the legal year still opens around</td>
-                <td class="count">46</td>
               </tr>
               <tr>
                 <td class="day">11 Nov</td>
                 <td><span class="tick" style="background: #5bbd72"></span>Military</td>
                 <td>Remembrance Day</td>
-                <td class="count">79</td>
               </tr>
               <tr>
                 <td class="day">19 Nov</td>
                 <td><span class="tick" style="background: #5bbd72"></span>Men of London</td>
                 <td>International Men's Day</td>
-                <td class="count">284</td>
               </tr>
               <tr>
                 <td class="day">28 Nov</td>
                 <td><span class="tick" style="background: #5bbd72"></span>Education</td>
                 <td>the University of London was chartered on this day in 1836</td>
-                <td class="count">52</td>
               </tr>
               <tr>
                 <td class="day">All Dec</td>
                 <td><span class="tick" style="background: #f3a9bb"></span>Performing arts</td>
                 <td>panto season</td>
-                <td class="count">134</td>
               </tr>
             </tbody>
           </table>
@@ -949,7 +888,7 @@
           </li>
           <li>
             <strong>Only as good as the catalogue's fields.</strong> Roles are
-            free text and inconsistent, and the sex field records 95 men as
+            free text and inconsistent, and the sex field records dozens of men as
             <code>object</code>, which is why subject type gets preferred to it
             wherever a category needs to know.
           </li>
@@ -995,6 +934,5 @@
         }
       } catch (e) {}
     </script>
-    <script data-goatcounter="https://MYCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   </body>
 </html>

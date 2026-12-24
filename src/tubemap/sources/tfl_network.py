@@ -1,12 +1,7 @@
 """How the stations connect: which stations each line serves, and in what order.
 
 `load(conn)` is the entry point - it fetches every line's route sequence from
-the TfL Unified API and versions it into the database.
-
-The companion source is `tfl_stations`, which carries where the stations are.
-Unlike that feed, this comes back as JSON over HTTPS rather than a zip of CSVs,
-so nothing is written to or read from disk: the API response goes straight into
-a DataFrame and on to `db.ingest`.
+the TfL Unified API. `tfl_stations` is the source for where the stations are.
 """
 
 import hashlib
@@ -16,18 +11,14 @@ import re
 import sqlite3
 
 import polars as pl
-import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
 
 from .. import db
+from .retry import retrying_session
 
 API = "https://api.tfl.gov.uk"
 SOURCE = "tfl_network"
 
-# Every mode that appears on the printed map. Asking for them by mode rather
-# than naming lines means a future rename - as happened when the Overground
-# lines were christened in 2024 - is picked up without a code change.
+# Asked for by mode rather than by line, so a renamed line needs no code change.
 MODES = "tube,elizabeth-line,dlr,overground"
 
 # The Unified API reports no colour for a line, so they are pinned here from
@@ -54,8 +45,7 @@ COLOURS = {
     "windrush": "#ED1B00",
 }
 
-# For a line TfL has added or renamed since. The page cannot draw a line with no
-# colour at all, and would show nothing rather than one line short.
+# For a line TfL has added since: the page cannot draw a line with no colour.
 UNKNOWN_COLOUR = "#5D6061"
 
 LINES = {
@@ -70,20 +60,13 @@ ROUTE_SEQUENCE = {
 }
 
 
-# Unregistered callers get 50 requests a minute and a full fetch makes about 40,
-# so two builds in quick succession will trip the limit. The waits add up to more
-# than a minute for that reason - a 429 means wait, not fail. An error on TfL's
-# side is retried the same way: one bad reply in 40 should not cost a build.
-session = requests.Session()
-session.mount("https://", HTTPAdapter(max_retries=Retry(
-    total=5, backoff_factor=5, backoff_max=60, status_forcelist=(429, 500, 502, 503, 504))))
+# Callers without a key get 50 requests a minute and a full fetch makes about 40,
+# so two builds in a row will be told to wait.
+session = retrying_session()
 
 
 def _get(path: str) -> list | dict:
-    """Call the Unified API, passing an app key if one is in the environment.
-
-    Setting TFL_APP_KEY raises the rate limit and skips the waiting altogether.
-    """
+    """Call the Unified API, passing an app key if TFL_APP_KEY is set."""
     key = os.environ.get("TFL_APP_KEY")
     response = session.get(f"{API}{path}", params={"app_key": key} if key else None, timeout=30)
     response.raise_for_status()
@@ -93,11 +76,9 @@ def _get(path: str) -> list | dict:
 def _runs(stops: list[tuple], covered: set[frozenset]) -> list[list[tuple]]:
     """Split a branch into its maximal runs of track not already covered.
 
-    TfL reports the same physical branch once per direction, with the stops
-    reversed and the branch ids renumbered, so the second direction is almost
-    entirely a repeat. Comparing undirected pairs of stations lets us keep only
-    the track a direction genuinely adds, rather than drawing most of the
-    network twice.
+    TfL reports each branch once per direction, so the second is almost entirely
+    a repeat. Comparing undirected pairs of stations keeps only the track a
+    direction adds, rather than drawing most of the network twice.
     """
     runs, run = [], []
     for a, b in zip(stops, stops[1:]):
@@ -116,10 +97,9 @@ def _runs(stops: list[tuple], covered: set[frozenset]) -> list[list[tuple]]:
 def _stop(stop: dict) -> tuple:
     """Return a stop as (station_id, top_most_parent_id, name).
 
-    TfL now and then names a platform where it means the station, and such a stop
-    has neither the station's id nor its hub: New Cross has arrived as
-    9100NWCRELL1. The id says which station that is part of, 910GNWCRELL, and
-    looking the station up gives whatever sits at the top of it, HUBNWX.
+    TfL sometimes names a platform where it means the station: New Cross has
+    arrived as 9100NWCRELL1. The id says which station that is part of,
+    910GNWCRELL, and looking that up gives its hub, HUBNWX.
     """
     if "stationId" in stop:
         return stop["stationId"], stop.get("topMostParentId"), stop["name"]
@@ -187,15 +167,10 @@ def fetch() -> tuple[pl.DataFrame, pl.DataFrame]:
 
 
 def load(conn: sqlite3.Connection) -> dict[str, dict]:
-    """Fetch the network and version it into the database.
-
-    Returns the per-table counts of row versions inserted and closed, so an
-    unchanged network reports zeros across the board.
-    """
+    """Fetch the network and version it into the database."""
     lines, sequence = fetch()
 
-    # The API stamps no feed version, so we make one: an unchanged network
-    # hashes the same, which is what keeps a re-run from writing anything.
+    # The API stamps no feed version, so a hash of the content stands in for one.
     payload = json.dumps([lines.to_dicts(), sequence.to_dicts()], sort_keys=True)
     load_id = db.start_load(conn, SOURCE, hashlib.sha256(payload.encode()).hexdigest()[:16])
 

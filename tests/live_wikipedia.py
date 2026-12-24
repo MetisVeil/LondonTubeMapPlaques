@@ -5,7 +5,7 @@
 
 import unittest
 
-from utils.sources.wikipedia import fetch_articles, station_titles
+from tubemap.sources.wikipedia import fetch_articles, station_titles
 
 
 class LiveWikipedia(unittest.TestCase):

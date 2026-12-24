@@ -2,7 +2,7 @@
 -- one: who it commemorates, what they did, and how far the walk is.
 --
 -- The attribution itself lives in the plaque_stations table, which is computed
--- rather than queried - see utils/derived/plaque_stations.py.
+-- rather than queried - see tubemap/derived/plaque_stations.py.
 --
 -- The filter drops plaques with nobody named or no role recorded, which is what
 -- makes this the view to build a themed map from. Query plaque_stations instead

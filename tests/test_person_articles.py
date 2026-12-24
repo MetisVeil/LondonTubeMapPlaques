@@ -6,8 +6,8 @@ from unittest import mock
 
 import requests
 
-from utils.derived.person_articles import build, portraits, store, subjects
-from utils.sources import wikipedia
+from tubemap.derived.person_articles import build, portraits, store, subjects
+from tubemap.sources import wikipedia
 
 
 class PersonArticles(unittest.TestCase):
@@ -36,7 +36,7 @@ class PersonArticles(unittest.TestCase):
                      ("v", "Nobody", "url", None, "Nobody was.")])
         assert portraits(conn) == {"u": "portrait.jpg"}
 
-        # An outage reaches handler.main, which reports it, and the last articles stay.
+        # An outage reaches tubemap.build, which reports it, and the last articles stay.
         with mock.patch.object(wikipedia, "fetch_articles", side_effect=requests.ConnectionError):
             with self.assertRaises(requests.RequestException):
                 build(conn)

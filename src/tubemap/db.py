@@ -1,9 +1,8 @@
-"""Point-in-time (SCD type 2) storage for the TfL station data.
+"""SQLite storage that keeps every past version of a row (SCD type 2).
 
-Each table keeps the full history of every row. A row version records the load
-it first appeared in (`valid_from_load`) and the load that replaced or removed
-it (`valid_to_load`, which stays NULL while the version is the live one), so
-re-ingesting an unchanged CSV writes nothing at all.
+A row version records the load it first appeared in (`valid_from_load`) and the
+load that replaced or removed it (`valid_to_load`, NULL while it is live), so
+loading an unchanged feed again writes nothing.
 
 Every table also gets a `current_<table>` view showing only the live versions.
 """
@@ -17,6 +16,12 @@ import polars as pl
 DB_PATH = Path(__file__).resolve().parents[1] / "data" / "london.db"
 SQL_DIR = Path(__file__).resolve().parent / "sql"
 
+# A feed that suddenly loses more than this share of its rows is taken for a
+# broken download, not news. Ten rows are always allowed, for the small tables.
+# If a feed really has shrunk this far, raise it for the one build that loads it.
+MAX_GONE = 0.10
+MAX_GONE_ROWS = 10
+
 
 def _cols(names: list[str]) -> str:
     """Comma-separate column names, quoted so keywords like "From" stay safe."""
@@ -25,7 +30,6 @@ def _cols(names: list[str]) -> str:
 
 def get_connection(db_path: Path = DB_PATH) -> sqlite3.Connection:
     """Open the database, creating the `loads` table on first use."""
-    # data/ is not committed, so it is missing on a fresh clone or CI runner.
     Path(db_path).parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(db_path)
     conn.execute("PRAGMA foreign_keys = ON")
@@ -55,8 +59,10 @@ def ingest(conn: sqlite3.Connection, df: pl.DataFrame, table: str,
 
     The comparison is one SQL EXCEPT in each direction, which compares whole
     rows and counts two NULLs as equal:
-      * a CSV row that is not already live -> inserted as a new version
-      * a live row that is not in the CSV  -> closed off (it changed, or it is gone)
+      * a new row that is not already live  -> inserted as a new version
+      * a live row that is not in the feed  -> closed off (it changed, or it is gone)
+
+    Raises, leaving the table alone, if too many of the live rows are gone.
     """
     cols, keys = _cols(key_cols + attr_cols), _cols(key_cols)
     typed = ", ".join(f'"{c}" TEXT' for c in key_cols + attr_cols)
@@ -87,6 +93,15 @@ def ingest(conn: sqlite3.Connection, df: pl.DataFrame, table: str,
         df.rows(),
     )
 
+    # By key, so that a feed which rewords every row does not count as losing them.
+    live = conn.execute(f'SELECT COUNT(*) FROM "current_{table}"').fetchone()[0]
+    gone = conn.execute(f"""
+        SELECT COUNT(*) FROM (SELECT {keys} FROM "current_{table}"
+                              EXCEPT SELECT {keys} FROM "new_{table}")""").fetchone()[0]
+    if gone > max(MAX_GONE_ROWS, live * MAX_GONE):
+        raise ValueError(f"{table}: {gone} of {live} rows are missing from this download, "
+                         "which looks broken, so nothing was changed")
+
     # Close before inserting: a changed row would briefly have two live versions,
     # which the unique index forbids.
     closed = conn.execute(f"""
@@ -115,15 +130,20 @@ def ingest(conn: sqlite3.Connection, df: pl.DataFrame, table: str,
 
 def ingest_csv(conn: sqlite3.Connection, csv_path: Path, table: str,
                key_cols: list[str], attr_cols: list[str], load_id: int) -> dict[str, int]:
-    """Read a CSV and store it with `ingest`."""
-    return ingest(conn, pl.read_csv(csv_path), table, key_cols, attr_cols, load_id)
+    """Read a CSV and store it with `ingest`.
+
+    Every column is read as text. Guessing types from the first rows fails on a
+    column that turns non-numeric later, and rewrites 1 as 1.0 when one value
+    gains a decimal, which would look like every row had changed.
+    """
+    return ingest(conn, pl.read_csv(csv_path, infer_schema_length=0),
+                  table, key_cols, attr_cols, load_id)
 
 
 def apply_sql(conn: sqlite3.Connection, sql_dir: Path = SQL_DIR) -> list[str]:
     """Run every .sql file in `sql_dir`, in filename order.
 
-    The files drop and recreate their views, so this is safe to run on every
-    build and picks up any edits to a view definition.
+    The files drop and recreate their views, so every build picks up any edits.
     """
     applied = []
     for path in sorted(sql_dir.glob("*.sql")):

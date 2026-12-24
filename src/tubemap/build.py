@@ -1,13 +1,6 @@
-"""Entry point for the whole pipeline.
+"""The whole pipeline, start to finish: download, store, derive, write the page's JSON.
 
-Run it from src/ as a module, so that `utils` is importable:
-
-    cd src && python -m handler.main
-
-Each source fetches its data and versions it into the database; the .sql files
-in utils/sql/ then rebuild the derived views on top, and the map the web page
-draws is written out last. Nothing under src/data/ is committed to git, so this
-is also what you run after cloning the repo.
+    PYTHONPATH=src python -m tubemap.build
 """
 
 import shutil
@@ -15,10 +8,10 @@ from pathlib import Path
 
 import requests
 
-from utils import db
-from utils.derived import (mapdata, person_articles, plaque_stations,
-                           station_articles, subject_facts)
-from utils.sources import plaques, tfl_network, tfl_stations
+from . import db
+from .derived import (exports, mapdata, person_articles, plaque_stations,
+                      station_articles, subject_facts)
+from .sources import plaques, tfl_network, tfl_stations
 
 # Every source exposes SOURCE and load(conn). Add new ones here.
 SOURCES = [tfl_stations, tfl_network, plaques]
@@ -30,7 +23,7 @@ LOOKUPS = {"subjects": subject_facts, "people": person_articles, "stations": sta
 
 
 def build(db_path=db.DB_PATH) -> None:
-    """Refresh every source into the database, then rebuild the derived views."""
+    """Refresh every source into the database, then write the map from it."""
     conn = db.get_connection(db_path)
     try:
         for source in SOURCES:
@@ -56,11 +49,11 @@ def build(db_path=db.DB_PATH) -> None:
             for field, value in report.items():
                 print(f"  {field:16} {value}")
 
-        for field, value in mapdata.export_stations(conn).items():
+        for field, value in exports.export_stations(conn).items():
             print(f"  {field:16} {value}")
 
         print("\ncategories:")
-        for field, value in mapdata.export_categories(conn).items():
+        for field, value in exports.export_categories(conn).items():
             print(f"  {field:16} {value}")
 
         print("\nmap:")

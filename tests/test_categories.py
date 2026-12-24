@@ -9,9 +9,9 @@ from unittest import mock
 
 import requests
 
-from utils.derived.categories import (ENOUGH, bare_weeks, explain, in_season, occasion_text,
-                                      parse, when, why)
-from utils.sources import wikipedia
+from tubemap.derived.categories import (ENOUGH, explain, in_season, occasion_text, parse,
+                                        when, why)
+from tubemap.sources import wikipedia
 
 FULL, THIN = dict.fromkeys(range(ENOUGH)), dict.fromkeys(range(ENOUGH - 1))
 YEAR = [{"name": "IWD", "group": "Special", "when": when("8 March"), "stations": FULL},
@@ -82,7 +82,3 @@ class Categories(unittest.TestCase):
         assert why(YEAR[4], YEAR, day(2026, 5, 4)) == (          # a turn borrows the next date
             "This week's map - next on the calendar is October")
         assert why(YEAR[4], [YEAR[4]], day(2026, 5, 4)) == "This week's map"
-
-    def test_bare_weeks(self):
-        assert bare_weeks(YEAR, 2027) == 45      # one date and one month reach 7 weeks
-        assert bare_weeks([YEAR[2]], 2027) == 52  # a theme with no occasion reaches nothing

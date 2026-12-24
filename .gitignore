@@ -2,7 +2,7 @@
 .venv/
 __pycache__/
 
-# The database and downloads, rebuilt by handler.main
+# The database and downloads, rebuilt by tubemap.build
 /src/data/
 
 # Local settings and editor files

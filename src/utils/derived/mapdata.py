@@ -1,9 +1,9 @@
 """Assemble the JSON that d3-tube-map draws, and write it out for the web page.
 
 `export(conn)` is the entry point. It reads the network views, lays the stations
-out on the octilinear grid, applies whatever hand-tuning `layout_overrides.json`
+out on the octilinear grid, applies whatever hand-tuning `config/layout_overrides.json`
 carries, checks the result against the library's own geometry rules, and writes
-src/web/map.json.
+src/web/data/map.json.
 """
 
 import collections
@@ -18,14 +18,19 @@ from pathlib import Path
 
 from . import categories, layout, person_articles, station_articles
 
-SRC_DIR = Path(__file__).resolve().parents[2]          # src/
-MAP_PATH = SRC_DIR / "web" / "map.json"
-CATEGORIES_PATH = SRC_DIR / "web" / "categories.json"
-STATIONS_PATH = SRC_DIR / "web" / "stations.json"
-PEOPLE_PATH = SRC_DIR / "web" / "people.json"
-CATEGORIES_SOURCE = SRC_DIR / "role_categories.md"
-SEASON_PATH = SRC_DIR / "web" / "season.json"
-OVERRIDES_PATH = SRC_DIR / "layout_overrides.json"
+ROOT = Path(__file__).resolve().parents[3]
+
+# Edited by hand.
+CATEGORIES_SOURCE = ROOT / "config" / "role_categories.md"
+OVERRIDES_PATH = ROOT / "config" / "layout_overrides.json"
+
+# Written by the build, and read by the page.
+WEB_DATA = ROOT / "src" / "web" / "data"
+MAP_PATH = WEB_DATA / "map.json"
+CATEGORIES_PATH = WEB_DATA / "categories.json"
+STATIONS_PATH = WEB_DATA / "stations.json"
+PEOPLE_PATH = WEB_DATA / "people.json"
+SEASON_PATH = WEB_DATA / "season.json"
 
 # Chosen by sweeping: the smallest grid on which every branch still routes, with
 # room left for the corners. Bigger only spreads the outskirts further apart.
@@ -547,7 +552,7 @@ def export_people(conn: sqlite3.Connection, themes: list[dict],
 def export_season(themes: list[dict], path: Path = SEASON_PATH, today=None) -> str:
     """Write the one theme to open the map with, for the page to pick up.
 
-    A file of its own because categories.json is 1.5MB - six times the map - and
+    A file of its own because categories.json is 1.2MB - four times the map - and
     is only worth fetching once someone opens the menu. Which theme it is gets
     decided here rather than in the browser, because the build knows how long
     its own answer has to last; `categories.in_season` is where that is worked

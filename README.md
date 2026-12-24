@@ -1,148 +1,106 @@
 # London Tube Map: Blue Plaques
 
-[![View the live map](https://img.shields.io/badge/View_the_live_map-0019A8?style=for-the-badge&logo=githubpages&logoColor=white)](https://metisveil.github.io/LondonTubeMapPlaques/)
+**[View the live map](https://metisveil.github.io/LondonTubeMapPlaques/)**
 
-London's [blue plaques](https://www.english-heritage.org.uk/visit/blue-plaques/)
-mark the buildings where notable people lived and worked — over 1,000 across the
-capital, from a scheme begun in 1866 and now run by English Heritage. They are
-scattered in a way that makes them hard to visit deliberately.
+London has thousands of commemorative plaques, scattered in a way that makes them
+hard to visit on purpose. This project attributes each one to its nearest
+stations and draws the result as a tube map, where themed maps swap the station
+names for the people commemorated nearby.
 
-The Underground — opened 1863, now 11 lines and 272 stations — is the shape
-Londoners already use to think about the city. This project puts the two
-together: every plaque is attributed to the stations nearest it, and the result
-is drawn as a tube map. Data from [Open Plaques](https://openplaques.org/posts/data)
-and [TfL](https://api.tfl.gov.uk); the diagram is generated, not TfL's.
+The data is live from [Open Plaques](https://openplaques.org/posts/data),
+[TfL](https://api.tfl.gov.uk), Wikipedia and Wikidata. The diagram is generated
+here; it is not TfL's. [How this map is made](src/web/methodology.html) explains
+the method in full.
 
-## Running it
+## Run it
 
-The virtualenv lives at the repo root, the code in `src/`.
+View the map from a fresh clone, no build needed:
+
+```sh
+cd src/web && python3 -m http.server 8000     # then open http://localhost:8000
+```
+
+Rebuild it from the live feeds (Python 3.12):
 
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-
-# Download the feeds, version changes into SQLite, rebuild views, write the map
 PYTHONPATH=src .venv/bin/python -m handler.main
-
-# View it
-cd src/web && python3 -m http.server 8000
 ```
 
-The build writes `src/data/london.db`, which is gitignored — so run it after
-cloning. Use the venv's `python` and `-m` (not a file path), so `src/` lands on
-`sys.path` rather than `src/handler/`.
+Run the tests, which need no network:
 
-The JSON under `src/web/` is generated but committed, so <http://localhost:8000>
-works straight from a clone without a build. Drag to pan, scroll to zoom, click
-a station for what the map knows about it — the station itself, or the person a
-themed map has put there.
+```sh
+PYTHONPATH=src .venv/bin/python -m unittest discover tests
+```
 
-Options, top left, holds two switches and a link to `src/web/methodology.html`,
-a standalone page explaining where the data comes from, how a plaque is
-attributed to a station, how the diagram is drawn, how the people are chosen and
-how the calendar picks the map that opens:
+TfL allows 50 requests a minute without a key and a build makes about 40. Set
+`TFL_APP_KEY` to avoid waiting when you build twice in a row.
 
-* **Overground lines** — off to start with. Hiding the six Overground lines
-  takes with them the 83 stations only they call at, and drops the interchange
-  rings from 23 tube stops whose only connection was one of them.
-* **Dark mode** — on by default; the toggle is the way back to light. TfL's
-  line colours mostly survive the flip, bar the few too dark to make out and
-  the Northern line's black, which is ink rather than a colour. The choice is
-  recorded in `localStorage` so the methodology page opens in the same theme;
-  the map itself still starts dark either way.
-
-The page is plain HTML — no build step, no node_modules — loading
-[d3-tube-map](https://github.com/johnwalley/d3-tube-map) from a CDN. It pins
-d3 v6: d3-tube-map 1.5.0 depends on `d3: "5 - 6"` and breaks on v7.
-
-## Layout
+## Where things are
 
 ```
+config/
+  role_categories.md      the themed maps: edit this to add or change one
+  layout_overrides.json   hand-placed stations, applied over the generated layout
 src/
-├── handler/main.py                entry point: every source, then the views, then the map
-├── layout_overrides.json          hand-tuning, applied on top of the generated layout
-├── role_categories.md             the themed maps on offer — edit this to add one
-├── utils/
-│   ├── db.py                      versioned (SCD type 2) SQLite storage
-│   ├── derived/
-│   │   ├── distances.py           haversine distances between coordinates
-│   │   ├── layout.py              the octilinear geometry: place, route, validate, label
-│   │   ├── mapdata.py             assembles src/web/map.json
-│   │   ├── categories.py          role_categories.md -> the themed maps
-│   │   ├── station_articles.py    each station's own Wikipedia article
-│   │   ├── person_articles.py     each plaque subject's, and their portrait
-│   │   ├── subject_facts.py       what Wikidata and Wikipedia know about each subject
-│   │   └── plaque_stations.py     which station each plaque belongs to
-│   ├── sources/
-│   │   ├── plaques.py             Open Plaques London dump: find, download, load
-│   │   ├── tfl_stations.py        TfL station data: names, coordinates
-│   │   ├── tfl_network.py         TfL route sequences: which stations each line calls at
-│   │   └── wikipedia.py           portraits, station photographs, article openings
-│   └── sql/                       derived views, reapplied on every build
-└── web/                           the map, as a static page
+  handler/main.py         the build, start to finish
+  utils/sources/          downloads: Open Plaques, TfL stations, TfL routes, Wikipedia
+  utils/db.py             SQLite storage that keeps every past version of a row
+  utils/sql/              views over that database
+  utils/derived/          everything worked out from it: distances, layout, themes, articles
+  web/                    the page, plain HTML with no build step
+  web/data/               written by the build and committed: do not edit by hand
+tests/
 ```
 
-## Where the shape comes from
+A build downloads the feeds into `src/data/london.db`, matches each plaque to its
+three nearest stations within a kilometre, looks up the people and stations on
+Wikipedia, and writes the five files in `src/web/data/`. If Wikipedia or Wikidata
+is down it keeps what the last build found; if TfL or Open Plaques is, it stops
+and changes nothing on the site.
 
-The 19 lines, 421 stations and 580 stretches of track are live TfL data. The
-*positions* are not: the real Tube map is a copyrighted design, licensed through
-[Pindar Creative](https://www.pindarcreative.co.uk/tfl-map-licensing-packages.html)
-on terms forbidding any alteration — renaming stations included — so this draws
-its own diagram of the same network.
+## Add a themed map
 
-d3-tube-map will not accept an arbitrary polyline: every segment must run along
-one of the eight compass points, and a change of direction needs its own node
-one incoming plus one outgoing step past the end of the run. So
-`utils/derived/layout.py` earns the geometry in four passes:
+Edit `config/role_categories.md`. No code changes are needed.
 
-* **place** — project each station, then pull it towards the centre by the
-  square root of its distance. Beck's map gives the centre most of the room and
-  squeezes the ends of the lines; without that compression the grid would need
-  ~1000 cells to keep Covent Garden and Leicester Square apart, and would be
-  mostly empty. Stations then take an integer cell, busiest first, so
-  interchanges land where they asked to.
-* **route** — join each pair with straight runs and corners, trying short
-  sequences before long ones and preferring the shortest drawn line, which is
-  what puts the diagonals in. A line leaves a station the way it arrived, so
-  turning happens in between; four corners is a full reversal, the worst any
-  line asks for.
-* **validate** — a port of the library's own `populateLineDirections`, run over
-  every branch before the JSON is written, so a geometry mistake fails the build
-  rather than the browser.
-* **label** — measure each name into a rectangle and score it on what it would
-  cover. Landing on another name costs more than crossing a line: two names on
-  top of each other are unreadable, where a name over a line is merely untidy.
-  Crowded stations choose first, then the worst few are re-placed.
+```
+## Arts & Literature                        a group, which also gets a map of its own
+- Music                                     a themed map
+  - composer                                a role, as the plaque words it
+  - occupation: musician                    or any rule from the table below
+  - when: 25 August - Notting Hill Carnival
+```
 
-The build reports `0 overlapping, 56 close to a line`. The overlap count is
-exact; the line count is pessimistic, treating a line as filling every cell it
-crosses.
+A map takes every man or woman who matches **any** of its rules.
 
-Improve the generated layout in `src/layout_overrides.json`, applied last and so
-surviving a rebuild. Stations are keyed as `map.json` keys them, and
-`shiftNormal` holds two lines apart where they share track:
+| Rule | Matches |
+| --- | --- |
+| `subject_type`, `gender`, `colour`, `area`, `series` | that column of the plaque, exactly |
+| `organisation` | part of the name of a body that put the plaque up |
+| `occupation` | what Wikidata says the person did, from the list in `subject_facts.py` |
+| `wikipedia` | part of the name of a Wikipedia category the person is in |
+| `except` | leaves out anyone in a matching Wikipedia category |
+| `when` | not a match, but when the map opens by itself: a day (`8 March - note`) or a whole month (`June - note`) |
+| `about` | the Wikipedia article that explains the occasion |
+
+A month-long map takes its whole month, ahead of any single day inside it.
+
+## Move a station
+
+Add it to `config/layout_overrides.json`, keyed as in `src/web/data/map.json`.
+`shiftNormal` holds a line to one side where it shares track with another.
 
 ```json
 {
   "stations": { "Bank": { "coords": [104, -66], "labelPos": "E" } },
-  "lines":    { "circle": { "shiftNormal": 1 } }
+  "lines": { "circle": { "shiftNormal": 1 } }
 }
 ```
 
-## The plaques
+## Query the data
 
-`sources/plaques.py` finds the latest London dump linked from
-[Open Plaques](https://openplaques.org/posts/data) — 3,781 plaques, 3,675
-positioned — and versions it into the `plaques` table.
-
-`derived/plaque_stations.py` attributes each to the **three** nearest stations:
-one call measures every station against every plaque, 421 by 3,675, and the
-ranking is a sort down each column. Anything over a kilometre out is dropped,
-keeping 3,238. Three rather than one, because the closest station is not always
-the one a person would use, and a map wanting a *different* plaque at every
-station needs somewhere to fall back to.
-
-The `station_plaques` view joins the three, and is the one to query:
+After a build, `station_plaques` is the view to start from:
 
 ```sql
 SELECT station_name, person, role, distance_m
@@ -151,180 +109,33 @@ WHERE rank = 1 AND role = 'composer'
 ORDER BY distance_m;
 ```
 
-`role` is `lead_subject_primary_role`, filled in for 3,186 plaques and running
-to 1,091 distinct values — poet, novelist, actor, composer, singer — which is
-what a map of musicians or politicians gets built from.
-
-The view drops plaques with nobody named or no role. Plenty of what survives
-commemorates a place or a thing rather than a person; `subject_type` separates
-them, where `man` and `woman` are the people. Prefer it to `gender`, which
-records 95 men as `object`. An absent value in the dump is an empty field, which
-would reach SQLite as `''` and quietly defeat every `IS NULL` test, so the
-loader nulls those.
-
-## The themed maps
-
-The triangle at the top right opens the list — Music, Women of London,
-Politician & government. Picking one relabels every station it has somebody for
-and fades the rest.
-
-That list comes from `src/role_categories.md`, and **that file is the only thing
-to edit to add a category** — no code changes. Three levels:
-
-```
-## Arts & Literature          a group, which also becomes a map of its own
-- Music                       a category within it
-  - composer                  a role, matched against the plaque's
-  - subject_type: woman       or a column and value, for anything not a role
-```
-
-Roles match case-insensitively with curly apostrophes folded to straight ones —
-otherwise an easy way to list a role that silently matches nothing. A
-`field: value` entry may use any of these; anything else is rejected by name
-rather than ignored:
-
-| Field | What it does |
-| --- | --- |
-| `subject_type`, `gender`, `colour`, `area`, `series` | matches that column of the plaque exactly |
-| `organisation` | matches part of the name of a body that put the plaque up |
-| `occupation` | matches what Wikidata says the subject did, from the list in `subject_facts.py` |
-| `wikipedia` | matches part of the name of a Wikipedia category the subject is in |
-| `except` | leaves out anyone in a Wikipedia category matching this |
-| `when` | the day or month the map opens by itself: `8 March - International Women's Day` |
-| `about` | the Wikipedia article explaining that occasion |
-
-Each group gets a combined map as well as its parts, since several categories
-are thin alone but good together. Only `man` and `woman` are included, so
-plaques for churches, public houses and bomb sites stay out.
-
-A station shows one name, and a person appears once. The nearest pairings go
-first and the rest fall back to the second or third station recorded for that
-plaque — which is what those were kept for, so Music fills 131 stations where
-only about 80 have a musician as their single nearest plaque.
-
-The result goes to `src/web/categories.json`, separate from the map so adding a
-category does not rewrite it, and fetched only when the menu is first opened.
-
-## What the panel says
-
-Clicking anything on the map answers the same way, because from the outside it
-is the same click: a photograph, a name, a line saying what it is, Wikipedia's
-opening paragraph and a link to the rest. What changes is only which of the two
-things a station is at that moment — under a themed map it stands for whoever
-the theme put there, and everywhere else, including at every station a theme has
-nobody for, it is just itself.
-
-For a person that is `derived/person_articles.py`, and it is the easy half: the
-plaque already carries the subject's Wikipedia URL, so there is nothing to
-resolve and the lookup is only for the content. 2,047 of the 2,049 subjects the
-plaques name have an article; the 1,159 who reach a themed map go to
-`src/web/people.json`, 500KB.
-
-That module also fetches the **portraits**, which is most of the point of it.
-`derived/categories.py` used to scrape one Wikipedia page per person — over a
-thousand requests a build — and now reads them out of the table, which is filled twenty
-at a time. A few hundred subjects have only a non-free image, which the API
-serves when asked for by `pilicense=any`; a second pass does that for them alone,
-so a free portrait is always preferred.
-
-### Finding a station's article
-
-The station half is the hard one. Wikipedia files London's stations under
-three conventions — `Oval tube station`, `Stratford station`, `Abbey Road DLR
-station` — and the bare name usually belongs to the district instead, so
-guessing is both easy and quiet: `Aldgate station` is a closed station in
-Somerset. `derived/station_articles.py` settles it two ways.
-
-[List of London Underground stations][list] names the article for every one of
-the 272 tube stations, which is authoritative and covers the ambiguous ones. Its
-table is keyed by the station's display name, and where a name appears twice —
-the two Edgware Roads, and the pairs of platforms Wikipedia splits Hammersmith
-and Paddington into — the article naming the most of the lines actually through
-that station wins. The list is consulted only for stations the Underground calls
-at: Bethnal Green and West Hampstead each name a tube station *and* a separate
-Overground one, which has an article of its own.
-
-[list]: https://en.wikipedia.org/wiki/List_of_London_Underground_stations
-
-Everything else — the Overground, the DLR, the Elizabeth line — is tried against
-each convention in turn, and the first candidate that both exists and reads as a
-station is taken. Two tests do the filtering. Requiring "station" in the resolved
-title keeps the districts out: `Cyprus DLR station` is a stop on the map,
-`Cyprus` is in the Mediterranean. Rejecting Wikipedia's disambiguation pages
-keeps out the ones that exist *because* the name is shared — `Woolwich station`
-is one sentence saying it may refer to two others, and `Woolwich railway
-station`, a candidate further down, is the Elizabeth line stop with a photograph
-on it.
-
-All 421 stations resolve, every one with a photograph. One call to
-`wikipedia.fetch_articles` does the lookup and the content together — a title
-with no article behind it is simply absent from the reply, which makes the same
-request the test of whether a guessed name exists.
-
-The result goes to `src/web/stations.json`, 300KB. Like `people.json` it is
-fetched only on demand — the two together on the first click, since neither is
-any use to a map nobody has clicked yet, and either one failing leaves the panel
-a paragraph short rather than breaking it.
-
-## The database
-
-`src/data/london.db` keeps the full history of every row. A version records the
-load it first appeared in (`valid_from_load`) and the load that replaced it
-(`valid_to_load`), so re-running against an unchanged feed writes nothing at
-all. Each table has a `current_<table>` view of live rows, and `loads` records
-every ingestion run.
-
-Two sources feed it. `tfl_stationdata` is the zip of CSVs TfL publish, giving
-station names and coordinates; the extracted CSVs are deleted once loaded.
-`tfl_network` is the Unified API, giving lines and their running order.
-Unregistered callers get 50 requests a minute and a build makes about 40, so two
-builds in quick succession will pause and retry; `TFL_APP_KEY` avoids the wait.
-
-The views in `utils/sql/` join the two. The wrinkle: the API calls Euston
-`940GZZLUEUS` while the station data files it under its hub code `HUBEUS`.
-Falling back to `topMostParentId` is what resolves every stop on all 19 lines
-onto a row with coordinates.
+Every downloaded table also has a `current_<table>` view of its live rows. The
+table itself keeps the old ones, and `loads` lists each download.
 
 ## Deployment
 
-`.github/workflows/deploy.yml` publishes `src/web/` to GitHub Pages at
-<https://metisveil.github.io/LondonTubeMapPlaques/>. A push to
-`main` deploys what is committed; a daily schedule (04:00 UTC) and
-`workflow_dispatch` run the self-checks, refresh the feeds, commit the
-regenerated JSON with `[skip ci]`, then deploy. A TfL or Open Plaques failure
-stops the build and leaves the site as it was; a Wikipedia or Wikidata one only
-means that part keeps what the last build stored. Since `src/data/` is
-gitignored, the workflow caches `london.db` between runs so the version history
-rolls forward instead of resetting each time. Each run also keeps a copy for 90
-days as the `london-db` artifact, which the next run falls back to if the cache
-has gone; `gh run download --name london-db --dir src/data` fetches it by hand.
+`.github/workflows/deploy.yml` publishes `src/web/` to GitHub Pages. A push
+runs the tests and deploys what is committed. Every day at 04:00 UTC it also
+rebuilds the data, commits it and deploys that.
 
-## Credits
+To run your own copy: fork it, set Pages to deploy from GitHub Actions, optionally
+add a `TFL_APP_KEY` secret, and put your own contact address in `HEADERS` in
+`src/utils/sources/wikipedia.py`.
 
-The page carries these under Options, top left; in full:
+The database is kept in the Actions cache, with a 90-day backup as the
+`london-db` artifact. To fetch it:
+`gh run download --name london-db --dir src/data`.
 
-* **[Open Plaques](https://openplaques.org)** — the reason this project exists.
-  It started from noticing how many blue plaques London has and how scattered
-  they are to go and see; Open Plaques had already catalogued thousands, and the
-  tube map was the shape that let all of them be looked at together. The data is
-  public domain under [PDDL 1.0](https://opendatacommons.org/licenses/pddl/1-0/)
-  and they ask for no credit at all, which is all the more reason to give it.
-  Being a volunteer catalogue rather than a company, the useful way to support
-  it is not money but [adding a missing plaque](https://openplaques.org/plaques/new),
-  a photo to one unphotographed, or
-  [flagging an error](https://openplaques.org/posts/contact).
-* **[d3-tube-map](https://github.com/johnwalley/d3-tube-map)** by John Walley,
-  BSD-3-Clause — draws tube maps in the London Underground style, and is what
-  makes a diagram of one's own possible rather than a re-drawing of TfL's.
-* **Transport for London** — Powered by TfL Open Data. Contains OS data ©
-  Crown copyright and database rights 2016, and Geomni UK Map data © and
-  database rights 2019. The [Unified API](https://api.tfl.gov.uk) and station
-  data feed supply every line, stop and coordinate here, under the Open
-  Government Licence v2.0 with TfL's own amendments.
-* **[D3](https://d3js.org)** by Mike Bostock — v6.7.0, BSD-3-Clause, which is
-  what d3-tube-map 1.5.0 wants. (D3 relicensed to ISC at v7.)
-* **Wikipedia** — the portrait beside each name, from the page's infobox; each
-  station's own photograph and the opening of its article; and the article
-  behind a calendar occasion. Those images carry their own licences, which vary
-  image by image and are not all free for re-use; anyone publishing this map
-  publicly should check rather than assume.
+## Credits and licences
+
+* **[Open Plaques](https://openplaques.org)** - the plaques, public domain under
+  [PDDL 1.0](https://opendatacommons.org/licenses/pddl/1-0/). They are volunteers:
+  [add a missing plaque](https://openplaques.org/plaques/new).
+* **Transport for London** - Powered by TfL Open Data. Contains OS data © Crown
+  copyright and database rights 2016, and Geomni UK Map data © and database
+  rights 2019. Used under the Open Government Licence v2.0 with TfL's amendments.
+* **[d3-tube-map](https://github.com/johnwalley/d3-tube-map)** by John Walley and
+  **[D3](https://d3js.org)** v6 by Mike Bostock, both BSD-3-Clause. d3-tube-map
+  does not work with D3 v7.
+* **Wikipedia** - article text and images. Each image has its own licence and
+  some are not free to reuse, so check before republishing them.

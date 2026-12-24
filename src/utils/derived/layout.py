@@ -23,7 +23,6 @@ COMPASS = {
     "N": (0, 1), "NE": (1, 1), "E": (1, 0), "SE": (1, -1),
     "S": (0, -1), "SW": (-1, -1), "W": (-1, 0), "NW": (-1, 1),
 }
-BEARINGS = {vector: name for name, vector in COMPASS.items()}
 
 EARTH_RADIUS_M = 6_371_000.0
 LONDON_LAT = 51.5
@@ -35,12 +34,12 @@ LONDON_LAT = 51.5
 # and Leicester Square apart, and the result would be mostly empty space.
 COMPRESSION = 0.5
 
-# Label sizes in grid units, measured off the rendered page. The library draws
-# text at 1.96 line widths, and a line width is 0.8 of a grid cell.
 # The library draws a line offset from its own coordinates by shiftNormal, so
 # this is needed to know where the ink actually lands.
 LINE_WIDTH_MULTIPLIER = 0.8
 
+# Label sizes in grid units, measured off the rendered page. The library draws
+# text at 1.96 line widths, and a line width is 0.8 of a grid cell.
 LABEL_CHAR_WIDTH = 0.9
 LABEL_LINE_HEIGHT = 1.7
 LABEL_OFFSET = 1.5
@@ -81,13 +80,6 @@ def parallel(a: tuple, b: tuple) -> bool:
 def bearing(vector: tuple) -> str | None:
     """Return the compass name of a vector, or None if it lies off the eight points."""
     return next((name for name, v in COMPASS.items() if parallel(v, vector)), None)
-
-
-def octant(vector: tuple) -> tuple:
-    """Return the compass vector closest in angle to `vector`."""
-    length = math.hypot(*vector) or 1.0
-    return max(COMPASS.values(),
-               key=lambda v: (v[0] * vector[0] + v[1] * vector[1]) / (length * math.hypot(*v)))
 
 
 def legal_turn(incoming: tuple, outgoing: tuple) -> bool:

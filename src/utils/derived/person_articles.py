@@ -100,32 +100,3 @@ def build(conn: sqlite3.Connection) -> dict:
         "portraits": sum(1 for row in rows if row[3]),
         "summaries": sum(1 for row in rows if row[4]),
     }
-
-
-if __name__ == "__main__":
-    import sqlite3 as _sqlite3
-
-    conn = _sqlite3.connect(":memory:")
-    conn.executescript("""
-        CREATE TABLE current_plaques (lead_subject_wikipedia TEXT);
-        INSERT INTO current_plaques VALUES
-            ('https://en.wikipedia.org/wiki/Ada_Lovelace'),
-            ('https://en.wikipedia.org/wiki/Ada_Lovelace'),
-            ('https://en.wikipedia.org/wiki/Jimi_Hendrix'),
-            (NULL);
-    """)
-    assert subjects(conn) == {
-        "https://en.wikipedia.org/wiki/Ada_Lovelace": "Ada Lovelace",
-        "https://en.wikipedia.org/wiki/Jimi_Hendrix": "Jimi Hendrix"}
-
-    # A percent-encoded title, which is how an apostrophe reaches the dump.
-    conn.execute("INSERT INTO current_plaques VALUES "
-                 "('https://en.wikipedia.org/wiki/Bridget_O%27Connor')")
-    assert subjects(conn)["https://en.wikipedia.org/wiki/Bridget_O%27Connor"] \
-        == "Bridget O'Connor"
-
-    assert portraits(conn) == {}         # no table yet
-    store(conn, [("u", "Ada Lovelace", "url", "portrait.jpg", "Ada was."),
-                 ("v", "Nobody", "url", None, "Nobody was.")])
-    assert portraits(conn) == {"u": "portrait.jpg"}
-    print("ok")

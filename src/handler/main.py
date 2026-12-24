@@ -6,8 +6,8 @@ Run it from src/ as a module, so that `utils` is importable:
 
 Each source fetches its data and versions it into the database; the .sql files
 in utils/sql/ then rebuild the derived views on top, and the map the web page
-draws is written out last. Nothing under data/ is committed to git, so this is
-also what you run after cloning the repo.
+draws is written out last. Nothing under src/data/ is committed to git, so this
+is also what you run after cloning the repo.
 """
 
 import shutil

@@ -206,24 +206,3 @@ def load(conn: sqlite3.Connection) -> dict[str, dict]:
         )
     conn.commit()
     return counts
-
-
-if __name__ == "__main__":
-    a, b, c, d = (("a", None, "A"), ("b", None, "B"), ("c", None, "C"), ("d", None, "D"))
-    assert _runs([a, b, c], set()) == [[a, b, c]]
-    assert _runs([a, b, c, d], {frozenset("bc")}) == [[a, b], [c, d]]     # a gap splits it
-    assert _runs([c, b, a], {frozenset("ab"), frozenset("bc")}) == []     # all seen, backwards
-
-    assert _stop({"id": "x", "stationId": "940GZZLUEUS", "topMostParentId": "HUBEUS",
-                  "name": "Euston"}) == ("940GZZLUEUS", "HUBEUS", "Euston")
-
-    asked = []
-
-    def _get(path):      # stands in for the API from here on
-        asked.append(path)
-        return {"id": "HUBNWX"}
-
-    assert _stop({"id": "9100NWCRELL1", "topMostParentId": "9100NWCRELL1",
-                  "name": "New Cross"}) == ("910GNWCRELL", "HUBNWX", "New Cross")
-    assert asked == ["/StopPoint/910GNWCRELL"]
-    print("ok")

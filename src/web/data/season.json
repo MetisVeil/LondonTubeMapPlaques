@@ -22,7 +22,6 @@
    "distance_m": 21,
    "wikipedia": "https://en.wikipedia.org/wiki/Willie_Rushton",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Willie_Rushton.jpg?width=640",
-   "plaque_photo": "https://s0.geograph.org.uk/geophotos/02/28/35/2283566_2a6cc7d5.jpg",
    "label": "Willie\nRushton"
   },
   "CoventGarden": {
@@ -32,7 +31,6 @@
    "distance_m": 32,
    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Wyndham_(actor)",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Charles_Wyndham.jpg?width=640",
-   "plaque_photo": "https://farm4.staticflickr.com/3459/3984603401_fed81de1bb_z.jpg",
    "label": "Charles\nWyndham"
   },
   "Shadwell": {
@@ -42,7 +40,6 @@
    "distance_m": 41,
    "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kid_Berg",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Jack_Kid_Berg.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack-Berg-blue-plaque.png?width=640",
    "label": "Jack (Kid)\nBerg"
   },
   "Marylebone": {
@@ -52,7 +49,6 @@
    "distance_m": 42,
    "wikipedia": "https://en.wikipedia.org/wiki/John_Betjeman",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_John_Betjeman_(1906-1984).jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/48643179026_92f58caf91_z.jpg",
    "label": "John\nBetjeman"
   },
   "RussellSquare": {
@@ -62,7 +58,6 @@
    "distance_m": 46,
    "wikipedia": "https://en.wikipedia.org/wiki/David_Letterman",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Letterman_with_his_Individual_Peabody_at_the_75th_Annual_Peabody_Awards_(cropped).jpg?width=640",
-   "plaque_photo": "https://farm9.staticflickr.com/8108/8573716639_126aee9f68_z.jpg",
    "label": "David\nLetterman"
   },
   "BaronsCourt": {
@@ -72,7 +67,6 @@
    "distance_m": 51,
    "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Legat",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fille_Mal_Gardee_-Anna_Pavlova_as_Lise,_Nikolai_Legat_as_Colas_-circa_1910.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolai_Gustavovich_Legat_plaque_(Hammersmith_and_Fulham_Historic_Buildings_Group).jpg?width=640",
    "label": "Nikolai\nGustavovich\nLegat"
   },
   "NorthwoodHills": {
@@ -82,7 +76,6 @@
    "distance_m": 54,
    "wikipedia": "https://en.wikipedia.org/wiki/Elton_John",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elton_John_2011_Shankbone_2.JPG?width=640",
-   "plaque_photo": null,
    "label": "Elton John"
   },
   "Hammersmith": {
@@ -92,7 +85,6 @@
    "distance_m": 56,
    "wikipedia": "https://en.wikipedia.org/wiki/Rik_Mayall",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e1/Rik_Mayall_obit.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rik_Mayall_plaque_in_Hammersmith.jpg?width=640",
    "label": "Rik Mayall"
   },
   "TottenhamCourtRoad": {
@@ -102,7 +94,6 @@
    "distance_m": 58,
    "wikipedia": "https://en.wikipedia.org/wiki/Eduardo_Paolozzi",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/NewtonBlakePaolozzi1.jpg?width=640",
-   "plaque_photo": "https://farm5.staticflickr.com/4805/32869109948_9caf567b1e_z.jpg",
    "label": "Eduardo\nLuigi\nPaolozzi"
   },
   "Borough": {
@@ -112,7 +103,6 @@
    "distance_m": 69,
    "wikipedia": "https://en.wikipedia.org/wiki/Pete_Waterman",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Petewaterman.JPG?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Stock_Aitken_Waterman_plaque_7_Vine_Yard_London_SE1_1QL_London_Borough_of_Southwark.jpg?width=640",
    "label": "Pete\nWaterman"
   },
   "RegentsPark": {
@@ -122,7 +112,6 @@
    "distance_m": 83,
    "wikipedia": "https://en.wikipedia.org/wiki/Marie_Tempest",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Marie_Tempest%2C_stage_actress_%28SAYRE_9234%29.jpg/960px-Marie_Tempest%2C_stage_actress_%28SAYRE_9234%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Marie_Tempest_(1864-1942_Actress_lived_here_1899-1902_-_post_2020_restoration.jpg?width=640",
    "label": "Marie\nTempest"
   },
   "ActonCentral": {
@@ -132,7 +121,6 @@
    "distance_m": 88,
    "wikipedia": "https://en.wikipedia.org/wiki/Adam_Faith",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_Faith_headshot.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_Faith_birthplace_plaque_4_East_Churchfield_Road_Acton_London_W3_7LL.jpg?width=640",
    "label": "Adam Faith"
   },
   "LeicesterSquare": {
@@ -142,7 +130,6 @@
    "distance_m": 91,
    "wikipedia": "https://en.wikipedia.org/wiki/John_Logie_Baird",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Logie_Baird_in_1917.jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/52671876682_c1da795fb0_z.jpg",
    "label": "John Logie\nBaird"
   },
   "BakerStreet": {
@@ -152,7 +139,6 @@
    "distance_m": 97,
    "wikipedia": "https://en.wikipedia.org/wiki/Kenneth_Williams",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kenneth_Williams_signature.svg/960px-Kenneth_Williams_signature.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kenneth_Williams_1926-1988_Comic_Actor_lived_here_in_Flat_62_1963-1970.jpg?width=640",
    "label": "Kenneth\nWilliams"
   },
   "WoodLane": {
@@ -162,7 +148,6 @@
    "distance_m": 106,
    "wikipedia": "https://en.wikipedia.org/wiki/Harry_Worth_(actor,_born_1917)",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/6/65/Harry_Worth.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry_Worth_plaque.jpg?width=640",
    "label": "Harry Worth"
   },
   "OxfordCircus": {
@@ -172,7 +157,6 @@
    "distance_m": 110,
    "wikipedia": null,
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/BBC.svg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Broadcasting_Corporation_1942_-_1957.jpg?width=640",
    "label": "British\nBroadcasting\nCorporation"
   },
   "HighStreetKensington": {
@@ -182,7 +166,6 @@
    "distance_m": 116,
    "wikipedia": "https://en.wikipedia.org/wiki/Mrs_Patrick_Campbell",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/MrsPatrickCampbell-pre1897.jpg?width=640",
-   "plaque_photo": "https://farm9.staticflickr.com/8324/8386645567_38222e0ee1_z.jpg",
    "label": "Mrs.\nPatrick\nCampbell"
   },
   "Rotherhithe": {
@@ -192,7 +175,6 @@
    "distance_m": 125,
    "wikipedia": "https://en.wikipedia.org/wiki/Tommy_Steele",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommy_Steel_1957.jpg?width=640",
-   "plaque_photo": "https://farm6.staticflickr.com/5592/14797805199_e2f4fd920e_z.jpg",
    "label": "Tommy\nSteele"
   },
   "WarwickAvenue": {
@@ -202,7 +184,6 @@
    "distance_m": 131,
    "wikipedia": "https://en.wikipedia.org/wiki/Fred_Barnes_(performer)",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Fred_Jester_Barnes_sheet_music.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": null,
    "label": "Fred Barnes"
   },
   "Richmond": {
@@ -212,7 +193,6 @@
    "distance_m": 134,
    "wikipedia": "https://en.wikipedia.org/wiki/Margi_Clarke",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Margi_Clarke.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/52381798227_39ae4f39ee_z.jpg",
    "label": "Margi\nClarke"
   },
   "GreenPark": {
@@ -222,7 +202,6 @@
    "distance_m": 135,
    "wikipedia": "https://en.wikipedia.org/wiki/Frances_Burney",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frances_d%27Arblay_(%27Fanny_Burney%27)_by_Edward_Francisco_Burney.jpg?width=640",
-   "plaque_photo": "https://farm3.staticflickr.com/2737/4535540814_2902f4f197_z.jpg",
    "label": "Frances\nBurney"
   },
   "Monument": {
@@ -232,7 +211,6 @@
    "distance_m": 137,
    "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Pope",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Pope_by_Michael_Dahl.jpg?width=640",
-   "plaque_photo": "https://farm8.staticflickr.com/7803/46508305865_ca7a1c067b_z.jpg",
    "label": "Alexander\nPope"
   },
   "FinchleyRoad": {
@@ -242,7 +220,6 @@
    "distance_m": 137,
    "wikipedia": "https://en.wikipedia.org/wiki/Lindsay_Anderson",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/b/b1/Lindsay_anderson.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lindsay_Anderson_plaque.jpg?width=640",
    "label": "Lindsay\nAnderson"
   },
   "EdgwareRoad_940GZZLUERC": {
@@ -252,7 +229,6 @@
    "distance_m": 139,
    "wikipedia": "https://en.wikipedia.org/wiki/Austin_Rudd",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Rudd_Family_Memorial_to_the_West_of_the_Church_of_Saint_Lawrence%2C_Morden_%2802%29.jpg/960px-Rudd_Family_Memorial_to_the_West_of_the_Church_of_Saint_Lawrence%2C_Morden_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Austin_Rudd_plaque.jpg?width=640",
    "label": "Austin Rudd"
   },
   "WoodgrangePark": {
@@ -262,7 +238,6 @@
    "distance_m": 140,
    "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Holloway",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanley_Holloway.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanley-Holloway-blue-plaque-cropped.jpg?width=640",
    "label": "Stanley\nHolloway"
   },
   "PiccadillyCircus": {
@@ -272,7 +247,6 @@
    "distance_m": 141,
    "wikipedia": "https://en.wikipedia.org/wiki/Mary_Millington",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/3/37/Mary_Millington.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Come_Play_with_Me_starring_Mary_Millington_Britains_plaque_41_Great_Windmill_Street_W1D_7NB.jpg?width=640",
    "label": "Mary\nMillington"
   },
   "Queensway": {
@@ -282,7 +256,6 @@
    "distance_m": 146,
    "wikipedia": "https://en.wikipedia.org/wiki/Eric_Sykes",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/a/a6/Eric_Sykes_publicity_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/49853459918_f5cb990e1b_z.jpg",
    "label": "Eric Sykes"
   },
   "BondStreet": {
@@ -292,7 +265,6 @@
    "distance_m": 146,
    "wikipedia": "https://en.wikipedia.org/wiki/Edward_Lear",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edwardlear.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Lear_green_plaque.jpg?width=640",
    "label": "Edward Lear"
   },
   "GreatPortlandStreet": {
@@ -302,7 +274,6 @@
    "distance_m": 180,
    "wikipedia": "https://en.wikipedia.org/wiki/Sidney_Bechet",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bechet.gif?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidney_Bechet_1897-1959_New_Orleans_Jazz_Pioneer_Saxophonist_&_Clarinetist_lived_here_1922.jpg?width=640",
    "label": "Sidney\nBechet"
   },
   "WalthamstowCentral": {
@@ -312,7 +283,6 @@
    "distance_m": 186,
    "wikipedia": "https://en.wikipedia.org/wiki/Mark_Watson",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Watson_Eleven_Book_Launch_(cropped).jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Watson_Comedian,_Author,_Solid_Gold_Legend_and_Not_a_Cult_Leader_Performed_Here_31st_March_2021.jpg?width=640",
    "label": "Mark Watson"
   },
   "GoodgeStreet": {
@@ -322,7 +292,6 @@
    "distance_m": 187,
    "wikipedia": "https://en.wikipedia.org/wiki/Olaudah_Equiano",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olaudah_Equiano_-_Project_Gutenberg_eText_15399.png?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Olaudah_Equiano_The_African_1745-1797_Abolitionist_lived_at_this_address_in_1788.jpg?width=640",
    "label": "Olaudah\nEquiano"
   },
   "NottingHillGate": {
@@ -332,7 +301,6 @@
    "distance_m": 198,
    "wikipedia": "https://en.wikipedia.org/wiki/Marie_Rambert",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Marie_Rambert_%281959%29.jpg/960px-Marie_Rambert_%281959%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballet_Rambert_blue_plaque.jpg?width=640",
    "label": "Marie\nRambert"
   },
   "Highgate": {
@@ -342,7 +310,6 @@
    "distance_m": 211,
    "wikipedia": "https://en.wikipedia.org/wiki/Peter_Sellers",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Sellers_at_home_in_Belgravia,_London,_1973.jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/49868275952_718585be33_z.jpg",
    "label": "Peter\nSellers"
   },
   "EarlsCourt": {
@@ -352,7 +319,6 @@
    "distance_m": 214,
    "wikipedia": "https://en.wikipedia.org/wiki/Ellen_Terry",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ellen_Terry_1892.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ELLEN_TERRY_1847-1928_ACTRESS_lived_here.jpg?width=640",
    "label": "Ellen Terry"
   },
   "Pimlico": {
@@ -362,7 +328,6 @@
    "distance_m": 214,
    "wikipedia": "https://en.wikipedia.org/wiki/Laurence_Olivier",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurence_Olivier_-_1961_-_Boston.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/LAURENCE_OLIVIER_1907\u20131989_Actor_and_Director_lived_here_as_a_child.jpg?width=640",
    "label": "Laurence\nOlivier"
   },
   "Hampstead": {
@@ -372,7 +337,6 @@
    "distance_m": 215,
    "wikipedia": "https://en.wikipedia.org/wiki/Alastair_Sim",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alastair-sim-laird-in-geordie.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alastair_Sim_1900-1976_actor_lived_here_1953-1975.jpg?width=640",
    "label": "Alastair\nSim"
   },
   "Blackfriars": {
@@ -382,7 +346,6 @@
    "distance_m": 224,
    "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/On_10th_March_1613_William_Shakespeare_purchased_lodgings_in_the_Blackfriars_Gatehouse_located_near_this_site.jpg?width=640",
    "label": "William\nShakespeare"
   },
   "CrystalPalace": {
@@ -392,7 +355,6 @@
    "distance_m": 227,
    "wikipedia": "https://en.wikipedia.org/wiki/Ira_Aldridge",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ira_AldridgebyNorthcote.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/IRA_ALDRIDGE_1807-1867_Shakespearian_Actor_'The_African_Roscius'_lived_here.jpg?width=640",
    "label": "Ira\nAldridge"
   },
   "Embankment": {
@@ -402,7 +364,6 @@
    "distance_m": 230,
    "wikipedia": "https://en.wikipedia.org/wiki/David_Garrick",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Garrick_by_Thomas_Gainsborough.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Adelphi_LCC_stone_tablet.jpg?width=640",
    "label": "David\nGarrick"
   },
   "KingsCrossStPancras": {
@@ -412,7 +373,6 @@
    "distance_m": 237,
    "wikipedia": "https://en.wikipedia.org/wiki/Lou_Reed",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lou_reed.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lou_Reed_Iggy_Pop_Mick_Rock_plaque_at_The_Scala_275_Pentonville_Road_London_N1_9NL.jpg?width=640",
    "label": "Lewis Allan\nReed"
   },
   "GoldhawkRoad": {
@@ -422,7 +382,6 @@
    "distance_m": 247,
    "wikipedia": "https://en.wikipedia.org/wiki/Larry_Grayson",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/'Shut_that_door',_Larry_Grayson_in_Nuneaton_-_geograph.org.uk_-_8136361_remix.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry_Grayson_plaque_Shepherd's_Bush_Empire_211_Shepherd's_Bush_Green_London_W12_8TT.jpg?width=640",
    "label": "Larry\nGrayson"
   },
   "BelsizePark": {
@@ -432,7 +391,6 @@
    "distance_m": 259,
    "wikipedia": "https://en.wikipedia.org/wiki/David_Devant",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Devant_magician.png?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Devant_1868-1941_Magician_lived_here_in_Flat_No.1.jpg?width=640",
    "label": "David\nDevant"
   },
   "SouthKensington": {
@@ -442,7 +400,6 @@
    "distance_m": 263,
    "wikipedia": "https://en.wikipedia.org/wiki/Nigel_Playfair",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/5/50/Nigel_Playfair.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm8.staticflickr.com/7341/16430830175_9fbea93b3d_z.jpg",
    "label": "Nigel\nPlayfair"
   },
   "BrentCross": {
@@ -452,7 +409,6 @@
    "distance_m": 264,
    "wikipedia": "https://en.wikipedia.org/wiki/Little_Tich",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Tich,_1893.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Tich_(Harry_Relph)_1867-1928_music_hall_comedian_lived_and_died_here.jpg?width=640",
    "label": "Harry Relph"
   },
   "Bermondsey": {
@@ -462,7 +418,6 @@
    "distance_m": 268,
    "wikipedia": "https://en.wikipedia.org/wiki/Paul_McCartney",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_McCartney_black_and_white_2010.jpg?width=640",
-   "plaque_photo": null,
    "label": "Paul\nMcCartney"
   },
   "MaidaVale": {
@@ -472,7 +427,6 @@
    "distance_m": 275,
    "wikipedia": "https://en.wikipedia.org/wiki/Alec_Guinness",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alec_Guinness_6_Allan_Warren.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Alec_Guinness_plaque.jpg?width=640",
    "label": "Alec\nGuinness"
   },
   "GloucesterRoad": {
@@ -482,7 +436,6 @@
    "distance_m": 276,
    "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Beerbohm_Tree",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beerbohm_Tree.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Herbert_Beerbohm_Tree_1853-1917_Actor-Manager_lived_here.jpg?width=640",
    "label": "Herbert\nBeerbohm\nTree"
   },
   "HollandPark": {
@@ -492,7 +445,6 @@
    "distance_m": 279,
    "wikipedia": "https://en.wikipedia.org/wiki/Dusty_Springfield",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dusty_Springfield.png?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dusty_Springfield_OBE_1939-1999_singer_lived_here_1968-1972.jpg?width=640",
    "label": "Dusty\nSpringfield"
   },
   "CanadaWater": {
@@ -502,7 +454,6 @@
    "distance_m": 286,
    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Caine",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Caine_-_Viennale_2012_g.jpg?width=640",
-   "plaque_photo": "https://s0.geograph.org.uk/photos/49/73/497396_1f35d43e.jpg",
    "label": "Michael\nCaine"
   },
   "Farringdon": {
@@ -512,7 +463,6 @@
    "distance_m": 288,
    "wikipedia": "https://en.wikipedia.org/wiki/Robert_W._Paul",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_William_Paul.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_W._Paul_plaque.jpg?width=640",
    "label": "Robert W.\nPaul"
   },
   "HydeParkCorner": {
@@ -522,7 +472,6 @@
    "distance_m": 292,
    "wikipedia": "https://en.wikipedia.org/wiki/Lillie_Langtry",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lillie_langtry.JPG?width=640",
-   "plaque_photo": "https://farm3.staticflickr.com/2271/32990995945_9b82300605_z.jpg",
    "label": "Lillie\nLangtry"
   },
   "CamdenTown": {
@@ -532,7 +481,6 @@
    "distance_m": 293,
    "wikipedia": "https://en.wikipedia.org/wiki/Humphrey_Jennings",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Director_Humphrey_Jennings_stretches_to_touch_a_piece_of_sculpture_in_Poets%27_Corner_in_Westminster_Abbey%2C_as_he_suggests_a_shot_for_camera_operator_Chick_Fowle_of_the_Crown_Film_Unit_in_January_1941._D1861_%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "plaque_photo": "https://farm8.staticflickr.com/7448/8730850577_084fd93e05_z.jpg",
    "label": "Humphrey\nJennings"
   },
   "ShepherdsBush": {
@@ -542,7 +490,6 @@
    "distance_m": 299,
    "wikipedia": "https://en.wikipedia.org/wiki/Albert_Chevalier",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert-Chevalier.jpg?width=640",
-   "plaque_photo": "https://farm9.staticflickr.com/8702/17329526846_a551d1d5ee_z.jpg",
    "label": "Albert\nChevalier"
   },
   "HampsteadHeath": {
@@ -552,7 +499,6 @@
    "distance_m": 300,
    "wikipedia": "https://en.wikipedia.org/wiki/Monty_Python",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Monty_python_collage.jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/54543723451_9a24ce9c27_z.jpg",
    "label": "Monty\nPython"
   },
   "NineElms": {
@@ -562,7 +508,6 @@
    "distance_m": 304,
    "wikipedia": "https://en.wikipedia.org/wiki/Dus\u00e9_Mohamed_Ali",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Duse_Mohamed.png?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/DUS\u00c9_MOHAMED_ALI_1866\u20131945_Journalist_and_Pan-Africanist_lived_in_Flat_55.jpg?width=640",
    "label": "Dus\u00e9\nMohamed Ali"
   },
   "CharingCross": {
@@ -572,7 +517,6 @@
    "distance_m": 304,
    "wikipedia": "https://en.wikipedia.org/wiki/John_Maria_Gatti",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Site_of_the_Adelphi_Theatre_Restaurant_owned_by_the_Swiss-Italian_Gatti_family.jpg/960px-Site_of_the_Adelphi_Theatre_Restaurant_owned_by_the_Swiss-Italian_Gatti_family.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "plaque_photo": "https://farm2.staticflickr.com/1677/23623631519_3a964ff3dc_z.jpg",
    "label": "John Maria\nGatti"
   },
   "MarbleArch": {
@@ -582,7 +526,6 @@
    "distance_m": 306,
    "wikipedia": "https://en.wikipedia.org/wiki/Lily_Elsie",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lily_Elsie_(Mrs_Bullough)_by_Sir_James_Jebusa_Shannon.jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/53509279796_ae47827ebe_z.jpg",
    "label": "Lily Elsie"
   },
   "Angel": {
@@ -592,7 +535,6 @@
    "distance_m": 311,
    "wikipedia": "https://en.wikipedia.org/wiki/Derek_Jarman",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jarman.jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/51789028657_82c0727113_z.jpg",
    "label": "Derek\nJarman"
   },
   "Waterloo": {
@@ -602,7 +544,6 @@
    "distance_m": 323,
    "wikipedia": "https://en.wikipedia.org/wiki/Mona_Inglesby",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Inglesby_as_Giselle_43.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Open_Plaques_plaqueid=49085.jpg?width=640",
    "label": "Mona\nInglesby"
   },
   "SloaneSquare": {
@@ -612,7 +553,6 @@
    "distance_m": 324,
    "wikipedia": "https://en.wikipedia.org/wiki/No\u00ebl_Coward",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Noel_Coward_Allan_warren.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_No\u00ebl_Coward_author_composer_and_actor_lived_here_1930-1956.jpg?width=640",
    "label": "No\u00ebl Coward"
   },
   "BowRoad": {
@@ -622,7 +562,6 @@
    "distance_m": 326,
    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Coborn",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/1892_Charles_Coborn.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Coborn_DSCN3428.jpg?width=640",
    "label": "Charles\nCoborn"
   },
   "Westminster": {
@@ -632,7 +571,6 @@
    "distance_m": 329,
    "wikipedia": "https://en.wikipedia.org/wiki/Ignatius_Sancho",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignatius_Sancho,_1768.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignatius_Sancho_DSCN1761.jpg?width=640",
    "label": "Ignatius\nSancho"
   },
   "ElversonRoad": {
@@ -642,7 +580,6 @@
    "distance_m": 333,
    "wikipedia": "https://en.wikipedia.org/wiki/Cecil_Hepworth",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cecil_M._Hepworth_1915.jpg?width=640",
-   "plaque_photo": null,
    "label": "Cecil\nHepworth"
   },
   "LambethNorth": {
@@ -652,7 +589,6 @@
    "distance_m": 341,
    "wikipedia": "https://en.wikipedia.org/wiki/Ben_Greet",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Greet_as_Boomblehardt.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SIR_PHILIP_BEN_GREET_1857-1936_Actor-manager_lived_here_1920-1936.jpg?width=640",
    "label": "Philip Ben\nGreet"
   },
   "Kennington": {
@@ -662,7 +598,6 @@
    "distance_m": 342,
    "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Tramp_Essanay.jpg?width=640",
-   "plaque_photo": "https://farm8.staticflickr.com/7141/6549728721_4a2561145e_z.jpg",
    "label": "Charlie\nChaplin"
   },
   "KilburnHighRoad": {
@@ -672,7 +607,6 @@
    "distance_m": 349,
    "wikipedia": "https://en.wikipedia.org/wiki/William_Friese-Greene",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Williamfriesegreen.jpg?width=640",
-   "plaque_photo": null,
    "label": "William\nFriese-\nGreene"
   },
   "LancasterGate": {
@@ -682,7 +616,6 @@
    "distance_m": 354,
    "wikipedia": "https://en.wikipedia.org/wiki/Tommy_Handley",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Thomas_Reginald_%27Tommy%27_Handley_-_BBC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/TOMMY_HANDLEY_1892-1949_Radio_Comedian_lived_here.jpg?width=640",
    "label": "Tommy\nHandley"
   },
   "Temple": {
@@ -692,7 +625,6 @@
    "distance_m": 362,
    "wikipedia": "https://en.wikipedia.org/wiki/Ivor_Novello",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivor_Novello.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivor_Novello_Blue_Plaque_-_11_Aldwych.JPG?width=640",
    "label": "Ivor\nNovello"
   },
   "WoodsidePark": {
@@ -702,7 +634,6 @@
    "distance_m": 376,
    "wikipedia": "https://en.wikipedia.org/wiki/Spike_Milligan",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/3/31/Spike_Milligan_1990.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm6.staticflickr.com/5216/5479976889_b70eda27db_z.jpg",
    "label": "Spike\nMilligan"
   },
   "ShoreditchHighStreet": {
@@ -712,7 +643,6 @@
    "distance_m": 389,
    "wikipedia": "https://en.wikipedia.org/wiki/Bud_Flanagan",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/4/46/Bud-flanagan.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bud_Flanagan_1896-1968_Comedian_and_Leader_of_the_Crazy_Gang_born_here.jpg?width=640",
    "label": "Bud\nFlanagan"
   },
   "LeytonstoneHighRoad": {
@@ -722,7 +652,6 @@
    "distance_m": 392,
    "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hitchcock,_Alfred_02.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Joseph_Hitchcock_(Waltham_Forest_Heritage).jpg?width=640",
    "label": "Alfred\nHitchcock"
   },
   "WestbournePark": {
@@ -732,7 +661,6 @@
    "distance_m": 395,
    "wikipedia": "https://en.wikipedia.org/wiki/Joe_Strummer",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/11scenestrummer09.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Strummer_memorial_plaque_in_London.jpg?width=640",
    "label": "Joe\nStrummer"
   },
   "Stockwell": {
@@ -742,7 +670,6 @@
    "distance_m": 401,
    "wikipedia": "https://en.wikipedia.org/wiki/Lilian_Baylis",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian_Baylis.jpg?width=640",
-   "plaque_photo": "https://farm1.staticflickr.com/403/19444913293_b9e1814614_z.jpg",
    "label": "Lilian\nBaylis"
   },
   "GoldersGreen": {
@@ -752,7 +679,6 @@
    "distance_m": 411,
    "wikipedia": "https://en.wikipedia.org/wiki/Marie_Lloyd",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Lloyd_by_Langfier_Ltd.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Lloyd_(1870-1922)_music_hall_artiste_lived_here.jpg?width=640",
    "label": "Marie Lloyd"
   },
   "HighburyIslington": {
@@ -762,7 +688,6 @@
    "distance_m": 414,
    "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Phelps",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel_Phelps.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel_Phelps_1804-1878_tragedian_lived_here_(LCC_plaque).jpg?width=640",
    "label": "Samuel\nPhelps"
   },
   "Wimbledon": {
@@ -772,7 +697,6 @@
    "distance_m": 414,
    "wikipedia": "https://en.wikipedia.org/wiki/Jon_Pertwee",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jon_Pertwee.jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/55045532332_3e1942a5d9_z.jpg",
    "label": "Jon Pertwee"
   },
   "TufnellPark": {
@@ -782,7 +706,6 @@
    "distance_m": 415,
    "wikipedia": "https://en.wikipedia.org/wiki/Roger_Lloyd-Pack",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Roger_Lloyd-Pack_in_2011.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Lloyd_Pack_1944-2014_Actor_lived_here_1987-2014.jpg?width=640",
    "label": "Roger Lloyd\nPack"
   },
   "ChalkFarm": {
@@ -792,7 +715,6 @@
    "distance_m": 425,
    "wikipedia": "https://en.wikipedia.org/wiki/Jos\u00e9_Rizal",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jose_rizal_01.jpg?width=640",
-   "plaque_photo": "https://farm2.staticflickr.com/1930/44872849834_77f61e5ec1_z.jpg",
    "label": "Jos\u00e9 Rizal"
   },
   "ClaphamSouth": {
@@ -802,7 +724,6 @@
    "distance_m": 437,
    "wikipedia": "https://en.wikipedia.org/wiki/Gus_Elen",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gus_Elen_1900.jpg?width=640",
-   "plaque_photo": "https://farm1.staticflickr.com/592/23368738066_d06e570ec8_z.jpg",
    "label": "Gus Elen"
   },
   "FulhamBroadway": {
@@ -812,7 +733,6 @@
    "distance_m": 438,
    "wikipedia": "https://en.wikipedia.org/wiki/Kenneth_More",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kenneth_More_1969.jpg?width=640",
-   "plaque_photo": null,
    "label": "Kenneth\nMore"
   },
   "UptonPark": {
@@ -822,7 +742,6 @@
    "distance_m": 442,
    "wikipedia": "https://en.wikipedia.org/wiki/Bobby_Moore",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bobby_Moore_1969.jpg?width=640",
-   "plaque_photo": null,
    "label": "Bobby Moore"
   },
   "Victoria": {
@@ -832,7 +751,6 @@
    "distance_m": 444,
    "wikipedia": "https://en.wikipedia.org/wiki/Edith_Evans",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Edith_Evans_Allan_Warren.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_EDITH_EVANS_1888-1976_Actress_lived_here.JPG?width=640",
    "label": "Edith Evans"
   },
   "OldStreet": {
@@ -842,7 +760,6 @@
    "distance_m": 445,
    "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Weatherall",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Weatherall.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy_Weatherall_plaque_graffiti.jpg?width=640",
    "label": "Andrew\nWeatherall"
   },
   "Clapton": {
@@ -852,7 +769,6 @@
    "distance_m": 455,
    "wikipedia": "https://en.wikipedia.org/wiki/Harold_Pinter",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold-pinter-atp.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold_Pinter_CH_CBE_1930-2008_plaque_(Clapton_Pond_Neighbourhood_Action_Group).jpg?width=640",
    "label": "Harold\nPinter"
   },
   "Knightsbridge": {
@@ -862,7 +778,6 @@
    "distance_m": 455,
    "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/CassandraAusten-JaneAusten(c.1810)_hires.jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/49709860532_c9dda2d177_z.jpg",
    "label": "Jane Austen"
   },
   "Oval": {
@@ -872,7 +787,6 @@
    "distance_m": 458,
    "wikipedia": "https://en.wikipedia.org/wiki/Max_Wall",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/9/91/Comic_%26_actor_Max_Wall.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Wall_entertainer_1908-1990_was_born_here.jpg?width=640",
    "label": "Max Wall"
   },
   "ClaphamCommon": {
@@ -882,7 +796,6 @@
    "distance_m": 464,
    "wikipedia": "https://en.wikipedia.org/wiki/Marie_Kendall",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Miss_Marie_Kendall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_kendall%27s_plaque_2011.jpg?width=640",
    "label": "Marie\nKendall"
   },
   "KensingtonOlympia": {
@@ -892,7 +805,6 @@
    "distance_m": 465,
    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Powell",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/0/0e/MichaelPowell.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm3.staticflickr.com/2686/4313974564_cd691c0533_z.jpg",
    "label": "Michael\nPowell"
   },
   "HighamsPark": {
@@ -902,7 +814,6 @@
    "distance_m": 471,
    "wikipedia": "https://en.wikipedia.org/wiki/John_Dankworth",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John-dankworth-buxton-opera-house.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_John_Dankworth_CBE_(Waltham_Forest_Heritage).jpg?width=640",
    "label": "John\nDankworth"
   },
   "Leytonstone": {
@@ -912,7 +823,6 @@
    "distance_m": 480,
    "wikipedia": "https://en.wikipedia.org/wiki/Fanny_Cradock",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fanny_Cradock_Allan_Warren.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fanny_Craddock_(Waltham_Forest_Heritage).jpg?width=640",
    "label": "Fanny\nCradock"
   },
   "Haggerston": {
@@ -922,7 +832,6 @@
    "distance_m": 488,
    "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Campbell",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbell_and_Nicholls_1888.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Herbert_Campbell_(1844-1904)_comedian_lived_here.jpg?width=640",
    "label": "Herbert\nCampbell"
   },
   "PutneyBridge": {
@@ -932,7 +841,6 @@
    "distance_m": 489,
    "wikipedia": "https://en.wikipedia.org/wiki/Fred_Russell_(ventriloquist)",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/FredRussellBluePlaque.jpg?width=640",
-   "plaque_photo": "https://farm6.staticflickr.com/5601/15264391409_0efe23403c_z.jpg",
    "label": "Fred\nRussell"
   },
   "TurnhamGreen": {
@@ -942,7 +850,6 @@
    "distance_m": 493,
    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Flanders",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Flanders_and_Donald_Swann_1966.JPG?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Flanders_OBE_1922_-_1975_Actor,_Songwriter,_Performer,_Broadcaster_Lived_here_1971_-_1975.jpg?width=640",
    "label": "Michael\nFlanders"
   },
   "PeckhamRye": {
@@ -952,7 +859,6 @@
    "distance_m": 505,
    "wikipedia": "https://en.wikipedia.org/wiki/Alan_Cobham",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Cobham_(Bain_Collection).jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_ALAN_COBHAM_1894-1973_Aviator_was_born_here.jpg?width=640",
    "label": "Alan Cobham"
   },
   "Hoxton": {
@@ -962,7 +868,6 @@
    "distance_m": 513,
    "wikipedia": "https://en.wikipedia.org/wiki/Ben_Jonson",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Jonson_by_Abraham_van_Blyenberch.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Site_of_Pimlico_Hostelry_and_Pleasure_Gardens_London_N1.jpg?width=640",
    "label": "Ben Jonson"
   },
   "Limehouse": {
@@ -972,7 +877,6 @@
    "distance_m": 517,
    "wikipedia": "https://en.wikipedia.org/wiki/Victor_McLaglen",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor_McLaglen_in_Sea_Devils_trailer.jpg?width=640",
-   "plaque_photo": "https://farm4.staticflickr.com/3761/9426235937_7e1ec984e0_z.jpg",
    "label": "Victor\nMcLaglen"
   },
   "EalingCommon": {
@@ -982,7 +886,6 @@
    "distance_m": 522,
    "wikipedia": "https://en.wikipedia.org/wiki/Sid_James",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Sid_James_B%26W.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm3.staticflickr.com/2627/3877518936_ea33422d09_z.jpg",
    "label": "Sid James"
   },
   "StJamessPark": {
@@ -992,7 +895,6 @@
    "distance_m": 543,
    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Balcon",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Becky_Sharp_%281935%29_8_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm1.staticflickr.com/914/42503500765_cda1ab6200_z.jpg",
    "label": "Michael\nBalcon"
   },
   "ChiswickPark": {
@@ -1002,7 +904,6 @@
    "distance_m": 548,
    "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Hamilton_(writer)",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Patrick_Hamilton_%28writer%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm6.staticflickr.com/5764/21005569058_b86f49deeb_z.jpg",
    "label": "Patrick\nHamilton"
   },
   "ActonTown": {
@@ -1012,7 +913,6 @@
    "distance_m": 562,
    "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Haynes",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/4/49/Arthur_Haynes.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/49675917663_7708e1b9c8_z.jpg",
    "label": "Arthur\nHaynes"
   },
   "Canonbury": {
@@ -1022,7 +922,6 @@
    "distance_m": 580,
    "wikipedia": "https://en.wikipedia.org/wiki/George_Leybourne",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/92/GeorgeLeybourne1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Leybourne_Blue_Plaque.jpg?width=640",
    "label": "George\nLeybourne"
   },
   "WoodStreet": {
@@ -1032,7 +931,6 @@
    "distance_m": 582,
    "wikipedia": "https://en.wikipedia.org/wiki/Ian_Dury",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ian_Dury_1.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Blake_Ian_Drury_Peter_Greenaway_Ken_Russell_(Waltham_Forest_Heritage).jpg?width=640",
    "label": "Ian Dury"
   },
   "DenmarkHill": {
@@ -1042,7 +940,6 @@
    "distance_m": 589,
    "wikipedia": "https://en.wikipedia.org/wiki/Fred_Karno",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fredkarno.jpg?width=640",
-   "plaque_photo": null,
    "label": "Fred Karno"
   },
   "QueensPark": {
@@ -1052,7 +949,6 @@
    "distance_m": 596,
    "wikipedia": "https://en.wikipedia.org/wiki/Norman_Wisdom",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Norman_Wisdom_Peel_IoM_2005_-CCR27366-.jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/50038660117_3917d9da38_z.jpg",
    "label": "Norman\nWisdom"
   },
   "LondonFields": {
@@ -1062,7 +958,6 @@
    "distance_m": 621,
    "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Lee",
    "person_image": null,
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson_Lee_Actor,_theatre_manager_&_pantomime_writer_Lived_here_1851-1872.jpg?width=640",
    "label": "Nelson Lee"
   },
   "TootingBroadway": {
@@ -1072,7 +967,6 @@
    "distance_m": 644,
    "wikipedia": "https://en.wikipedia.org/wiki/Harry_Lauder",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry_Lauder_001.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SIR_HARRY_LAUDER_1870-1950_Music_Hall_Artiste_lived_here_1903-1911.jpg?width=640",
    "label": "Harry\nLauder"
   },
   "Balham": {
@@ -1082,7 +976,6 @@
    "distance_m": 718,
    "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Rutherford",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dame_Margaret_Rutherford_1960_publicity_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": null,
    "label": "Margaret\nRutherford"
   },
   "WestFinchley": {
@@ -1092,7 +985,6 @@
    "distance_m": 727,
    "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Grimaldi",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Grimaldi.jpg?width=640",
-   "plaque_photo": null,
    "label": "Joseph\nGrimaldi"
   },
   "ClaphamJunction": {
@@ -1102,7 +994,6 @@
    "distance_m": 729,
    "wikipedia": "https://en.wikipedia.org/wiki/Elsa_Lanchester",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/BrideofFrankenstein13B.jpg?width=640",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/55151495543_1a2e7a2a63_z.jpg",
    "label": "Elsa\nLanchester"
   },
   "WandsworthRoad": {
@@ -1112,7 +1003,6 @@
    "distance_m": 790,
    "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Dene",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dorothy_Dene_1880s.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/DOROTHY_DENE_1859_-_1899_ARTIST%27S_MODEL_AND_STAGE_ACTRESS_LIVED_HERE_1881_-_1887.jpg?width=640",
    "label": "Dorothy\nDene"
   },
   "Archway": {
@@ -1122,7 +1012,6 @@
    "distance_m": 820,
    "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Marvell",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Marvell.jpg?width=640",
-   "plaque_photo": "https://farm8.staticflickr.com/7231/7335730154_a2bee2ecd1_z.jpg",
    "label": "Andrew\nMarvell"
   },
   "Gunnersbury": {
@@ -1132,7 +1021,6 @@
    "distance_m": 840,
    "wikipedia": "https://en.wikipedia.org/wiki/Donald_Pleasence",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Donald_Pleasence_Allan_Warren_edit.jpg?width=640",
-   "plaque_photo": "https://farm1.staticflickr.com/907/39992257910_125eea95ed_z.jpg",
    "label": "Donald\nPleasence"
   },
   "WembleyPark": {
@@ -1142,7 +1030,6 @@
    "distance_m": 844,
    "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Lucan",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/b/bd/Arthur-lucan.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/ARTHUR_LUCAN_(ARTHUR_TOWLE)_1887-1954_Entertainer_and_creator_of_Old_Mother_Riley_lived_here.jpg?width=640",
    "label": "Arthur\nLucan"
   },
   "HendonCentral": {
@@ -1152,7 +1039,6 @@
    "distance_m": 907,
    "wikipedia": "https://en.wikipedia.org/wiki/Birt_Acres",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Birt_Acres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": null,
    "label": "Birt Acres"
   },
   "RavenscourtPark": {
@@ -1162,7 +1048,6 @@
    "distance_m": 910,
    "wikipedia": "https://en.wikipedia.org/wiki/Edouard_Espinosa",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/East_Sheen_Cemetery%2C_Espinosa_memorials.jpg/960px-East_Sheen_Cemetery%2C_Espinosa_memorials.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/49716474258_c59e473cb1_z.jpg",
    "label": "Edouard\nEspinosa"
   },
   "BlackhorseRoad": {
@@ -1172,7 +1057,6 @@
    "distance_m": 927,
    "wikipedia": "https://en.wikipedia.org/wiki/Alan_King",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Alan_king_1966.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": null,
    "label": "Alan King"
   },
   "CrouchHill": {
@@ -1182,7 +1066,6 @@
    "distance_m": 961,
    "wikipedia": "https://en.wikipedia.org/wiki/Lilian_Harvey",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian_Harvey_Argentinean_Magazine_AD.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian_Harvey_1906-1968_Actress_born_here.jpg?width=640",
    "label": "Lilian\nHarvey"
   },
   "WhiteCity": {
@@ -1192,7 +1075,6 @@
    "distance_m": 180,
    "wikipedia": "https://en.wikipedia.org/wiki/Ernie_Wise",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Ernie_Wise_1960.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernie_Wise_plaque.jpg?width=640",
    "label": "Ernie Wise"
   },
   "WestBrompton": {
@@ -1202,7 +1084,6 @@
    "distance_m": 283,
    "wikipedia": "https://en.wikipedia.org/wiki/Rita_Ora",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rita_Ora_2012.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rita_Ora_singer_and_actress_fled_the_war_in_Kosovo_and_studied_here_after_arriving_in_the_UK_in_1991.jpg?width=640",
    "label": "Rita Ora"
   },
   "WestKensington": {
@@ -1212,7 +1093,6 @@
    "distance_m": 373,
    "wikipedia": "https://en.wikipedia.org/wiki/John_Le_Mesurier",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e3/John_Le_Mesurier.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Le_Mesurier_-_Barons_Keep_Gliddon_Road_Barons_Court_London_W14_9AT.jpg?width=640",
    "label": "John Le\nMesurier"
   },
   "FinchleyRoadFrognal": {
@@ -1222,7 +1102,6 @@
    "distance_m": 520,
    "wikipedia": "https://en.wikipedia.org/wiki/Gracie_Fields",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Gracie_Fields_Allan_Warren.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Gracie_Fields_plaque.jpg?width=640",
    "label": "Gracie\nFields"
   },
   "Euston": {
@@ -1232,7 +1111,6 @@
    "distance_m": 527,
    "wikipedia": "https://en.wikipedia.org/wiki/Alison_Steadman",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/You'll_Have_Had_Your_Tea_-_Alison_Steadman.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike_Leigh_OBE_British_writer_and_director_of_film_and_theatre._Also_Alison_Steadman_OBE_actress_of_stage,_screen_and_film_lived_here.jpg?width=640",
    "label": "Alison\nSteadman"
   },
   "RectoryRoad": {
@@ -1242,7 +1120,6 @@
    "distance_m": 536,
    "wikipedia": "https://en.wikipedia.org/wiki/Arnold_Wesker",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_Wesker.jpg?width=640",
-   "plaque_photo": null,
    "label": "Arnold\nWesker"
   },
   "SouthWimbledon": {
@@ -1252,7 +1129,6 @@
    "distance_m": 613,
    "wikipedia": "https://en.wikipedia.org/wiki/Hetty_King",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/King,_Hetty_-_1910_(male_impersonator).jpg?width=640",
-   "plaque_photo": null,
    "label": "Hetty King"
   },
   "EdgwareRoad_940GZZLUERB": {
@@ -1262,7 +1138,6 @@
    "distance_m": 653,
    "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Lowe",
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Arthur_Lowe%27s_signature.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "plaque_photo": "https://farm66.staticflickr.com/65535/49676938857_3e601c825d_z.jpg",
    "label": "Arthur Lowe"
   },
   "Vauxhall": {
@@ -1272,7 +1147,6 @@
    "distance_m": 730,
    "wikipedia": "https://en.wikipedia.org/wiki/Paul_O'Grady",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_O'Grady,_April_2009_cropped.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_O'Grady_plaque_Victoria_Mansions_London_SW8_1XX.jpg?width=640",
    "label": "Paul\nO'Grady"
   },
   "ShepherdsBushMarket": {
@@ -1282,7 +1156,6 @@
    "distance_m": 465,
    "wikipedia": "https://en.wikipedia.org/wiki/William_Hartnell",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/William_Hartnell%2C_Picturegoer%2C_1945.jpg/960px-William_Hartnell%2C_Picturegoer%2C_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "plaque_photo": null,
    "label": "William\nHartnell"
   },
   "WarrenStreet": {
@@ -1292,7 +1165,6 @@
    "distance_m": 487,
    "wikipedia": "https://en.wikipedia.org/wiki/Edward_R._Murrow",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_R._Murrow_-_still.jpg?width=640",
-   "plaque_photo": "https://farm3.staticflickr.com/2624/4117042233_4cce79c961_z.jpg",
    "label": "Edward R.\nMurrow"
   },
   "Holborn": {
@@ -1302,7 +1174,6 @@
    "distance_m": 493,
    "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_de_Picasso,_1908.jpg?width=640",
-   "plaque_photo": "https://farm2.staticflickr.com/1660/25407141954_1351bbf77f_z.jpg",
    "label": "Pablo\nPicasso"
   },
   "Bayswater": {
@@ -1312,7 +1183,6 @@
    "distance_m": 650,
    "wikipedia": "https://en.wikipedia.org/wiki/Max_Beerbohm",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Beerbohm_1901_retouched.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SIR_MAX_BEERBOHM_1872-1956_ARTIST_AND_WRITER_born_here.jpg?width=640",
    "label": "Max\nBeerbohm"
   },
   "StokeNewington": {
@@ -1322,7 +1192,6 @@
    "distance_m": 694,
    "wikipedia": "https://en.wikipedia.org/wiki/Jessica_Tandy",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica_Tandy_and_Hume_Cronyn.jpg?width=640",
-   "plaque_photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica_Tandy_1909-1994_Actress_and_star_of_'Driving_Miss_Daisy'_was_born_here.jpg?width=640",
    "label": "Jessica\nTandy"
   },
   "CamdenRoad": {
@@ -1332,7 +1201,6 @@
    "distance_m": 702,
    "wikipedia": "https://en.wikipedia.org/wiki/Dylan_Thomas",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dylan_Thomas_by_Jessica_Dismorr_1935.jpg?width=640",
-   "plaque_photo": "https://farm5.staticflickr.com/4120/4812217267_89a04decb2_z.jpg",
    "label": "Dylan\nThomas"
   },
   "RoyalOak": {
@@ -1342,7 +1210,6 @@
    "distance_m": 800,
    "wikipedia": "https://en.wikipedia.org/wiki/Bing_Crosby",
    "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bing_Crosby,_1942.jpg?width=640",
-   "plaque_photo": null,
    "label": "Bing Crosby"
   },
   "LatimerRoad": {
@@ -1352,7 +1219,6 @@
    "distance_m": 916,
    "wikipedia": "https://en.wikipedia.org/wiki/Pauline_Boty",
    "person_image": "https://upload.wikimedia.org/wikipedia/en/1/18/Pauline_Boty_by_David_Bailey.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "plaque_photo": null,
    "label": "Pauline\nBoty"
   }
  },

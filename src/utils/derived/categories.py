@@ -1,4 +1,4 @@
-"""Turn role_categories.md into the themed maps the page offers.
+"""Turn config/role_categories.md into the themed maps the page offers.
 
 The markdown is the thing to edit when adding a category - nothing here needs
 changing to add one. Its shape is three levels:
@@ -23,6 +23,7 @@ import json
 import re
 import sqlite3
 import unicodedata
+from pathlib import Path
 
 import requests
 
@@ -65,7 +66,7 @@ def parse(path) -> list[dict]:
     """Read the markdown into a list of categories, each with its group and rules."""
     categories, group, current = [], None, None
 
-    for line in open(path, encoding="utf-8"):
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
         if found := GROUP.match(line):
             group = found.group(1)
         elif found := ENTRY.match(line) if line.startswith((" ", "\t")) else None:
@@ -107,10 +108,10 @@ def when(text: str) -> dict:
     """
     date, *note = DASH.split(text, maxsplit=1)
     day, _, month = date.strip().rpartition(" ")
+    month, day = MONTHS.index(month.lower()) + 1, int(day) if day else None
+    datetime.date(2027, month, 1 if day is None else day)      # refuses a day that not every year has
 
-    return {"month": MONTHS.index(month.lower()) + 1,
-            "day": int(day) if day else None,
-            "note": note[0].strip() if note else ""}
+    return {"month": month, "day": day, "note": note[0].strip() if note else ""}
 
 
 # How far ahead a build looks for an occasion, which gives each one the week up
@@ -278,7 +279,7 @@ def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
     pairs = conn.execute(f"""
         SELECT a.station_uid, a.plaque_id, a.rank, a.distance_m,
                p.lead_subject_name, p.lead_subject_primary_role,
-               p.lead_subject_wikipedia, p.lead_subject_image, p.main_photo
+               p.lead_subject_wikipedia, p.lead_subject_image
         FROM plaque_stations a
         JOIN current_plaques p ON p.id = a.plaque_id
         WHERE a.plaque_id IN ({",".join("?" * len(plaque_ids))})
@@ -294,13 +295,13 @@ def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
     # Hendrix three, and a map that reads them as different people would put the
     # same name on three stations.
     chosen, used = {}, set()
-    for uid, plaque, rank, metres, person, role, wiki, portrait, photo in pairs:
+    for uid, plaque, rank, metres, person, role, wiki, portrait in pairs:
         if uid in chosen or (wiki or person) in used:
             continue
         image = portrait or known.get(wiki)
         chosen[uid] = {"plaque": plaque, "person": person, "role": role,
                        "distance_m": round(metres), "wikipedia": wiki,
-                       "person_image": image, "plaque_photo": photo}
+                       "person_image": image}
         used.add(wiki or person)
 
     return chosen
@@ -343,48 +344,3 @@ def build(conn: sqlite3.Connection, path) -> list[dict]:
                           "when": category["when"], "stations": stations,
                           "about": abouts.get(category["about"])})
     return built
-
-
-if __name__ == "__main__":
-    assert when("October") == {"month": 10, "day": None, "note": ""}
-    assert when("8 March — International Women's Day") == {
-        "month": 3, "day": 8, "note": "International Women's Day"}
-    assert when("october - Black History Month") == {
-        "month": 10, "day": None, "note": "Black History Month"}
-
-    full, thin = dict.fromkeys(range(ENOUGH)), dict.fromkeys(range(ENOUGH - 1))
-    year = [{"name": "IWD", "group": "Special", "when": when("8 March"), "stations": full},
-            {"name": "BHM", "group": "Special", "when": when("October"), "stations": full},
-            {"name": "Men", "group": "Special", "when": None, "stations": full},
-            {"name": "Law", "group": "Arts", "when": None, "stations": thin},
-            {"name": "A", "group": "Arts", "when": None, "stations": full},
-            {"name": "B", "group": "Arts", "when": None, "stations": full}]
-    day = datetime.date
-
-    assert in_season(year, day(2026, 3, 2))["name"] == "IWD"     # six days ahead
-    assert in_season(year, day(2026, 3, 8))["name"] == "IWD"     # the day itself
-    assert in_season(year, day(2026, 3, 9))["name"] in ("A", "B")      # a day past: a turn
-    assert in_season(year, day(2026, 10, 20))["name"] == "BHM"   # all month
-    assert in_season(year, day(2025, 12, 30))["name"] in ("A", "B")    # reaches over new year
-    assert in_season(year, day(2027, 3, 4))["name"] == "IWD"     # and finds it next year
-    assert in_season([], day(2026, 3, 2)) is None
-
-    # A month-long theme keeps its whole month, dates inside it or just after it included.
-    june = [{"name": "Reform", "group": "Arts", "when": when("7 June"), "stations": full},
-            {"name": "NHS", "group": "Arts", "when": when("5 July"), "stations": full},
-            {"name": "Pride", "group": "Special", "when": when("June"), "stations": full}]
-    assert {in_season(june, day(2027, 6, d))["name"] for d in range(1, 31)} == {"Pride"}
-    assert in_season(june, day(2027, 5, 31)) is None
-    assert in_season(june, day(2027, 7, 1))["name"] == "NHS"
-
-    assert why(year[0], year, day(2026, 3, 2)) == "8 March"  # the fixture has no note
-    assert occasion_text(when("8 March - International Women's Day")) == (
-        "8 March - International Women's Day")
-    assert why(year[1], year, day(2026, 10, 20)) == "October"
-    assert why(year[4], year, day(2026, 5, 4)) == (          # a turn borrows the next date
-        "This week's map - next on the calendar is October")
-    assert why(year[4], [year[4]], day(2026, 5, 4)) == "This week's map"
-
-    assert bare_weeks(year, 2027) == 45      # one date and one month reach 7 weeks
-    assert bare_weeks([year[2]], 2027) == 52  # a theme with no occasion reaches nothing
-    print("ok")

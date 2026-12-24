@@ -1,7 +1,7 @@
 name: Deploy map
 
 # Two ways in:
-#   push       — someone edited the page; deploy what is already committed.
+#   push       — someone edited the repo; run the tests, deploy what is committed.
 #   schedule   — refresh the feeds first, commit the new JSON, then deploy.
 # workflow_dispatch runs the full refresh on demand.
 on:
@@ -37,10 +37,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Everything below up to the commit only runs on schedule/dispatch;
-      # a plain push has nothing to rebuild.
+      # The steps marked "!= 'push'" are the rebuild. A push has nothing to
+      # rebuild: it only installs, runs the tests and deploys.
       - uses: actions/setup-python@v5
-        if: github.event_name != 'push'
         with:
           python-version: "3.12"
           cache: pip
@@ -68,20 +67,13 @@ jobs:
             echo "::warning::No cached database and no backup: the history starts again"
 
       - name: Install dependencies
-        if: github.event_name != 'push'
         run: pip install -r requirements.txt
 
-      # The checks that need no network, before anything touches the database.
-      - name: Self-checks
-        if: github.event_name != 'push'
+      # Before anything touches the database. None of them needs the network.
+      - name: Tests
         env:
           PYTHONPATH: src
-        run: |
-          python -m utils.db
-          python -m utils.sources.tfl_network
-          python -m utils.derived.categories
-          python -m utils.derived.person_articles
-          python -m utils.derived.station_articles
+        run: python -m unittest discover tests
 
       - name: Rebuild map data
         if: github.event_name != 'push'
@@ -105,8 +97,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/web/map.json src/web/categories.json \
-                  src/web/stations.json src/web/people.json src/web/season.json
+          git add src/web/data
           git diff --cached --quiet && echo "feeds unchanged" && exit 0
           git commit -m "data: refresh TfL and Open Plaques feeds [skip ci]"
           git push

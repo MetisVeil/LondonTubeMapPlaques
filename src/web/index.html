@@ -479,7 +479,7 @@
 
         // Fetched the first time the menu is opened: it is far larger than the
         // map, and most of the time nobody asks for it.
-        var ready = themes ? Promise.resolve() : d3.json('./categories.json').then(function (loaded) {
+        var ready = themes ? Promise.resolve() : d3.json('./data/categories.json').then(function (loaded) {
           themes = loaded;
           buildMenu();
         });
@@ -534,8 +534,8 @@
         // Either file failing leaves the panel a paragraph short rather than
         // breaking it, which is why they settle separately.
         asked = Promise.all([
-          d3.json('./stations.json').catch(function () { return {}; }),
-          d3.json('./people.json').catch(function () { return {}; })
+          d3.json('./data/stations.json').catch(function () { return {}; }),
+          d3.json('./data/people.json').catch(function () { return {}; })
         ]).then(function (loaded) {
           stationProse = loaded[0];
           personProse = loaded[1];
@@ -597,7 +597,7 @@
         }).join(', ');
       }
 
-      d3.json('./map.json').then(function (loaded) {
+      d3.json('./data/map.json').then(function (loaded) {
         data = loaded;
         Object.keys(data.stations).forEach(function (key) {
           names[key] = data.stations[key].label;
@@ -610,7 +610,7 @@
         });
 
         draw(false);
-        d3.json('./season.json').then(openInSeason).catch(function () {});
+        d3.json('./data/season.json').then(openInSeason).catch(function () {});
       });
 
       // The map in season. It arrives already chosen - the data is rebuilt every
@@ -658,5 +658,6 @@
         show(theme);
       }
     </script>
+    <script data-goatcounter="https://MYCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   </body>
 </html>

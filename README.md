@@ -295,7 +295,9 @@ regenerated JSON with `[skip ci]`, then deploy. A TfL or Open Plaques failure
 stops the build and leaves the site as it was; a Wikipedia or Wikidata one only
 means that part keeps what the last build stored. Since `src/data/` is
 gitignored, the workflow caches `london.db` between runs so the version history
-rolls forward instead of resetting each time.
+rolls forward instead of resetting each time. Each run also keeps a copy for 90
+days as the `london-db` artifact, which the next run falls back to if the cache
+has gone; `gh run download --name london-db --dir src/data` fetches it by hand.
 
 ## Credits
 

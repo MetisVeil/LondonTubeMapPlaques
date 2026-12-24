@@ -20,6 +20,15 @@ from ..sources import wikipedia
 
 TABLE = "person_articles"
 
+# Portraits picked by hand, by article title, for the few pages that show one
+# Wikipedia's API does not count as the page's image. Used only if it has none.
+PICKED = {
+    "Harry Mallin": "https://upload.wikimedia.org/wikipedia/commons/7/71/HarryMallin.jpg",
+    "Leslie Hutchinson": "https://upload.wikimedia.org/wikipedia/en/f/f9/Hutch_1930s.jpg",
+    "My Beautiful Laundrette":
+        "https://upload.wikimedia.org/wikipedia/en/8/8b/My_Beautiful_Laundrette_Poster.jpg",
+}
+
 
 def subjects(conn: sqlite3.Connection) -> dict[str, str]:
     """The Wikipedia page title behind every plaque that names one, by URL."""
@@ -78,7 +87,8 @@ def build(conn: sqlite3.Connection) -> dict:
         article = articles.get(title)
         if not article or article["disambiguation"]:
             continue
-        rows.append((url, article["title"], article["url"], article["image"],
+        rows.append((url, article["title"], article["url"],
+                     article["image"] or PICKED.get(title),
                      article["extract"][0] if article["extract"] else None))
 
     if not rows:

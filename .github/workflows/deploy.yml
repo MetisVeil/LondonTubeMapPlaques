@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write # to commit the refreshed map data
+  actions: read # to fetch the last database backup
   pages: write
   id-token: write
 
@@ -48,12 +49,23 @@ jobs:
       # on every run. Roll it forward: the key never hits, restore-keys picks
       # up the newest previous save, and this run saves a fresh entry.
       - name: Restore versioned database
+        id: database
         if: github.event_name != 'push'
         uses: actions/cache@v4
         with:
           path: src/data/london.db
           key: london-db-${{ github.run_id }}
           restore-keys: london-db-
+
+      # A cache can be deleted at any time. Without one, take the newest backup
+      # that an earlier run left below rather than start the history again.
+      - name: Fall back to the last backup
+        if: github.event_name != 'push' && steps.database.outputs.cache-matched-key == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download --name london-db --dir src/data ||
+            echo "::warning::No cached database and no backup: the history starts again"
 
       - name: Install dependencies
         if: github.event_name != 'push'
@@ -77,6 +89,14 @@ jobs:
           PYTHONPATH: src
           TFL_APP_KEY: ${{ secrets.TFL_APP_KEY }}
         run: python -m handler.main
+
+      - name: Back up the database
+        if: github.event_name != 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: london-db
+          path: src/data/london.db
+          retention-days: 90 # the longest GitHub allows a public repository
 
       # [skip ci] so this push does not trigger a second, redundant deploy —
       # the deploy steps below already ship the files this commit contains.

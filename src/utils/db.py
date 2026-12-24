@@ -65,18 +65,21 @@ def ingest(conn: sqlite3.Connection, df: pl.DataFrame, table: str,
     if df.select(key_cols).null_count().sum_horizontal().item():
         raise ValueError(f"{table}: {key_cols} contains blanks, so those rows have no identity to track")
 
-    conn.executescript(f"""
+    # One statement at a time, not executescript: that commits whatever is
+    # pending, so a source failing on its second table would keep half a load.
+    conn.execute(f"""
         CREATE TABLE IF NOT EXISTS "{table}" (
             row_id INTEGER PRIMARY KEY,
             {typed},
             valid_from_load INTEGER NOT NULL REFERENCES loads(load_id),
             valid_to_load   INTEGER REFERENCES loads(load_id)
-        );
+        )""")
+    conn.execute(f"""
         CREATE UNIQUE INDEX IF NOT EXISTS "{table}_live_key"
-            ON "{table}" ({keys}) WHERE valid_to_load IS NULL;
+            ON "{table}" ({keys}) WHERE valid_to_load IS NULL""")
+    conn.execute(f"""
         CREATE VIEW IF NOT EXISTS "current_{table}" AS
-            SELECT * FROM "{table}" WHERE valid_to_load IS NULL;
-    """)
+            SELECT * FROM "{table}" WHERE valid_to_load IS NULL""")
 
     conn.execute(f'CREATE TEMP TABLE "new_{table}" ({typed})')
     conn.executemany(
@@ -128,3 +131,39 @@ def apply_sql(conn: sqlite3.Connection, sql_dir: Path = SQL_DIR) -> list[str]:
         applied.append(path.name)
     conn.commit()
     return applied
+
+
+if __name__ == "__main__":
+    conn = get_connection(":memory:")
+
+    def load(table: str, rows: dict) -> tuple[int, dict]:
+        load_id = start_load(conn, "test")
+        frame = pl.DataFrame({"id": list(rows), "name": list(rows.values())})
+        return load_id, ingest(conn, frame, table, ["id"], ["name"], load_id)
+
+    def live() -> dict:
+        return dict(conn.execute("SELECT id, name FROM current_stops"))
+
+    first, counts = load("stops", {"a": "Angel", "b": "Bank", "c": None})
+    assert counts == {"inserted": 3, "closed": 0}
+    assert load("stops", {"a": "Angel", "b": "Bank", "c": None})[1] == {"inserted": 0, "closed": 0}
+
+    # One unchanged, one changed, one removed, one new.
+    second, counts = load("stops", {"a": "Angel", "b": "Bank & Monument", "d": "Debden"})
+    assert counts == {"inserted": 2, "closed": 2}
+    assert live() == {"a": "Angel", "b": "Bank & Monument", "d": "Debden"}
+    assert conn.execute("SELECT id, name, valid_from_load, valid_to_load FROM stops "
+                        "WHERE valid_to_load IS NOT NULL ORDER BY id").fetchall() == [
+        ("b", "Bank", first, second), ("c", None, first, second)]
+    conn.commit()
+
+    # A load that fails part way leaves nothing of itself behind.
+    load("stops", {"a": "Somewhere else"})
+    try:
+        ingest(conn, pl.DataFrame({"id": ["x", "x"], "name": ["one", "two"]}),
+               "points", ["id"], ["name"], start_load(conn, "test"))
+        raise AssertionError("a duplicate key was accepted")
+    except sqlite3.IntegrityError:
+        conn.rollback()
+    assert live() == {"a": "Angel", "b": "Bank & Monument", "d": "Debden"}
+    print("ok")

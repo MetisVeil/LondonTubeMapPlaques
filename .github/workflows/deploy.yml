@@ -8,9 +8,11 @@ on:
   push:
     branches: [main]
   schedule:
-    # Weekly, because a themed map runs for the week the build picks it in -
-    # see LOOKAHEAD in utils/derived/categories.py, which has to match this.
-    - cron: "0 4 * * 1" # 04:00 UTC every Monday
+    # Daily, so that a run which fails or never starts costs a day rather than
+    # a week of the wrong map. It also keeps the cached database in use: GitHub
+    # deletes a cache nothing has read for seven days. The gap between runs must
+    # stay under LOOKAHEAD in utils/derived/categories.py.
+    - cron: "0 4 * * *" # 04:00 UTC every day
   workflow_dispatch:
 
 permissions:
@@ -25,6 +27,9 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    # Room for every retry when a feed is down, but not GitHub's default of six
+    # hours, which a waiting push would have to sit behind.
+    timeout-minutes: 60
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -50,13 +55,28 @@ jobs:
           key: london-db-${{ github.run_id }}
           restore-keys: london-db-
 
+      - name: Install dependencies
+        if: github.event_name != 'push'
+        run: pip install -r requirements.txt
+
+      # The checks that need no network, before anything touches the database.
+      - name: Self-checks
+        if: github.event_name != 'push'
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m utils.db
+          python -m utils.sources.tfl_network
+          python -m utils.derived.categories
+          python -m utils.derived.person_articles
+          python -m utils.derived.station_articles
+
       - name: Rebuild map data
         if: github.event_name != 'push'
         env:
+          PYTHONPATH: src
           TFL_APP_KEY: ${{ secrets.TFL_APP_KEY }}
-        run: |
-          pip install -r requirements.txt
-          PYTHONPATH=src python -m handler.main
+        run: python -m handler.main
 
       # [skip ci] so this push does not trigger a second, redundant deploy —
       # the deploy steps below already ship the files this commit contains.

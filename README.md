@@ -71,6 +71,7 @@ src/
 │   │   ├── categories.py          role_categories.md -> the themed maps
 │   │   ├── station_articles.py    each station's own Wikipedia article
 │   │   ├── person_articles.py     each plaque subject's, and their portrait
+│   │   ├── subject_facts.py       what Wikidata and Wikipedia know about each subject
 │   │   └── plaque_stations.py     which station each plaque belongs to
 │   ├── sources/
 │   │   ├── plaques.py             Open Plaques London dump: find, download, load
@@ -179,8 +180,18 @@ to edit to add a category** — no code changes. Three levels:
 
 Roles match case-insensitively with curly apostrophes folded to straight ones —
 otherwise an easy way to list a role that silently matches nothing. A
-`field: value` entry may use `subject_type`, `gender`, `colour` or `area`;
-anything else is rejected by name rather than ignored.
+`field: value` entry may use any of these; anything else is rejected by name
+rather than ignored:
+
+| Field | What it does |
+| --- | --- |
+| `subject_type`, `gender`, `colour`, `area`, `series` | matches that column of the plaque exactly |
+| `organisation` | matches part of the name of a body that put the plaque up |
+| `occupation` | matches what Wikidata says the subject did, from the list in `subject_facts.py` |
+| `wikipedia` | matches part of the name of a Wikipedia category the subject is in |
+| `except` | leaves out anyone in a Wikipedia category matching this |
+| `when` | the day or month the map opens by itself: `8 March - International Women's Day` |
+| `about` | the Wikipedia article explaining that occasion |
 
 Each group gets a combined map as well as its parts, since several categories
 are thin alone but good together. Only `man` and `woman` are included, so
@@ -188,8 +199,8 @@ plaques for churches, public houses and bomb sites stay out.
 
 A station shows one name, and a person appears once. The nearest pairings go
 first and the rest fall back to the second or third station recorded for that
-plaque — which is what those were kept for, so Music fills 100 stations where
-only 80 have a musician as their single nearest plaque.
+plaque — which is what those were kept for, so Music fills 131 stations where
+only about 80 have a musician as their single nearest plaque.
 
 The result goes to `src/web/categories.json`, separate from the map so adding a
 category does not rewrite it, and fetched only when the menu is first opened.
@@ -211,11 +222,10 @@ plaques name have an article; the 1,159 who reach a themed map go to
 
 That module also fetches the **portraits**, which is most of the point of it.
 `derived/categories.py` used to scrape one Wikipedia page per person — over a
-thousand requests a build — and now reads them out of the table fifty at a time.
-The scrape survives as the fallback, because `pageimages` will not serve a
-non-free image and a few hundred subjects have nothing else; it runs for about
-350 people rather than all of them, and a category rebuild went from minutes to
-24 seconds.
+thousand requests a build — and now reads them out of the table, which is filled twenty
+at a time. A few hundred subjects have only a non-free image, which the API
+serves when asked for by `pilicense=any`; a second pass does that for them alone,
+so a free portrait is always preferred.
 
 ### Finding a station's article
 
@@ -279,11 +289,13 @@ onto a row with coordinates.
 
 `.github/workflows/deploy.yml` publishes `src/web/` to GitHub Pages at
 <https://metisveil.github.io/LondonTubeMapPlaques/>. A push to
-`main` deploys what is committed; a monthly schedule (04:00 UTC on the 1st) and
-`workflow_dispatch` refresh the feeds first, commit the regenerated JSON with
-`[skip ci]`, then deploy. Since `src/data/` is gitignored, the workflow caches
-`london.db` between runs so the version history rolls forward instead of
-resetting each time.
+`main` deploys what is committed; a daily schedule (04:00 UTC) and
+`workflow_dispatch` run the self-checks, refresh the feeds, commit the
+regenerated JSON with `[skip ci]`, then deploy. A TfL or Open Plaques failure
+stops the build and leaves the site as it was; a Wikipedia or Wikidata one only
+means that part keeps what the last build stored. Since `src/data/` is
+gitignored, the workflow caches `london.db` between runs so the version history
+rolls forward instead of resetting each time.
 
 ## Credits
 

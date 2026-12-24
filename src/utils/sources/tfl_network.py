@@ -12,11 +12,13 @@ a DataFrame and on to `db.ingest`.
 import hashlib
 import json
 import os
+import re
 import sqlite3
-import time
 
 import polars as pl
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 from .. import db
 
@@ -52,6 +54,10 @@ COLOURS = {
     "windrush": "#ED1B00",
 }
 
+# For a line TfL has added or renamed since. The page cannot draw a line with no
+# colour at all, and would show nothing rather than one line short.
+UNKNOWN_COLOUR = "#5D6061"
+
 LINES = {
     "table": "lines",
     "key": ["line_id"],
@@ -64,23 +70,22 @@ ROUTE_SEQUENCE = {
 }
 
 
-def _get(path: str, attempts: int = 6) -> list | dict:
+# Unregistered callers get 50 requests a minute and a full fetch makes about 40,
+# so two builds in quick succession will trip the limit. The waits add up to more
+# than a minute for that reason - a 429 means wait, not fail. An error on TfL's
+# side is retried the same way: one bad reply in 40 should not cost a build.
+session = requests.Session()
+session.mount("https://", HTTPAdapter(max_retries=Retry(
+    total=5, backoff_factor=5, backoff_max=60, status_forcelist=(429, 500, 502, 503, 504))))
+
+
+def _get(path: str) -> list | dict:
     """Call the Unified API, passing an app key if one is in the environment.
 
-    Unregistered callers get 50 requests a minute and a full fetch makes about
-    40, so two builds in quick succession will trip the limit. The waits climb
-    past a minute for that reason - a 429 means wait, not fail. Setting
-    TFL_APP_KEY raises the limit and skips the waiting altogether.
+    Setting TFL_APP_KEY raises the rate limit and skips the waiting altogether.
     """
     key = os.environ.get("TFL_APP_KEY")
-
-    for attempt in range(attempts):
-        response = requests.get(f"{API}{path}", params={"app_key": key} if key else None)
-        if response.status_code != 429 or attempt == attempts - 1:
-            break
-        pause = response.headers.get("Retry-After")
-        time.sleep(min(60, int(pause)) if pause and pause.isdigit() else min(60, 5 * 2**attempt))
-
+    response = session.get(f"{API}{path}", params={"app_key": key} if key else None, timeout=30)
     response.raise_for_status()
     return response.json()
 
@@ -108,6 +113,21 @@ def _runs(stops: list[tuple], covered: set[frozenset]) -> list[list[tuple]]:
     return runs
 
 
+def _stop(stop: dict) -> tuple:
+    """Return a stop as (station_id, top_most_parent_id, name).
+
+    TfL now and then names a platform where it means the station, and such a stop
+    has neither the station's id nor its hub: New Cross has arrived as
+    9100NWCRELL1. The id says which station that is part of, 910GNWCRELL, and
+    looking the station up gives whatever sits at the top of it, HUBNWX.
+    """
+    if "stationId" in stop:
+        return stop["stationId"], stop.get("topMostParentId"), stop["name"]
+
+    station_id = re.sub(r"^9100([A-Z]+)\d*$", r"910G\1", stop["id"])
+    return station_id, _get(f"/StopPoint/{station_id}")["id"], stop["name"]
+
+
 def branches(line_id: str) -> list[list[tuple]]:
     """Return each distinct run of consecutive stations on a line.
 
@@ -120,10 +140,7 @@ def branches(line_id: str) -> list[list[tuple]]:
         payload = _get(f"/Line/{line_id}/Route/Sequence/{direction}")
 
         for sequence in payload["stopPointSequences"]:
-            stops = [
-                (stop["stationId"], stop.get("topMostParentId"), stop["name"])
-                for stop in sequence["stopPoint"]
-            ]
+            stops = [_stop(stop) for stop in sequence["stopPoint"]]
             for run in _runs(stops, covered):
                 covered |= {frozenset((a[0], b[0])) for a, b in zip(run, run[1:])}
                 found.append(run)
@@ -141,7 +158,7 @@ def fetch() -> tuple[pl.DataFrame, pl.DataFrame]:
             "line_id": line_id,
             "name": line["name"],
             "mode": line["modeName"],
-            "colour": COLOURS.get(line_id),
+            "colour": COLOURS.get(line_id, UNKNOWN_COLOUR),
         })
 
         # Branches are named for their endpoints rather than numbered, because
@@ -189,3 +206,24 @@ def load(conn: sqlite3.Connection) -> dict[str, dict]:
         )
     conn.commit()
     return counts
+
+
+if __name__ == "__main__":
+    a, b, c, d = (("a", None, "A"), ("b", None, "B"), ("c", None, "C"), ("d", None, "D"))
+    assert _runs([a, b, c], set()) == [[a, b, c]]
+    assert _runs([a, b, c, d], {frozenset("bc")}) == [[a, b], [c, d]]     # a gap splits it
+    assert _runs([c, b, a], {frozenset("ab"), frozenset("bc")}) == []     # all seen, backwards
+
+    assert _stop({"id": "x", "stationId": "940GZZLUEUS", "topMostParentId": "HUBEUS",
+                  "name": "Euston"}) == ("940GZZLUEUS", "HUBEUS", "Euston")
+
+    asked = []
+
+    def _get(path):      # stands in for the API from here on
+        asked.append(path)
+        return {"id": "HUBNWX"}
+
+    assert _stop({"id": "9100NWCRELL1", "topMostParentId": "9100NWCRELL1",
+                  "name": "New Cross"}) == ("910GNWCRELL", "HUBNWX", "New Cross")
+    assert asked == ["/StopPoint/910GNWCRELL"]
+    print("ok")

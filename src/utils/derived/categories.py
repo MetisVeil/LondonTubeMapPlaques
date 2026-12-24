@@ -19,13 +19,15 @@ category, and hands back something the page can switch between.
 
 import collections
 import datetime
+import json
 import re
 import sqlite3
 import unicodedata
 
+import requests
+
 from . import person_articles
-from ..sources.wikipedia import fetch_image as wikipedia_image
-from ..sources.wikipedia import fetch_intro as wikipedia_intro
+from ..sources import wikipedia
 
 GROUP = re.compile(r"^##\s+(?:\d+\.\s*)?(.+?)\s*$")
 CATEGORY = re.compile(r"^-\s+(.+?)\s*$")
@@ -111,10 +113,10 @@ def when(text: str) -> dict:
             "note": note[0].strip() if note else ""}
 
 
-# How far ahead a build looks for an occasion: exactly as long as its output
-# stays up, which is the rebuild interval in .github/workflows/deploy.yml. Any
-# shorter and a date could fall in a week no build was ever looking at - the
-# map would miss the day itself and then show it late.
+# How far ahead a build looks for an occasion, which gives each one the week up
+# to and including its day. It must never be shorter than the gap between builds,
+# set in .github/workflows/deploy.yml, or a date could fall where no build was
+# looking. Builds are daily, so a few can fail before an occasion is missed.
 LOOKAHEAD = datetime.timedelta(days=7)
 
 # A theme has to fill this much of the map to be worth a turn on its own. An
@@ -283,11 +285,8 @@ def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
         ORDER BY a.rank, a.distance_m
     """, plaque_ids).fetchall()
 
-    # The portraits `person_articles` already fetched, in batches, for everybody
-    # the plaques name. Preferred to scraping the page here: same image, and
-    # the lookup has been done once for the whole build rather than per person
-    # per category. The scrape is the last resort, for the few hundred subjects
-    # whose only portrait is non-free and so is not one `pageimages` will serve.
+    # The portraits `person_articles` already fetched for everybody the plaques
+    # name, once for the whole build rather than per person per category.
     known = person_articles.portraits(conn)
 
     # Keyed by the person rather than the plaque: Dickens has twenty plaques and
@@ -297,7 +296,7 @@ def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
     for uid, plaque, rank, metres, person, role, wiki, portrait, photo in pairs:
         if uid in chosen or (wiki or person) in used:
             continue
-        image = portrait or known.get(wiki) or wikipedia_image(wiki)
+        image = portrait or known.get(wiki)
         chosen[uid] = {"plaque": plaque, "person": person, "role": role,
                        "distance_m": round(metres), "wikipedia": wiki,
                        "person_image": image, "plaque_photo": photo}
@@ -306,10 +305,34 @@ def assign(conn: sqlite3.Connection, plaque_ids: list[str]) -> dict[str, dict]:
     return chosen
 
 
+def explain(conn: sqlite3.Connection, titles: list[str]) -> dict[str, dict]:
+    """The opening of each occasion's article, by the title the markdown gives it.
+
+    Looked up together and stored, so that when Wikipedia cannot be reached the
+    maps go on saying what the last build found.
+    """
+    conn.execute("CREATE TABLE IF NOT EXISTS occasion_articles "
+                 "(title TEXT PRIMARY KEY, about TEXT NOT NULL)")
+    try:
+        articles = wikipedia.fetch_articles(sorted(set(titles)), paragraphs=2)
+    except requests.RequestException as error:
+        print(f"  WARNING          keeping the last build's occasions - {type(error).__name__}")
+    else:
+        conn.execute("DELETE FROM occasion_articles")
+        conn.executemany("INSERT INTO occasion_articles VALUES (?, ?)", [
+            (title, json.dumps({key: article[key] for key in ("title", "extract", "url")}))
+            for title, article in articles.items() if article["extract"]])
+        conn.commit()
+
+    return {title: json.loads(about) for title, about in
+            conn.execute("SELECT title, about FROM occasion_articles")}
+
+
 def build(conn: sqlite3.Connection, path) -> list[dict]:
     """Read the markdown and resolve every category to its station-by-station names."""
     categories = parse(path)
     everything = whole_groups(categories) + categories
+    abouts = explain(conn, [c["about"] for c in categories if c["about"]])
 
     built = []
     for category in everything:
@@ -317,7 +340,7 @@ def build(conn: sqlite3.Connection, path) -> list[dict]:
         if stations:
             built.append({"name": category["name"], "group": category["group"],
                           "when": category["when"], "stations": stations,
-                          "about": wikipedia_intro(category["about"])})
+                          "about": abouts.get(category["about"])})
     return built
 
 

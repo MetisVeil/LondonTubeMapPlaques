@@ -1,5 +1,4 @@
--- The network as a graph: which stations each line calls at, and which pairs of
--- them are joined by track.
+-- The network: which stations each line calls at, and in what order.
 --
 -- The Unified API identifies a stop by its own Naptan code (940GZZLUEUS), but
 -- an interchange is stored in `stations` under its hub code (HUBEUS) instead.
@@ -21,23 +20,6 @@ SELECT
 FROM current_route_sequence r
 LEFT JOIN current_stations s ON s.UniqueId = r.station_id
 LEFT JOIN current_stations h ON h.UniqueId = r.top_most_parent_id;
-
-
-DROP VIEW IF EXISTS tfl_network_edges;
-
--- One row per pair of stations joined by track. Consecutive stops that resolve
--- to the same station (the two halves of an interchange) collapse to nothing.
-CREATE VIEW tfl_network_edges AS
-SELECT
-    a.line_id,
-    a.branch,
-    a.seq,
-    a.station_uid AS from_uid,
-    b.station_uid AS to_uid
-FROM tfl_network_stops a
-JOIN tfl_network_stops b
-  ON b.line_id = a.line_id AND b.branch = a.branch AND b.seq = a.seq + 1
-WHERE a.station_uid <> b.station_uid;
 
 
 DROP VIEW IF EXISTS tfl_network_stations;

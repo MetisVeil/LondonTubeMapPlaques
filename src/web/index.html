@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>London tube map</title>
     <link rel="stylesheet" href="./tubeMap.css" />
     <link
@@ -496,6 +497,7 @@
       overgroundBox.onchange = function () {
         overground = overgroundBox.checked;
         draw(true);
+        if (selected) present(selected);
       };
 
       // The line colours are painted into the drawing, so the theme is not
@@ -571,7 +573,7 @@
 
         if (named) {
           return card(named.person_image, named.person,
-                      named.role + ' \u00b7 ' + named.distance_m + 'm from ' +
+                      (named.role ? named.role + ' \u00b7 ' : '') + named.distance_m + 'm from ' +
                       names[key].replace(/\n/g, ' '),
                       personProse[named.wikipedia], named.wikipedia);
         }
@@ -608,12 +610,11 @@
         });
 
         draw(false);
-        window.addEventListener('resize', function () { fit(); });
         d3.json('./season.json').then(openInSeason).catch(function () {});
       });
 
-      // The map this month is about. It arrives already chosen - the data is
-      // rebuilt on the 1st - so the page only has to put it on and say what it
+      // The map in season. It arrives already chosen - the data is rebuilt every
+      // day - so the page only has to put it on and say what it
       // is. Saying so is the part worth dismissing: the theme stays either way.
       var seasonPanel = document.getElementById('season');
 
@@ -642,7 +643,8 @@
         about.innerHTML = '';
         if (!theme.about) return;
 
-        context.open = true;
+        // Folded on a phone, where the article would cover the map it is about.
+        context.open = window.innerWidth > 720;
         context.querySelector('summary').textContent = theme.about.title;
         theme.about.extract.forEach(function (paragraph) {
           about.appendChild(document.createElement('p')).textContent = paragraph;

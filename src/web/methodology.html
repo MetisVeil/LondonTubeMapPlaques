@@ -727,10 +727,9 @@
           </li>
         </ul>
         <p>
-          Seven days is not a round number picked at random. It is how long a
-          build's output stays up, since the site rebuilds weekly. Any shorter
-          and a date could fall in a week no build was ever looking at, so the
-          map would miss the day itself and then show it late.
+          Seven days gives each occasion the week up to and including its day.
+          The site rebuilds daily, so that also leaves room for a few builds to
+          fail before the map would miss the day itself.
         </p>
 
         <div class="scroll">
@@ -841,14 +840,14 @@
         <h2>How it stays up to date</h2>
         <p>
           The site is published from the repository to GitHub Pages. A push
-          deploys whatever is committed. A scheduled run every Monday at 04:00
+          deploys whatever is committed. A scheduled run every day at 04:00
           UTC does the whole thing: refetch all three feeds, rebuild the map,
           the themed maps and the calendar's choice, commit the regenerated
           JSON, then deploy that. The same run can be triggered by hand.
         </p>
         <p>
           Because the database is not committed, the workflow caches it between
-          runs, and the version history rolls forward from week to week instead
+          runs, and the version history rolls forward from day to day instead
           of starting again from nothing.
         </p>
       </section>

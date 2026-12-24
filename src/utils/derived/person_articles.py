@@ -10,9 +10,7 @@ image, which is also the portrait `derived.categories` puts on the map.
 
 Fetching the portrait here rather than page by page is most of the point. The
 categories used to scrape one Wikipedia page per person, which is over a
-thousand requests a build; this asks for fifty at a time. The scrape stays as
-the fallback, because `pageimages` will not serve a non-free image and a few
-hundred subjects have nothing else - Arthur Haynes among them.
+thousand requests a build; this asks for twenty at a time.
 """
 
 import sqlite3
@@ -39,7 +37,7 @@ def store(conn: sqlite3.Connection, rows: list[tuple], table: str = TABLE) -> No
             subject TEXT PRIMARY KEY,   -- plaques.lead_subject_wikipedia, as stored
             title   TEXT NOT NULL,      -- the article it resolved to
             url     TEXT NOT NULL,
-            image   TEXT,               -- the lead portrait, if it has a free one
+            image   TEXT,               -- the lead portrait, if it has one
             summary TEXT                -- the article's opening paragraph
         );
     ''')
@@ -50,8 +48,7 @@ def store(conn: sqlite3.Connection, rows: list[tuple], table: str = TABLE) -> No
 def portraits(conn: sqlite3.Connection, table: str = TABLE) -> dict[str, str]:
     """The portrait for each subject that has one, by the URL the plaque carries.
 
-    Read back by `derived.categories`, which runs after this and would otherwise
-    go and fetch the same images one page at a time.
+    Read back by `derived.categories`, which runs after this.
     """
     try:
         return {url: image for url, image in conn.execute(
@@ -65,10 +62,16 @@ def build(conn: sqlite3.Connection) -> dict:
 
     Like `subject_facts`, the table is only replaced once the lookup has
     succeeded: a rebuild that runs while Wikipedia is unreachable should leave
-    last month's articles in place rather than emptying every panel.
+    the last build's articles in place rather than emptying every panel.
     """
     pages = subjects(conn)
     articles = wikipedia.fetch_articles(sorted(set(pages.values())))
+
+    # Free portraits first. A few hundred subjects have only a non-free one, so
+    # those are asked for again, taking whatever their page shows.
+    bare = [title for title, article in articles.items() if not article["image"]]
+    for title, article in wikipedia.fetch_articles(bare, licence="any").items():
+        articles[title]["image"] = article["image"]
 
     rows = []
     for url, title in pages.items():

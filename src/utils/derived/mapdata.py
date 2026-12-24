@@ -534,7 +534,9 @@ def export_people(conn: sqlite3.Connection, themes: list[dict],
     # of the file for nothing.
     named = {person["wikipedia"] for theme in themes for person in theme["stations"].values()
              if person.get("wikipedia")}
-    written = {url: summaries[url] for url in named if url in summaries}
+    # Sorted, because a set comes out in a different order every run and the file
+    # is committed: unsorted, every refresh rewrites all of it.
+    written = {url: summaries[url] for url in sorted(named) if url in summaries}
 
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(written, indent=1))

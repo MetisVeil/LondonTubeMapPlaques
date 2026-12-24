@@ -18,26 +18,23 @@ them; nothing else needs to know where a fact came from.
 
 import sqlite3
 import time
-from urllib.parse import unquote
 
-import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
+from ..sources import wikipedia
+from .person_articles import subjects
 
 TABLE = "subject_facts"
 
-WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php"
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
 
-# Wikipedia asks for a descriptive agent and returns 429 to anything anonymous
-# that looks like a scraper. This is a monthly job, so it can afford to be slow.
-HEADERS = {"User-Agent": "tube_map/1.0 (https://github.com/metisveil/tube_map)"}
+# Nobody is waiting for a build, so it can afford to be slow between requests.
 PAUSE_S = 0.5
 
-# Titles per Wikipedia request, and items per Wikidata query. Both are the
-# documented ceiling for anonymous callers, give or take.
+# Titles per Wikipedia request, which is the documented ceiling, and items per
+# Wikidata query, which is well short of one. Wikidata cuts a query off after 60
+# seconds by sending half an answer with a 200 on it; two hundred items can take
+# most of that, and fifty take about ten.
 TITLE_BATCH = 50
-ITEM_BATCH = 200
+ITEM_BATCH = 50
 
 # The occupations a category is allowed to ask for, and the word the markdown
 # uses for each. Every one is the top of a subclass tree rather than a leaf:
@@ -56,24 +53,7 @@ OCCUPATIONS = {
 }
 
 
-def session() -> requests.Session:
-    """A session that backs off rather than giving up on a rate limit."""
-    s = requests.Session()
-    s.headers.update(HEADERS)
-    s.mount("https://", HTTPAdapter(max_retries=Retry(
-        total=5, backoff_factor=2, status_forcelist=(429, 500, 502, 503, 504))))
-    return s
-
-
-def subjects(conn: sqlite3.Connection) -> dict[str, str]:
-    """The Wikipedia page title behind every plaque that names one, by URL."""
-    rows = conn.execute(
-        "SELECT DISTINCT lead_subject_wikipedia FROM current_plaques "
-        "WHERE lead_subject_wikipedia IS NOT NULL")
-    return {url: unquote(url.rsplit("/", 1)[-1]).replace("_", " ") for (url,) in rows}
-
-
-def from_wikipedia(http: requests.Session, titles: list[str]) -> tuple[dict, dict]:
+def from_wikipedia(titles: list[str]) -> tuple[dict, dict]:
     """Fetch each title's Wikidata id and its categories.
 
     A title in the plaque data can be an old name for a page, so the reply is
@@ -90,7 +70,7 @@ def from_wikipedia(http: requests.Session, titles: list[str]) -> tuple[dict, dic
         renamed = {}
 
         while True:
-            reply = http.get(WIKIPEDIA_API, params=params, timeout=60)
+            reply = wikipedia.session.get(wikipedia.API, params=params, timeout=60)
             reply.raise_for_status()
             body = reply.json()
             query = body.get("query", {})
@@ -110,23 +90,14 @@ def from_wikipedia(http: requests.Session, titles: list[str]) -> tuple[dict, dic
             params.update(body["continue"])
 
         for title in batch:
-            canonical[title] = follow(title, renamed)
+            canonical[title] = wikipedia.follow(title, renamed)
         time.sleep(PAUSE_S)
 
     return {t: items.get(c) for t, c in canonical.items()}, \
            {t: categories.get(c, []) for t, c in canonical.items()}
 
 
-def follow(title: str, renamed: dict[str, str], limit: int = 5) -> str:
-    """Walk a title through however many renames the reply reported."""
-    for _ in range(limit):
-        if title not in renamed:
-            break
-        title = renamed[title]
-    return title
-
-
-def from_wikidata(http: requests.Session, item_ids: list[str]) -> dict[str, set[str]]:
+def from_wikidata(item_ids: list[str]) -> dict[str, set[str]]:
     """Which of `OCCUPATIONS` each item has, following the subclass tree up.
 
     P106 is the occupation, P279* is "or anything that is a kind of it", so one
@@ -141,8 +112,9 @@ def from_wikidata(http: requests.Session, item_ids: list[str]) -> dict[str, set[
                  f"VALUES ?item {{ {values} }} VALUES ?occupation {{ {targets} }} "
                  "?item wdt:P106/wdt:P279* ?occupation }")
 
-        reply = http.post(WIKIDATA_SPARQL, data={"query": query, "format": "json"},
-                          headers={"Accept": "application/sparql-results+json"}, timeout=180)
+        reply = wikipedia.session.post(
+            WIKIDATA_SPARQL, data={"query": query, "format": "json"},
+            headers={"Accept": "application/sparql-results+json"}, timeout=180)
         reply.raise_for_status()
 
         for row in reply.json()["results"]["bindings"]:
@@ -174,14 +146,13 @@ def build(conn: sqlite3.Connection) -> dict:
     """Look up every subject and store what came back.
 
     The table is only replaced once the whole lookup has succeeded: a rebuild
-    that runs while Wikipedia is unreachable should leave last month's facts in
-    place rather than emptying every category that depends on them.
+    that runs while Wikipedia is unreachable should leave the last build's facts
+    in place rather than emptying every category that depends on them.
     """
     pages = subjects(conn)
-    http = session()
 
-    items, categories = from_wikipedia(http, sorted(set(pages.values())))
-    occupations = from_wikidata(http, sorted({i for i in items.values() if i}))
+    items, categories = from_wikipedia(sorted(set(pages.values())))
+    occupations = from_wikidata(sorted({i for i in items.values() if i}))
 
     facts = []
     for url, title in pages.items():
@@ -200,11 +171,3 @@ def build(conn: sqlite3.Connection) -> dict:
         "occupations": sum(len(v) for v in occupations.values()),
         "categories": sum(len(v) for v in categories.values()),
     }
-
-
-if __name__ == "__main__":
-    renamed = {"Old Name": "Newer Name", "Newer Name": "Current Name"}
-    assert follow("Old Name", renamed) == "Current Name"
-    assert follow("Untouched", renamed) == "Untouched"
-    assert follow("Old Name", {"Old Name": "Old Name"}) == "Old Name"  # self-loop
-    print("ok")

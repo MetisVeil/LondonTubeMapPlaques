@@ -131,10 +131,15 @@ def build(conn: sqlite3.Connection) -> dict:
 
     Like `subject_facts`, the table is only replaced once the lookup has
     succeeded: a rebuild that runs while Wikipedia is unreachable should leave
-    last month's articles in place rather than emptying every panel.
+    the last build's articles in place rather than emptying every panel. The same
+    goes for the list of names, without which every tube station would be a guess.
     """
     known = stations(conn)
     listed = wikipedia.station_titles()
+    if not listed:
+        return {"stations": len(known),
+                "kept": f"existing articles - {wikipedia.STATION_LIST!r} did not come back"}
+
     tried = {uid: candidates(station, listed) for uid, station in known.items()}
 
     # One lookup for every distinct guess, which is also the test of whether the

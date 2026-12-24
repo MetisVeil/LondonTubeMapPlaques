@@ -209,3 +209,7 @@ __marimo__/
 # Don't hold onto data
 
 src/data/
+
+# Local scratch: the first README draft and the notebooks the code grew out of
+/README
+/src/testing*.ipynb

@@ -13,6 +13,8 @@ also what you run after cloning the repo.
 import shutil
 from pathlib import Path
 
+import requests
+
 from utils import db
 from utils.derived import (mapdata, person_articles, plaque_stations,
                            station_articles, subject_facts)
@@ -20,6 +22,11 @@ from utils.sources import plaques, tfl_network, tfl_stations
 
 # Every source exposes SOURCE and load(conn). Add new ones here.
 SOURCES = [tfl_stations, tfl_network, plaques]
+
+# What Wikipedia and Wikidata add. Each replaces its table only once its whole
+# lookup has succeeded, so an outage there costs a day's freshness and nothing
+# else: the build carries on with what the last one stored.
+LOOKUPS = {"subjects": subject_facts, "people": person_articles, "stations": station_articles}
 
 
 def build(db_path=db.DB_PATH) -> None:
@@ -39,17 +46,15 @@ def build(db_path=db.DB_PATH) -> None:
         for field, value in plaque_stations.build(conn).items():
             print(f"  {field:16} {value}")
 
-        print("\nsubjects:")
-        for field, value in subject_facts.build(conn).items():
-            print(f"  {field:16} {value}")
-
-        print("\npeople:")
-        for field, value in person_articles.build(conn).items():
-            print(f"  {field:16} {value}")
-
-        print("\nstations:")
-        for field, value in station_articles.build(conn).items():
-            print(f"  {field:16} {value}")
+        for name, lookup in LOOKUPS.items():
+            print(f"\n{name}:")
+            try:
+                report = lookup.build(conn)
+            except requests.RequestException as error:
+                report = {"WARNING": f"keeping the last build's - {type(error).__name__}: "
+                                     f"{str(error)[:120]}"}
+            for field, value in report.items():
+                print(f"  {field:16} {value}")
 
         for field, value in mapdata.export_stations(conn).items():
             print(f"  {field:16} {value}")

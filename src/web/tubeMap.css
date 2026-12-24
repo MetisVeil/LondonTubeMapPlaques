@@ -465,12 +465,18 @@ path.interchange {
 }
 
 /* Narrow windows have no middle to spare: the menus own the top row, so this
-   drops below them and spans the width instead. */
+   drops below them and spans the width instead. The station's panel stays in
+   the bottom half, so that the two do not meet in the middle. */
 @media (max-width: 720px) {
   #season {
     top: 60px;
+    box-sizing: border-box;
     max-width: calc(100vw - 32px);
     width: calc(100vw - 32px);
+  }
+
+  #selection {
+    max-height: 50vh;
   }
 }
 

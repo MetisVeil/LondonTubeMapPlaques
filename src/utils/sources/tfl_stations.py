@@ -1,7 +1,7 @@
 """Where the stations are: TfL's detailed station data feed, a zip of CSVs.
 
-`coordinates(conn)` is the entry point - it downloads the feed, versions it, and
-hands back the averaged position of each station.
+`load(conn)` is the entry point - it downloads the feed and versions it into the
+database, where the `tfl_coordinates` view averages out a position per station.
 
 The companion source is `tfl_network`, which carries how the stations connect.
 This one knows nothing about lines; that one knows nothing about positions.
@@ -13,16 +13,14 @@ from io import BytesIO
 from pathlib import Path
 
 import polars as pl
-import requests
 
 from .. import db
+from .tfl_network import session
 
 STATION_DATA_URL = "https://api.tfl.gov.uk/stationdata/tfl-stationdata-detailed.zip"
 SOURCE = "tfl_stationdata"
 
-UTILS_DIR = Path(__file__).resolve().parent.parent      # src/utils
-SQL_DIR = UTILS_DIR / "sql"
-DATA_DIR = UTILS_DIR.parent / "data" / "tmp"            # src/data/tmp
+DATA_DIR = Path(__file__).resolve().parents[2] / "data" / "tmp"   # src/data/tmp
 
 # For each CSV: the natural key that identifies a row, and the attributes whose
 # changes we want to track over time.
@@ -48,7 +46,7 @@ def download(dest_dir: Path = DATA_DIR, url: str = STATION_DATA_URL) -> Path:
     dest_dir = Path(dest_dir)
     dest_dir.mkdir(parents=True, exist_ok=True)
 
-    response = requests.get(url)
+    response = session.get(url, timeout=60)
     response.raise_for_status()
 
     with zipfile.ZipFile(BytesIO(response.content)) as zf:
@@ -78,19 +76,3 @@ def load(conn: sqlite3.Connection, dest_dir: Path = DATA_DIR) -> dict[str, dict]
         )
     conn.commit()
     return counts
-
-
-def coordinates(conn: sqlite3.Connection, refresh: bool = True) -> pl.DataFrame:
-    """Return one average position per station, doing all the pre-work first.
-
-    By default this downloads the latest TfL feed and versions any changes into
-    the database before rebuilding the view, so the table you get back always
-    reflects the live feed. Pass `refresh=False` to skip the download and just
-    re-read what is already stored.
-    """
-    if refresh:
-        load(conn)
-
-    conn.executescript((SQL_DIR / "tfl_coordinates.sql").read_text())
-    conn.commit()
-    return pl.read_database("SELECT * FROM tfl_coordinates", conn)

@@ -21,7 +21,7 @@
    "role": "satirist",
    "distance_m": 21,
    "wikipedia": "https://en.wikipedia.org/wiki/Willie_Rushton",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Willie_Rushton.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Willie_Rushton.jpg/960px-Willie_Rushton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Willie\nRushton"
   },
   "CoventGarden": {
@@ -30,7 +30,7 @@
    "role": "actor-manager",
    "distance_m": 32,
    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Wyndham_(actor)",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Charles_Wyndham.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/7/7e/Sir-Charles-Wyndham-card.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Charles\nWyndham"
   },
   "Shadwell": {
@@ -39,7 +39,7 @@
    "role": "Whitechapel Windmill",
    "distance_m": 41,
    "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kid_Berg",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Jack_Kid_Berg.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Jack_Kid_Berg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Jack (Kid)\nBerg"
   },
   "Marylebone": {
@@ -48,7 +48,7 @@
    "role": "poet",
    "distance_m": 42,
    "wikipedia": "https://en.wikipedia.org/wiki/John_Betjeman",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_John_Betjeman_(1906-1984).jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Sir_John_Betjeman_%281906-1984%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "John\nBetjeman"
   },
   "RussellSquare": {
@@ -57,7 +57,7 @@
    "role": "talk show host",
    "distance_m": 46,
    "wikipedia": "https://en.wikipedia.org/wiki/David_Letterman",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Letterman_with_his_Individual_Peabody_at_the_75th_Annual_Peabody_Awards_(cropped).jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Celebration_of_Service_160505-F-HS721-010_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "David\nLetterman"
   },
   "BaronsCourt": {
@@ -66,7 +66,7 @@
    "role": "ballet dancer",
    "distance_m": 51,
    "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Legat",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fille_Mal_Gardee_-Anna_Pavlova_as_Lise,_Nikolai_Legat_as_Colas_-circa_1910.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Fille_Mal_Gardee_-Anna_Pavlova_as_Lise%2C_Nikolai_Legat_as_Colas_-circa_1910.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Nikolai\nGustavovich\nLegat"
   },
   "NorthwoodHills": {
@@ -75,7 +75,7 @@
    "role": "rock legend",
    "distance_m": 54,
    "wikipedia": "https://en.wikipedia.org/wiki/Elton_John",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elton_John_2011_Shankbone_2.JPG?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Elton John"
   },
   "Hammersmith": {
@@ -84,7 +84,7 @@
    "role": "comedian",
    "distance_m": 56,
    "wikipedia": "https://en.wikipedia.org/wiki/Rik_Mayall",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e1/Rik_Mayall_obit.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e1/Rik_Mayall_obit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Rik Mayall"
   },
   "TottenhamCourtRoad": {
@@ -93,7 +93,7 @@
    "role": "sculptor",
    "distance_m": 58,
    "wikipedia": "https://en.wikipedia.org/wiki/Eduardo_Paolozzi",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/NewtonBlakePaolozzi1.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Statue_of_Newton_%28after_Paolozzi%29_in_the_British_Library_courtyard_%2813598958575%29.jpg/960px-Statue_of_Newton_%28after_Paolozzi%29_in_the_British_Library_courtyard_%2813598958575%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Eduardo\nLuigi\nPaolozzi"
   },
   "Borough": {
@@ -102,7 +102,7 @@
    "role": "Officer of the Most Excellent Order of the British Empire",
    "distance_m": 69,
    "wikipedia": "https://en.wikipedia.org/wiki/Pete_Waterman",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Petewaterman.JPG?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Pete_Waterman_speaking_at_the_2014_TGTG_Conference_2014_3_%28cropped%29.jpg/960px-Pete_Waterman_speaking_at_the_2014_TGTG_Conference_2014_3_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Pete\nWaterman"
   },
   "RegentsPark": {
@@ -120,7 +120,7 @@
    "role": "singer",
    "distance_m": 88,
    "wikipedia": "https://en.wikipedia.org/wiki/Adam_Faith",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_Faith_headshot.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Adam_Faith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Adam Faith"
   },
   "LeicesterSquare": {
@@ -129,7 +129,7 @@
    "role": "television pioneer",
    "distance_m": 91,
    "wikipedia": "https://en.wikipedia.org/wiki/John_Logie_Baird",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Logie_Baird_in_1917.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/John_Logie_Baird_in_1917.jpg/960px-John_Logie_Baird_in_1917.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "John Logie\nBaird"
   },
   "BakerStreet": {
@@ -147,7 +147,7 @@
    "role": "comedian",
    "distance_m": 106,
    "wikipedia": "https://en.wikipedia.org/wiki/Harry_Worth_(actor,_born_1917)",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/6/65/Harry_Worth.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/6/65/Harry_Worth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Harry Worth"
   },
   "OxfordCircus": {
@@ -165,7 +165,7 @@
    "role": "actor",
    "distance_m": 116,
    "wikipedia": "https://en.wikipedia.org/wiki/Mrs_Patrick_Campbell",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/MrsPatrickCampbell-pre1897.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/MrsPatrickCampbell-pre1897.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Mrs.\nPatrick\nCampbell"
   },
   "Rotherhithe": {
@@ -174,7 +174,7 @@
    "role": "Officer of the Most Excellent Order of the British Empire",
    "distance_m": 125,
    "wikipedia": "https://en.wikipedia.org/wiki/Tommy_Steele",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommy_Steel_1957.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Tommy_Steele_1957_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Tommy\nSteele"
   },
   "WarwickAvenue": {
@@ -201,7 +201,7 @@
    "role": "author",
    "distance_m": 135,
    "wikipedia": "https://en.wikipedia.org/wiki/Frances_Burney",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frances_d%27Arblay_(%27Fanny_Burney%27)_by_Edward_Francisco_Burney.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Frances_d%27Arblay_%28%27Fanny_Burney%27%29_by_Edward_Francisco_Burney.jpg/960px-Frances_d%27Arblay_%28%27Fanny_Burney%27%29_by_Edward_Francisco_Burney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Frances\nBurney"
   },
   "Monument": {
@@ -210,7 +210,7 @@
    "role": "poet",
    "distance_m": 137,
    "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Pope",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Pope_by_Michael_Dahl.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Alexander_Pope_by_Michael_Dahl.jpg/960px-Alexander_Pope_by_Michael_Dahl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Alexander\nPope"
   },
   "FinchleyRoad": {
@@ -219,7 +219,7 @@
    "role": "film director",
    "distance_m": 137,
    "wikipedia": "https://en.wikipedia.org/wiki/Lindsay_Anderson",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/b/b1/Lindsay_anderson.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/b/b1/Lindsay_anderson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Lindsay\nAnderson"
   },
   "EdgwareRoad_940GZZLUERC": {
@@ -237,7 +237,7 @@
    "role": "actor",
    "distance_m": 140,
    "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Holloway",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanley_Holloway.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Stanley_Holloway.jpg/960px-Stanley_Holloway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Stanley\nHolloway"
   },
   "PiccadillyCircus": {
@@ -246,7 +246,7 @@
    "role": "model",
    "distance_m": 141,
    "wikipedia": "https://en.wikipedia.org/wiki/Mary_Millington",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/37/Mary_Millington.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/37/Mary_Millington.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Mary\nMillington"
   },
   "Queensway": {
@@ -255,7 +255,7 @@
    "role": "Commander of the Most Excellent Order of the British Empire",
    "distance_m": 146,
    "wikipedia": "https://en.wikipedia.org/wiki/Eric_Sykes",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/a/a6/Eric_Sykes_publicity_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/a/a6/Eric_Sykes_publicity_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Eric Sykes"
   },
   "BondStreet": {
@@ -264,7 +264,7 @@
    "role": "artist",
    "distance_m": 146,
    "wikipedia": "https://en.wikipedia.org/wiki/Edward_Lear",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edwardlear.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Edward_Lear_1866.jpg/960px-Edward_Lear_1866.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Edward Lear"
   },
   "GreatPortlandStreet": {
@@ -273,7 +273,7 @@
    "role": "saxophonist",
    "distance_m": 180,
    "wikipedia": "https://en.wikipedia.org/wiki/Sidney_Bechet",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bechet.gif?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sidney_Bechet%2C_Freddie_Moore%2C_Lloyd_Phillips_%28Gottlieb_00521%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Sidney\nBechet"
   },
   "WalthamstowCentral": {
@@ -282,7 +282,7 @@
    "role": "comedian",
    "distance_m": 186,
    "wikipedia": "https://en.wikipedia.org/wiki/Mark_Watson",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Watson_Eleven_Book_Launch_(cropped).jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MarkWatson-byPhilipRomano.jpg/960px-MarkWatson-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Mark Watson"
   },
   "GoodgeStreet": {
@@ -291,7 +291,7 @@
    "role": "The African",
    "distance_m": 187,
    "wikipedia": "https://en.wikipedia.org/wiki/Olaudah_Equiano",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olaudah_Equiano_-_Project_Gutenberg_eText_15399.png?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Olaudah_Equiano_-_Project_Gutenberg_eText_15399_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Olaudah\nEquiano"
   },
   "NottingHillGate": {
@@ -309,7 +309,7 @@
    "role": "actor",
    "distance_m": 211,
    "wikipedia": "https://en.wikipedia.org/wiki/Peter_Sellers",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Sellers_at_home_in_Belgravia,_London,_1973.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Peter_Sellers_at_home_in_Belgravia%2C_London%2C_1973.jpg/960px-Peter_Sellers_at_home_in_Belgravia%2C_London%2C_1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Peter\nSellers"
   },
   "EarlsCourt": {
@@ -318,7 +318,7 @@
    "role": "actor",
    "distance_m": 214,
    "wikipedia": "https://en.wikipedia.org/wiki/Ellen_Terry",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ellen_Terry_1892.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ellen_Terry_at_Age_Sixteen%2C_Julia_Margaret_Cameron%2C_1864_%28Google_Art_Project_%E2%80%93_touchup%29.png/960px-Ellen_Terry_at_Age_Sixteen%2C_Julia_Margaret_Cameron%2C_1864_%28Google_Art_Project_%E2%80%93_touchup%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Ellen Terry"
   },
   "Pimlico": {
@@ -327,7 +327,7 @@
    "role": "actor",
    "distance_m": 214,
    "wikipedia": "https://en.wikipedia.org/wiki/Laurence_Olivier",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurence_Olivier_-_1961_-_Boston.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lord_Olivier_6_Allan_Warren.jpg/960px-Lord_Olivier_6_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Laurence\nOlivier"
   },
   "Hampstead": {
@@ -336,7 +336,7 @@
    "role": "actor",
    "distance_m": 215,
    "wikipedia": "https://en.wikipedia.org/wiki/Alastair_Sim",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alastair-sim-laird-in-geordie.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Alastair-sim-laird-in-geordie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Alastair\nSim"
   },
   "Blackfriars": {
@@ -345,7 +345,7 @@
    "role": "playwright",
    "distance_m": 224,
    "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/960px-William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "William\nShakespeare"
   },
   "CrystalPalace": {
@@ -354,7 +354,7 @@
    "role": "Shakespearian actor",
    "distance_m": 227,
    "wikipedia": "https://en.wikipedia.org/wiki/Ira_Aldridge",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ira_AldridgebyNorthcote.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ira_Aldridge_%281807-1867%29%2C_in_the_character_of_Othello%2C_Attributed_to_James_Northcote_%281746-1831%29.jpg/960px-Ira_Aldridge_%281807-1867%29%2C_in_the_character_of_Othello%2C_Attributed_to_James_Northcote_%281746-1831%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Ira\nAldridge"
   },
   "Embankment": {
@@ -363,7 +363,7 @@
    "role": "actor",
    "distance_m": 230,
    "wikipedia": "https://en.wikipedia.org/wiki/David_Garrick",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Garrick_by_Thomas_Gainsborough.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/David_Garrick_by_Thomas_Gainsborough.jpg/960px-David_Garrick_by_Thomas_Gainsborough.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "David\nGarrick"
   },
   "KingsCrossStPancras": {
@@ -372,7 +372,7 @@
    "role": "rock musician",
    "distance_m": 237,
    "wikipedia": "https://en.wikipedia.org/wiki/Lou_Reed",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lou_reed.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lou_Reed_1966_%28cropped_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Lewis Allan\nReed"
   },
   "GoldhawkRoad": {
@@ -381,7 +381,7 @@
    "role": null,
    "distance_m": 247,
    "wikipedia": "https://en.wikipedia.org/wiki/Larry_Grayson",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/'Shut_that_door',_Larry_Grayson_in_Nuneaton_-_geograph.org.uk_-_8136361_remix.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/6/61/Larry_Grayson_on_Generation_Game.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Larry\nGrayson"
   },
   "BelsizePark": {
@@ -390,7 +390,7 @@
    "role": "magician",
    "distance_m": 259,
    "wikipedia": "https://en.wikipedia.org/wiki/David_Devant",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Devant_magician.png?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/David_Devant_magician.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "David\nDevant"
   },
   "SouthKensington": {
@@ -408,7 +408,7 @@
    "role": "music hall comedian",
    "distance_m": 264,
    "wikipedia": "https://en.wikipedia.org/wiki/Little_Tich",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Tich,_1893.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Little_Tich%2C_1893.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Harry Relph"
   },
   "Bermondsey": {
@@ -417,7 +417,7 @@
    "role": "composer",
    "distance_m": 268,
    "wikipedia": "https://en.wikipedia.org/wiki/Paul_McCartney",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_McCartney_black_and_white_2010.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg/960px-MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Paul\nMcCartney"
   },
   "MaidaVale": {
@@ -426,7 +426,7 @@
    "role": "Academy Award Winner",
    "distance_m": 275,
    "wikipedia": "https://en.wikipedia.org/wiki/Alec_Guinness",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alec_Guinness_6_Allan_Warren.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sir_Alec_Guinness_Allan_Warren.jpg/960px-Sir_Alec_Guinness_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Alec\nGuinness"
   },
   "GloucesterRoad": {
@@ -435,7 +435,7 @@
    "role": "actor-manager",
    "distance_m": 276,
    "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Beerbohm_Tree",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beerbohm_Tree.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sir_Herbert_Beerbohm_Tree.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Herbert\nBeerbohm\nTree"
   },
   "HollandPark": {
@@ -444,7 +444,7 @@
    "role": "Officer of the Most Excellent Order of the British Empire",
    "distance_m": 279,
    "wikipedia": "https://en.wikipedia.org/wiki/Dusty_Springfield",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dusty_Springfield.png?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Dusty_Springfield.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Dusty\nSpringfield"
   },
   "CanadaWater": {
@@ -453,7 +453,7 @@
    "role": "film legend",
    "distance_m": 286,
    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Caine",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Caine_-_Viennale_2012_g.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif/lossy-page1-960px-Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Michael\nCaine"
   },
   "Farringdon": {
@@ -462,7 +462,7 @@
    "role": "cinema pioneer",
    "distance_m": 288,
    "wikipedia": "https://en.wikipedia.org/wiki/Robert_W._Paul",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_William_Paul.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Robert_William_Paul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Robert W.\nPaul"
   },
   "HydeParkCorner": {
@@ -471,7 +471,7 @@
    "role": "actor",
    "distance_m": 292,
    "wikipedia": "https://en.wikipedia.org/wiki/Lillie_Langtry",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lillie_langtry.JPG?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Lillie_Langtry_by_Sarony_cph.3b10327.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Lillie\nLangtry"
   },
   "CamdenTown": {
@@ -489,7 +489,7 @@
    "role": "music hall comedian",
    "distance_m": 299,
    "wikipedia": "https://en.wikipedia.org/wiki/Albert_Chevalier",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert-Chevalier.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Albert-Chevalier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Albert\nChevalier"
   },
   "HampsteadHeath": {
@@ -498,7 +498,7 @@
    "role": "film maker",
    "distance_m": 300,
    "wikipedia": "https://en.wikipedia.org/wiki/Monty_Python",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Monty_python_collage.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/All_six_members_of_Monty_Python_in_1978.jpg/960px-All_six_members_of_Monty_Python_in_1978.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Monty\nPython"
   },
   "NineElms": {
@@ -507,7 +507,7 @@
    "role": "journalist",
    "distance_m": 304,
    "wikipedia": "https://en.wikipedia.org/wiki/Dus\u00e9_Mohamed_Ali",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Duse_Mohamed.png?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Duse_Mohamed.png/960px-Duse_Mohamed.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Dus\u00e9\nMohamed Ali"
   },
   "CharingCross": {
@@ -525,7 +525,7 @@
    "role": null,
    "distance_m": 306,
    "wikipedia": "https://en.wikipedia.org/wiki/Lily_Elsie",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lily_Elsie_(Mrs_Bullough)_by_Sir_James_Jebusa_Shannon.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lily_Elsie_%28Mrs_Bullough%29_by_Sir_James_Jebusa_Shannon.jpg/960px-Lily_Elsie_%28Mrs_Bullough%29_by_Sir_James_Jebusa_Shannon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Lily Elsie"
   },
   "Angel": {
@@ -534,7 +534,7 @@
    "role": "film director",
    "distance_m": 311,
    "wikipedia": "https://en.wikipedia.org/wiki/Derek_Jarman",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derek_Jarman.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Derek_Jarman_%28cropped%29.jpg/960px-Derek_Jarman_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Derek\nJarman"
   },
   "Waterloo": {
@@ -543,7 +543,7 @@
    "role": "prima ballerina",
    "distance_m": 323,
    "wikipedia": "https://en.wikipedia.org/wiki/Mona_Inglesby",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Inglesby_as_Giselle_43.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Inglesby_as_Giselle_43.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Mona\nInglesby"
   },
   "SloaneSquare": {
@@ -552,7 +552,7 @@
    "role": "songwriter",
    "distance_m": 324,
    "wikipedia": "https://en.wikipedia.org/wiki/No\u00ebl_Coward",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Noel_Coward_Allan_warren.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Noel_Coward_Allan_warren_edit_1.jpg/960px-Noel_Coward_Allan_warren_edit_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "No\u00ebl Coward"
   },
   "BowRoad": {
@@ -561,7 +561,7 @@
    "role": "music hall singer",
    "distance_m": 326,
    "wikipedia": "https://en.wikipedia.org/wiki/Charles_Coborn",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/1892_Charles_Coborn.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/1892_Charles_Coborn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Charles\nCoborn"
   },
   "Westminster": {
@@ -570,7 +570,7 @@
    "role": "writer",
    "distance_m": 329,
    "wikipedia": "https://en.wikipedia.org/wiki/Ignatius_Sancho",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignatius_Sancho,_1768.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ignatius_Sancho%2C_1768.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Ignatius\nSancho"
   },
   "ElversonRoad": {
@@ -579,7 +579,7 @@
    "role": "film pioneer",
    "distance_m": 333,
    "wikipedia": "https://en.wikipedia.org/wiki/Cecil_Hepworth",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cecil_M._Hepworth_1915.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cecil_M._Hepworth_1915.jpg/960px-Cecil_M._Hepworth_1915.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Cecil\nHepworth"
   },
   "LambethNorth": {
@@ -588,7 +588,7 @@
    "role": "actor-manager",
    "distance_m": 341,
    "wikipedia": "https://en.wikipedia.org/wiki/Ben_Greet",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Greet_as_Boomblehardt.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ben_Greet_as_Boomblehardt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Philip Ben\nGreet"
   },
   "Kennington": {
@@ -597,7 +597,7 @@
    "role": "comic genius",
    "distance_m": 342,
    "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Tramp_Essanay.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Charlie_Chaplin_portrait_Getty_1739411952.jpg/960px-Charlie_Chaplin_portrait_Getty_1739411952.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Charlie\nChaplin"
   },
   "KilburnHighRoad": {
@@ -606,7 +606,7 @@
    "role": "cinematograph pioneer",
    "distance_m": 349,
    "wikipedia": "https://en.wikipedia.org/wiki/William_Friese-Greene",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Williamfriesegreen.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Williamfriesegreen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "William\nFriese-\nGreene"
   },
   "LancasterGate": {
@@ -624,7 +624,7 @@
    "role": "composer",
    "distance_m": 362,
    "wikipedia": "https://en.wikipedia.org/wiki/Ivor_Novello",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivor_Novello.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ivor_Novello.jpg/960px-Ivor_Novello.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Ivor\nNovello"
   },
   "WoodsidePark": {
@@ -633,7 +633,7 @@
    "role": "author",
    "distance_m": 376,
    "wikipedia": "https://en.wikipedia.org/wiki/Spike_Milligan",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/31/Spike_Milligan_1990.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/31/Spike_Milligan_1990.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Spike\nMilligan"
   },
   "ShoreditchHighStreet": {
@@ -642,7 +642,7 @@
    "role": "comedian",
    "distance_m": 389,
    "wikipedia": "https://en.wikipedia.org/wiki/Bud_Flanagan",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/4/46/Bud-flanagan.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/4/46/Bud-flanagan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Bud\nFlanagan"
   },
   "LeytonstoneHighRoad": {
@@ -651,7 +651,7 @@
    "role": "film director",
    "distance_m": 392,
    "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hitchcock,_Alfred_02.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hitchcock%2C_Alfred_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Alfred\nHitchcock"
   },
   "WestbournePark": {
@@ -660,7 +660,7 @@
    "role": "musician",
    "distance_m": 395,
    "wikipedia": "https://en.wikipedia.org/wiki/Joe_Strummer",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/11scenestrummer09.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/JoeStrummer1980_%28cropped%29.jpg/960px-JoeStrummer1980_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Joe\nStrummer"
   },
   "Stockwell": {
@@ -669,7 +669,7 @@
    "role": "manager of the Old Vic theatre",
    "distance_m": 401,
    "wikipedia": "https://en.wikipedia.org/wiki/Lilian_Baylis",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian_Baylis.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/32/Lilian-Baylis-1924.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Lilian\nBaylis"
   },
   "GoldersGreen": {
@@ -678,7 +678,7 @@
    "role": "music hall artiste",
    "distance_m": 411,
    "wikipedia": "https://en.wikipedia.org/wiki/Marie_Lloyd",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Lloyd_by_Langfier_Ltd.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Marie_Lloyd_by_Langfier_Ltd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Marie Lloyd"
   },
   "HighburyIslington": {
@@ -687,7 +687,7 @@
    "role": "tragedian",
    "distance_m": 414,
    "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Phelps",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel_Phelps.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Samuel_Phelps.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Samuel\nPhelps"
   },
   "Wimbledon": {
@@ -696,7 +696,7 @@
    "role": "actor",
    "distance_m": 414,
    "wikipedia": "https://en.wikipedia.org/wiki/Jon_Pertwee",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jon_Pertwee.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Jon_Pertwee%2C_1946_%28B%26W%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Jon Pertwee"
   },
   "TufnellPark": {
@@ -714,7 +714,7 @@
    "role": "writer",
    "distance_m": 425,
    "wikipedia": "https://en.wikipedia.org/wiki/Jos\u00e9_Rizal",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jose_rizal_01.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Jose_Rizal_full.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Jos\u00e9 Rizal"
   },
   "ClaphamSouth": {
@@ -723,7 +723,7 @@
    "role": "music hall comedian",
    "distance_m": 437,
    "wikipedia": "https://en.wikipedia.org/wiki/Gus_Elen",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gus_Elen_1900.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Gus_Elen_1900.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Gus Elen"
   },
   "FulhamBroadway": {
@@ -732,7 +732,7 @@
    "role": "Commander of the Most Excellent Order of the British Empire",
    "distance_m": 438,
    "wikipedia": "https://en.wikipedia.org/wiki/Kenneth_More",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kenneth_More_1969.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kenneth_More_1969.jpg/960px-Kenneth_More_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Kenneth\nMore"
   },
   "UptonPark": {
@@ -741,7 +741,7 @@
    "role": "Officer of the Most Excellent Order of the British Empire",
    "distance_m": 442,
    "wikipedia": "https://en.wikipedia.org/wiki/Bobby_Moore",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bobby_Moore_1969.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bobby_moore_elgrafico_1970.jpg/960px-Bobby_moore_elgrafico_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Bobby Moore"
   },
   "Victoria": {
@@ -750,7 +750,7 @@
    "role": "actor",
    "distance_m": 444,
    "wikipedia": "https://en.wikipedia.org/wiki/Edith_Evans",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Edith_Evans_Allan_Warren.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Dame_Edith_Evans_4_Allan_Warren.jpg/960px-Dame_Edith_Evans_4_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Edith Evans"
   },
   "OldStreet": {
@@ -759,7 +759,7 @@
    "role": "disc jockey",
    "distance_m": 445,
    "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Weatherall",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Weatherall.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Andrew_Weatherall.jpg/960px-Andrew_Weatherall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Andrew\nWeatherall"
   },
   "Clapton": {
@@ -768,7 +768,7 @@
    "role": "playwright",
    "distance_m": 455,
    "wikipedia": "https://en.wikipedia.org/wiki/Harold_Pinter",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold-pinter-atp.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Harold_Pinter_1962.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Harold\nPinter"
   },
   "Knightsbridge": {
@@ -777,7 +777,7 @@
    "role": "novelist",
    "distance_m": 455,
    "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/CassandraAusten-JaneAusten(c.1810)_hires.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/960px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Jane Austen"
   },
   "Oval": {
@@ -786,7 +786,7 @@
    "role": "entertainer",
    "distance_m": 458,
    "wikipedia": "https://en.wikipedia.org/wiki/Max_Wall",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/9/91/Comic_%26_actor_Max_Wall.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/9/91/Comic_%26_actor_Max_Wall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Max Wall"
   },
   "ClaphamCommon": {
@@ -804,7 +804,7 @@
    "role": "film director",
    "distance_m": 465,
    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Powell",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/0/0e/MichaelPowell.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/0/0e/MichaelPowell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Michael\nPowell"
   },
   "HighamsPark": {
@@ -813,7 +813,7 @@
    "role": "Commander of the Most Excellent Order of the British Empire",
    "distance_m": 471,
    "wikipedia": "https://en.wikipedia.org/wiki/John_Dankworth",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/John-dankworth-buxton-opera-house.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/John-dankworth-buxton-opera-house.jpg/960px-John-dankworth-buxton-opera-house.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "John\nDankworth"
   },
   "Leytonstone": {
@@ -822,7 +822,7 @@
    "role": "TV cookery expert",
    "distance_m": 480,
    "wikipedia": "https://en.wikipedia.org/wiki/Fanny_Cradock",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fanny_Cradock_Allan_Warren.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Fanny_Cradock_Allan_Warren.jpg/960px-Fanny_Cradock_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Fanny\nCradock"
   },
   "Haggerston": {
@@ -840,7 +840,7 @@
    "role": "father of modern ventriloquism",
    "distance_m": 489,
    "wikipedia": "https://en.wikipedia.org/wiki/Fred_Russell_(ventriloquist)",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/FredRussellBluePlaque.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Fred_Russell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Fred\nRussell"
   },
   "TurnhamGreen": {
@@ -849,7 +849,7 @@
    "role": "songwriter",
    "distance_m": 493,
    "wikipedia": "https://en.wikipedia.org/wiki/Michael_Flanders",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Flanders_and_Donald_Swann_1966.JPG?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Michael_Flanders_%281966_publicity_photo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Michael\nFlanders"
   },
   "PeckhamRye": {
@@ -858,7 +858,7 @@
    "role": "aviator",
    "distance_m": 505,
    "wikipedia": "https://en.wikipedia.org/wiki/Alan_Cobham",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Cobham_(Bain_Collection).jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Alan_Cobham_%28Bain_Collection%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Alan Cobham"
   },
   "Hoxton": {
@@ -867,7 +867,7 @@
    "role": "duelist",
    "distance_m": 513,
    "wikipedia": "https://en.wikipedia.org/wiki/Ben_Jonson",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Jonson_by_Abraham_van_Blyenberch.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Benjamin_Jonson_by_Abraham_van_Blyenberch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Ben Jonson"
   },
   "Limehouse": {
@@ -876,7 +876,7 @@
    "role": "Oscar winner",
    "distance_m": 517,
    "wikipedia": "https://en.wikipedia.org/wiki/Victor_McLaglen",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor_McLaglen_in_Sea_Devils_trailer.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Victor_McLaglen%2C_1935.jpg/960px-Victor_McLaglen%2C_1935.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Victor\nMcLaglen"
   },
   "EalingCommon": {
@@ -885,7 +885,7 @@
    "role": "comic actor",
    "distance_m": 522,
    "wikipedia": "https://en.wikipedia.org/wiki/Sid_James",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Sid_James_B%26W.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Sid_James_B%26W.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Sid James"
   },
   "StJamessPark": {
@@ -912,7 +912,7 @@
    "role": "comedian",
    "distance_m": 562,
    "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Haynes",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/4/49/Arthur_Haynes.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/4/49/Arthur_Haynes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Arthur\nHaynes"
   },
   "Canonbury": {
@@ -930,7 +930,7 @@
    "role": "musician",
    "distance_m": 582,
    "wikipedia": "https://en.wikipedia.org/wiki/Ian_Dury",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ian_Dury_1.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ian_Dury_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Ian Dury"
   },
   "DenmarkHill": {
@@ -939,7 +939,7 @@
    "role": "acrobat",
    "distance_m": 589,
    "wikipedia": "https://en.wikipedia.org/wiki/Fred_Karno",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fredkarno.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Fredkarno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Fred Karno"
   },
   "QueensPark": {
@@ -948,7 +948,7 @@
    "role": "comedian",
    "distance_m": 596,
    "wikipedia": "https://en.wikipedia.org/wiki/Norman_Wisdom",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Norman_Wisdom_Peel_IoM_2005_-CCR27366-.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Norman_Wisdom_%281965%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Norman\nWisdom"
   },
   "LondonFields": {
@@ -966,7 +966,7 @@
    "role": "music hall artiste",
    "distance_m": 644,
    "wikipedia": "https://en.wikipedia.org/wiki/Harry_Lauder",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry_Lauder_001.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Harry_Lauder_001.jpg/960px-Harry_Lauder_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Harry\nLauder"
   },
   "Balham": {
@@ -984,7 +984,7 @@
    "role": "clown",
    "distance_m": 727,
    "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Grimaldi",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Grimaldi.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Grimaldi_by_John_Cawse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Joseph\nGrimaldi"
   },
   "ClaphamJunction": {
@@ -993,7 +993,7 @@
    "role": null,
    "distance_m": 729,
    "wikipedia": "https://en.wikipedia.org/wiki/Elsa_Lanchester",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/BrideofFrankenstein13B.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Elsa_Lanchester.jpg/960px-Elsa_Lanchester.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Elsa\nLanchester"
   },
   "WandsworthRoad": {
@@ -1002,7 +1002,7 @@
    "role": "artist's model",
    "distance_m": 790,
    "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Dene",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dorothy_Dene_1880s.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Dorothy_Dene_1880s.jpg/960px-Dorothy_Dene_1880s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Dorothy\nDene"
   },
   "Archway": {
@@ -1011,7 +1011,7 @@
    "role": "Member of Parliament",
    "distance_m": 820,
    "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Marvell",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Marvell.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Portrait_of_Marvell.jpg/960px-Portrait_of_Marvell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Andrew\nMarvell"
   },
   "Gunnersbury": {
@@ -1020,7 +1020,7 @@
    "role": "actor",
    "distance_m": 840,
    "wikipedia": "https://en.wikipedia.org/wiki/Donald_Pleasence",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Donald_Pleasence_Allan_Warren_edit.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Donald_Pleasence_Allan_Warren_edit.jpg/960px-Donald_Pleasence_Allan_Warren_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Donald\nPleasence"
   },
   "WembleyPark": {
@@ -1029,7 +1029,7 @@
    "role": "entertainer",
    "distance_m": 844,
    "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Lucan",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/b/bd/Arthur-lucan.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/b/bd/Arthur-lucan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Arthur\nLucan"
   },
   "HendonCentral": {
@@ -1065,7 +1065,7 @@
    "role": "actor",
    "distance_m": 961,
    "wikipedia": "https://en.wikipedia.org/wiki/Lilian_Harvey",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian_Harvey_Argentinean_Magazine_AD.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Lilian_Harvey_Argentinean_Magazine_AD.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Lilian\nHarvey"
   },
   "WhiteCity": {
@@ -1074,7 +1074,7 @@
    "role": "comedian",
    "distance_m": 180,
    "wikipedia": "https://en.wikipedia.org/wiki/Ernie_Wise",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Ernie_Wise_1960.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Ernie_Wise_1960.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Ernie Wise"
   },
   "WestBrompton": {
@@ -1083,7 +1083,7 @@
    "role": "popular singer",
    "distance_m": 283,
    "wikipedia": "https://en.wikipedia.org/wiki/Rita_Ora",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rita_Ora_2012.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Oliver_Mark_-_Rita_Ora%2C_Berlin_2018.jpg/960px-Oliver_Mark_-_Rita_Ora%2C_Berlin_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Rita Ora"
   },
   "WestKensington": {
@@ -1092,7 +1092,7 @@
    "role": "BAFTA Award recipient",
    "distance_m": 373,
    "wikipedia": "https://en.wikipedia.org/wiki/John_Le_Mesurier",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e3/John_Le_Mesurier.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e3/John_Le_Mesurier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "John Le\nMesurier"
   },
   "FinchleyRoadFrognal": {
@@ -1101,7 +1101,7 @@
    "role": "singer",
    "distance_m": 520,
    "wikipedia": "https://en.wikipedia.org/wiki/Gracie_Fields",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Gracie_Fields_Allan_Warren.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dame_Gracie_Fields_Allan_Warren.jpg/960px-Dame_Gracie_Fields_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Gracie\nFields"
   },
   "Euston": {
@@ -1110,7 +1110,7 @@
    "role": "actor",
    "distance_m": 527,
    "wikipedia": "https://en.wikipedia.org/wiki/Alison_Steadman",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/You'll_Have_Had_Your_Tea_-_Alison_Steadman.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/43/You%27ll_Have_Had_Your_Tea_-_Alison_Steadman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Alison\nSteadman"
   },
   "RectoryRoad": {
@@ -1119,7 +1119,7 @@
    "role": "playwright",
    "distance_m": 536,
    "wikipedia": "https://en.wikipedia.org/wiki/Arnold_Wesker",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_Wesker.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Arnold_Wesker.jpg/960px-Arnold_Wesker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Arnold\nWesker"
   },
   "SouthWimbledon": {
@@ -1128,7 +1128,7 @@
    "role": "music hall artiste",
    "distance_m": 613,
    "wikipedia": "https://en.wikipedia.org/wiki/Hetty_King",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/King,_Hetty_-_1910_(male_impersonator).jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/King%2C_Hetty_-_1910_%28male_impersonator%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Hetty King"
   },
   "EdgwareRoad_940GZZLUERB": {
@@ -1146,7 +1146,7 @@
    "role": "broadcaster",
    "distance_m": 730,
    "wikipedia": "https://en.wikipedia.org/wiki/Paul_O'Grady",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_O'Grady,_April_2009_cropped.jpg?width=640",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Paul_O%27Grady%2C_April_2009_cropped.jpg/960px-Paul_O%27Grady%2C_April_2009_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Paul\nO'Grady"
   },
   "ShepherdsBushMarket": {
@@ -1164,7 +1164,7 @@
    "role": "broadcaster",
    "distance_m": 487,
    "wikipedia": "https://en.wikipedia.org/wiki/Edward_R._Murrow",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_R._Murrow_-_still.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Edward_R._Murrow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Edward R.\nMurrow"
   },
   "Holborn": {
@@ -1173,7 +1173,7 @@
    "role": "painter",
    "distance_m": 493,
    "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_de_Picasso,_1908.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Pablo\nPicasso"
   },
   "Bayswater": {
@@ -1182,7 +1182,7 @@
    "role": "artist",
    "distance_m": 650,
    "wikipedia": "https://en.wikipedia.org/wiki/Max_Beerbohm",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Beerbohm_1901_retouched.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Max_Beerbohm_1901_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Max\nBeerbohm"
   },
   "StokeNewington": {
@@ -1191,7 +1191,7 @@
    "role": "star of Driving Miss Daisy",
    "distance_m": 694,
    "wikipedia": "https://en.wikipedia.org/wiki/Jessica_Tandy",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica_Tandy_and_Hume_Cronyn.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Jessica_Tandy_1959.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Jessica\nTandy"
   },
   "CamdenRoad": {
@@ -1200,7 +1200,7 @@
    "role": "poet",
    "distance_m": 702,
    "wikipedia": "https://en.wikipedia.org/wiki/Dylan_Thomas",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dylan_Thomas_by_Jessica_Dismorr_1935.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Dylan_Thomas_icon_Blashford_1937.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Dylan\nThomas"
   },
   "RoyalOak": {
@@ -1209,7 +1209,7 @@
    "role": "singer",
    "distance_m": 800,
    "wikipedia": "https://en.wikipedia.org/wiki/Bing_Crosby",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bing_Crosby,_1942.jpg?width=640",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bing_Crosby_Paramount_Pictures.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Bing Crosby"
   },
   "LatimerRoad": {
@@ -1218,7 +1218,7 @@
    "role": "artist",
    "distance_m": 916,
    "wikipedia": "https://en.wikipedia.org/wiki/Pauline_Boty",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/1/18/Pauline_Boty_by_David_Bailey.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/1/18/Pauline_Boty_by_David_Bailey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Pauline\nBoty"
   }
  },

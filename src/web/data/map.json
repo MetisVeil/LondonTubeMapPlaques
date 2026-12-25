@@ -1,2530 +1,1267 @@
 {
  "stations": {
   "ActonCentral": {
-   "label": "Acton\nCentral",
-   "uid": "910GACTNCTL",
-   "lat": 51.508676333333334,
-   "lon": -0.26301033333333335
+   "label": "Acton\nCentral"
   },
   "ActonMainLine": {
-   "label": "Acton Main\nLine",
-   "uid": "910GACTONML",
-   "lat": 51.5169412,
-   "lon": -0.2682268
+   "label": "Acton Main\nLine"
   },
   "Anerley": {
-   "label": "Anerley",
-   "uid": "910GANERLEY",
-   "lat": 51.41243733333334,
-   "lon": -0.06559583333333334
+   "label": "Anerley"
   },
   "BarkingRiverside": {
-   "label": "Barking\nRiverside",
-   "uid": "910GBARKRIV",
-   "lat": 51.519677,
-   "lon": 0.11626
+   "label": "Barking\nRiverside"
   },
   "BushHillPark": {
-   "label": "Bush Hill\nPark",
-   "uid": "910GBHILLPK",
-   "lat": 51.64158483333333,
-   "lon": -0.069346
+   "label": "Bush Hill\nPark"
   },
   "Burnham": {
-   "label": "Burnham",
-   "uid": "910GBNHAM",
-   "lat": 51.523391000000004,
-   "lon": -0.6462534
+   "label": "Burnham"
   },
   "Brondesbury": {
-   "label": "Brondesbury",
-   "uid": "910GBRBY",
-   "lat": 51.545144750000006,
-   "lon": -0.20237775
+   "label": "Brondesbury"
   },
   "BrondesburyPark": {
-   "label": "Brondesbury\nPark",
-   "uid": "910GBRBYPK",
-   "lat": 51.54070425,
-   "lon": -0.21014875
+   "label": "Brondesbury\nPark"
   },
   "Brockley": {
-   "label": "Brockley",
-   "uid": "910GBROCKLY",
-   "lat": 51.46421133333333,
-   "lon": -0.03791283333333333
+   "label": "Brockley"
   },
   "Brentwood": {
-   "label": "Brentwood",
-   "uid": "910GBRTWOOD",
-   "lat": 51.61367057142858,
-   "lon": 0.29957257142857147
+   "label": "Brentwood"
   },
   "BruceGrove": {
-   "label": "Bruce Grove",
-   "uid": "910GBRUCGRV",
-   "lat": 51.593828800000004,
-   "lon": -0.0700142
+   "label": "Bruce Grove"
   },
   "BethnalGreen_910GBTHNLGR": {
-   "label": "Bethnal\nGreen",
-   "uid": "910GBTHNLGR",
-   "lat": 51.5238305,
-   "lon": -0.059741
+   "label": "Bethnal\nGreen"
   },
   "CambridgeHeath": {
-   "label": "Cambridge\nHeath",
-   "uid": "910GCAMHTH",
-   "lat": 51.5322255,
-   "lon": -0.05743425
+   "label": "Cambridge\nHeath"
   },
   "ChadwellHeath": {
-   "label": "Chadwell\nHeath",
-   "uid": "910GCHDWLHT",
-   "lat": 51.568070666666664,
-   "lon": 0.12965966666666667
+   "label": "Chadwell\nHeath"
   },
   "Cheshunt": {
-   "label": "Cheshunt",
-   "uid": "910GCHESHNT",
-   "lat": 51.702799,
-   "lon": -0.023936666666666665
+   "label": "Cheshunt"
   },
   "Chingford": {
-   "label": "Chingford",
-   "uid": "910GCHINGFD",
-   "lat": 51.63328033333334,
-   "lon": 0.010036
+   "label": "Chingford"
   },
   "Clapton": {
-   "label": "Clapton",
-   "uid": "910GCLAPTON",
-   "lat": 51.56163625,
-   "lon": -0.0569385
+   "label": "Clapton"
   },
   "CaledonianRoadBarnsbury": {
-   "label": "Caledonian\nRoad &\nBarnsbury",
-   "uid": "910GCLDNNRB",
-   "lat": 51.543384333333336,
-   "lon": -0.11546033333333333
+   "label": "Caledonian\nRoad &\nBarnsbury"
   },
   "ClaphamHighStreet": {
-   "label": "Clapham\nHigh Street",
-   "uid": "910GCLPHHS",
-   "lat": 51.4653415,
-   "lon": -0.13207025
+   "label": "Clapham\nHigh Street"
   },
   "CamdenRoad": {
-   "label": "Camden Road",
-   "uid": "910GCMDNRD",
-   "lat": 51.5417896,
-   "lon": -0.1388452
+   "label": "Camden Road"
   },
   "Canonbury": {
-   "label": "Canonbury",
-   "uid": "910GCNNB",
-   "lat": 51.5486515,
-   "lon": -0.092658
+   "label": "Canonbury"
   },
   "CrouchHill": {
-   "label": "Crouch Hill",
-   "uid": "910GCROUCHH",
-   "lat": 51.5714102,
-   "lon": -0.1170604
+   "label": "Crouch Hill"
   },
   "CarpendersPark": {
-   "label": "Carpenders\nPark",
-   "uid": "910GCRPNDPK",
-   "lat": 51.62840333333333,
-   "lon": -0.3857446666666667
+   "label": "Carpenders\nPark"
   },
   "DalstonJunction": {
-   "label": "Dalston\nJunction",
-   "uid": "910GDALS",
-   "lat": 51.545774,
-   "lon": -0.07524225
+   "label": "Dalston\nJunction"
   },
   "DalstonKingsland": {
-   "label": "Dalston\nKingsland",
-   "uid": "910GDALSKLD",
-   "lat": 51.54824225,
-   "lon": -0.07607175
+   "label": "Dalston\nKingsland"
   },
   "DenmarkHill": {
-   "label": "Denmark\nHill",
-   "uid": "910GDENMRKH",
-   "lat": 51.4682372,
-   "lon": -0.0894776
+   "label": "Denmark\nHill"
   },
   "EdmontonGreen": {
-   "label": "Edmonton\nGreen",
-   "uid": "910GEDMNGRN",
-   "lat": 51.624725749999996,
-   "lon": -0.06119325
+   "label": "Edmonton\nGreen"
   },
   "EmersonPark": {
-   "label": "Emerson\nPark",
-   "uid": "910GEMRSPKH",
-   "lat": 51.56879966666667,
-   "lon": 0.22010166666666667
+   "label": "Emerson\nPark"
   },
   "EnfieldTown": {
-   "label": "Enfield\nTown",
-   "uid": "910GENFLDTN",
-   "lat": 51.651969333333334,
-   "lon": -0.079277
+   "label": "Enfield\nTown"
   },
   "FinchleyRoadFrognal": {
-   "label": "Finchley\nRoad &\nFrognal",
-   "uid": "910GFNCHLYR",
-   "lat": 51.55006775,
-   "lon": -0.18351625
+   "label": "Finchley\nRoad &\nFrognal"
   },
   "ForestHill": {
-   "label": "Forest Hill",
-   "uid": "910GFORESTH",
-   "lat": 51.439228500000006,
-   "lon": -0.053315166666666663
+   "label": "Forest Hill"
   },
   "ForestGate": {
-   "label": "Forest Gate",
-   "uid": "910GFRSTGT",
-   "lat": 51.54941242857143,
-   "lon": 0.02426557142857143
+   "label": "Forest Gate"
   },
   "GideaPark": {
-   "label": "Gidea Park",
-   "uid": "910GGIDEAPK",
-   "lat": 51.58200166666666,
-   "lon": 0.20577183333333335
+   "label": "Gidea Park"
   },
   "Goodmayes": {
-   "label": "Goodmayes",
-   "uid": "910GGODMAYS",
-   "lat": 51.565599666666664,
-   "lon": 0.11098350000000001
+   "label": "Goodmayes"
   },
   "GospelOak": {
-   "label": "Gospel Oak",
-   "uid": "910GGOSPLOK",
-   "lat": 51.555319714285716,
-   "lon": -0.15118071428571428
+   "label": "Gospel Oak"
   },
   "HackneyCentral": {
-   "label": "Hackney\nCentral",
-   "uid": "910GHACKNYC",
-   "lat": 51.54717357142857,
-   "lon": -0.05626885714285714
+   "label": "Hackney\nCentral"
   },
   "HackneyWick": {
-   "label": "Hackney\nWick",
-   "uid": "910GHACKNYW",
-   "lat": 51.54321766666667,
-   "lon": -0.025238
+   "label": "Hackney\nWick"
   },
   "Haggerston": {
-   "label": "Haggerston",
-   "uid": "910GHAGGERS",
-   "lat": 51.53851,
-   "lon": -0.07550899999999999
+   "label": "Haggerston"
   },
   "HackneyDowns": {
-   "label": "Hackney\nDowns",
-   "uid": "910GHAKNYNM",
-   "lat": 51.54863914285714,
-   "lon": -0.06090657142857143
+   "label": "Hackney\nDowns"
   },
   "Hanwell": {
-   "label": "Hanwell",
-   "uid": "910GHANWELL",
-   "lat": 51.5118432,
-   "lon": -0.3384076
+   "label": "Hanwell"
   },
   "HayesHarlington": {
-   "label": "Hayes &\nHarlington",
-   "uid": "910GHAYESAH",
-   "lat": 51.503116285714285,
-   "lon": -0.420267
+   "label": "Hayes &\nHarlington"
   },
   "HeadstoneLane": {
-   "label": "Headstone\nLane",
-   "uid": "910GHEDSTNL",
-   "lat": 51.60261716666667,
-   "lon": -0.3568888333333333
+   "label": "Headstone\nLane"
   },
   "HighamsPark": {
-   "label": "Highams\nPark",
-   "uid": "910GHGHMSPK",
-   "lat": 51.60847325,
-   "lon": -0.000417125
+   "label": "Highams\nPark"
   },
   "HampsteadHeath": {
-   "label": "Hampstead\nHeath",
-   "uid": "910GHMPSTDH",
-   "lat": 51.5553285,
-   "lon": -0.16534325
+   "label": "Hampstead\nHeath"
   },
   "Homerton": {
-   "label": "Homerton",
-   "uid": "910GHOMRTON",
-   "lat": 51.547058400000004,
-   "lon": -0.0426492
+   "label": "Homerton"
   },
   "HonorOakPark": {
-   "label": "Honor Oak\nPark",
-   "uid": "910GHONROPK",
-   "lat": 51.450193999999996,
-   "lon": -0.045503749999999996
+   "label": "Honor Oak\nPark"
   },
   "Hoxton": {
-   "label": "Hoxton",
-   "uid": "910GHOXTON",
-   "lat": 51.5312818,
-   "lon": -0.0758094
+   "label": "Hoxton"
   },
   "HarringayGreenLanes": {
-   "label": "Harringay\nGreen Lanes",
-   "uid": "910GHRGYGL",
-   "lat": 51.577190599999994,
-   "lon": -0.0984406
+   "label": "Harringay\nGreen Lanes"
   },
   "HaroldWood": {
-   "label": "Harold Wood",
-   "uid": "910GHRLDWOD",
-   "lat": 51.593171,
-   "lon": 0.23350328571428572
+   "label": "Harold Wood"
   },
   "HatchEnd": {
-   "label": "Hatch End",
-   "uid": "910GHTCHEND",
-   "lat": 51.609526800000005,
-   "lon": -0.3684904
+   "label": "Hatch End"
   },
   "Ilford": {
-   "label": "Ilford",
-   "uid": "910GILFORD",
-   "lat": 51.558906444444446,
-   "lon": 0.06862466666666667
+   "label": "Ilford"
   },
   "Iver": {
-   "label": "Iver",
-   "uid": "910GIVER",
-   "lat": 51.50851,
-   "lon": -0.5066105
+   "label": "Iver"
   },
   "KensalRise": {
-   "label": "Kensal Rise",
-   "uid": "910GKENR",
-   "lat": 51.534544333333336,
-   "lon": -0.21993583333333333
+   "label": "Kensal Rise"
   },
   "KilburnHighRoad": {
-   "label": "Kilburn\nHigh Road",
-   "uid": "910GKLBRNHR",
-   "lat": 51.5375865,
-   "lon": -0.19198725
+   "label": "Kilburn\nHigh Road"
   },
   "KentishTownWest": {
-   "label": "Kentish\nTown West",
-   "uid": "910GKNTSHTW",
-   "lat": 51.54666975,
-   "lon": -0.14666125000000002
+   "label": "Kentish\nTown West"
   },
   "Langley": {
-   "label": "Langley",
-   "uid": "910GLANGLEY",
-   "lat": 51.507922699999995,
-   "lon": -0.5421023
+   "label": "Langley"
   },
   "LeytonMidlandRoad": {
-   "label": "Leyton\nMidland\nRoad",
-   "uid": "910GLEYTNMR",
-   "lat": 51.569652166666664,
-   "lon": -0.0077168333333333325
+   "label": "Leyton\nMidland\nRoad"
   },
   "LondonFields": {
-   "label": "London\nFields",
-   "uid": "910GLONFLDS",
-   "lat": 51.541274599999994,
-   "lon": -0.0579298
+   "label": "London\nFields"
   },
   "LeytonstoneHighRoad": {
-   "label": "Leytonstone\nHigh Road",
-   "uid": "910GLYTNSHR",
-   "lat": 51.5635286,
-   "lon": 0.0083458
+   "label": "Leytonstone\nHigh Road"
   },
   "ManorPark": {
-   "label": "Manor Park",
-   "uid": "910GMANRPK",
-   "lat": 51.552369,
-   "lon": 0.0458825
+   "label": "Manor Park"
   },
   "Maidenhead": {
-   "label": "Maidenhead",
-   "uid": "910GMDNHEAD",
-   "lat": 51.518532,
-   "lon": -0.7225324285714285
+   "label": "Maidenhead"
   },
   "Maryland": {
-   "label": "Maryland",
-   "uid": "910GMRYLAND",
-   "lat": 51.546078625,
-   "lon": 0.005743
+   "label": "Maryland"
   },
   "QueensRoadPeckham": {
-   "label": "Queens Road\nPeckham",
-   "uid": "910GPCKHMQD",
-   "lat": 51.47372733333333,
-   "lon": -0.057354666666666665
+   "label": "Queens Road\nPeckham"
   },
   "PeckhamRye": {
-   "label": "Peckham Rye",
-   "uid": "910GPCKHMRY",
-   "lat": 51.46996779999999,
-   "lon": -0.06986060000000001
+   "label": "Peckham Rye"
   },
   "PengeWest": {
-   "label": "Penge West",
-   "uid": "910GPENEW",
-   "lat": 51.417581999999996,
-   "lon": -0.0608386
+   "label": "Penge West"
   },
   "RectoryRoad": {
-   "label": "Rectory\nRoad",
-   "uid": "910GRCTRYRD",
-   "lat": 51.55890775,
-   "lon": -0.06868625
+   "label": "Rectory\nRoad"
   },
   "Reading": {
-   "label": "Reading",
-   "uid": "910GRDNGSTN",
-   "lat": 51.458689166666666,
-   "lon": -0.97179575
+   "label": "Reading"
   },
   "Romford": {
-   "label": "Romford",
-   "uid": "910GROMFORD",
-   "lat": 51.57471622222222,
-   "lon": 0.182767
+   "label": "Romford"
   },
   "Rotherhithe": {
-   "label": "Rotherhithe",
-   "uid": "910GRTHERHI",
-   "lat": 51.500878799999995,
-   "lon": -0.0521034
+   "label": "Rotherhithe"
   },
   "SouthActon": {
-   "label": "South Acton",
-   "uid": "910GSACTON",
-   "lat": 51.499601000000006,
-   "lon": -0.27008383333333336
+   "label": "South Acton"
   },
   "Southbury": {
-   "label": "Southbury",
-   "uid": "910GSBURY",
-   "lat": 51.6484785,
-   "lon": -0.0527175
+   "label": "Southbury"
   },
   "Shenfield": {
-   "label": "Shenfield",
-   "uid": "910GSHENFLD",
-   "lat": 51.63085266666667,
-   "lon": 0.3297995
+   "label": "Shenfield"
   },
   "SouthHampstead": {
-   "label": "South\nHampstead",
-   "uid": "910GSHMPSTD",
-   "lat": 51.541563,
-   "lon": -0.17886875
+   "label": "South\nHampstead"
   },
   "ShoreditchHighStreet": {
-   "label": "Shoreditch\nHigh Street",
-   "uid": "910GSHRDHST",
-   "lat": 51.523489,
-   "lon": -0.0759332
+   "label": "Shoreditch\nHigh Street"
   },
   "SilverStreet": {
-   "label": "Silver\nStreet",
-   "uid": "910GSIVRST",
-   "lat": 51.615309249999996,
-   "lon": -0.06696075
+   "label": "Silver\nStreet"
   },
   "Slough": {
-   "label": "Slough",
-   "uid": "910GSLOUGH",
-   "lat": 51.511976250000004,
-   "lon": -0.591388375
+   "label": "Slough"
   },
   "Southall": {
-   "label": "Southall",
-   "uid": "910GSTHALL",
-   "lat": 51.506006400000004,
-   "lon": -0.3780406
+   "label": "Southall"
   },
   "StJamesStreet": {
-   "label": "St James\nStreet",
-   "uid": "910GSTJMSST",
-   "lat": 51.581126749999996,
-   "lon": -0.032591
+   "label": "St James\nStreet"
   },
   "StokeNewington": {
-   "label": "Stoke\nNewington",
-   "uid": "910GSTKNWNG",
-   "lat": 51.565131,
-   "lon": -0.07280149999999999
+   "label": "Stoke\nNewington"
   },
   "StamfordHill": {
-   "label": "Stamford\nHill",
-   "uid": "910GSTMFDHL",
-   "lat": 51.574776,
-   "lon": -0.076409
+   "label": "Stamford\nHill"
   },
   "SouthTottenham": {
-   "label": "South\nTottenham",
-   "uid": "910GSTOTNHM",
-   "lat": 51.580523400000004,
-   "lon": -0.072102
+   "label": "South\nTottenham"
   },
   "SurreyQuays": {
-   "label": "Surrey\nQuays",
-   "uid": "910GSURREYQ",
-   "lat": 51.493461,
-   "lon": -0.04791671428571429
+   "label": "Surrey\nQuays"
   },
   "SevenKings": {
-   "label": "Seven Kings",
-   "uid": "910GSVNKNGS",
-   "lat": 51.563893,
-   "lon": 0.09683871428571429
+   "label": "Seven Kings"
   },
   "Taplow": {
-   "label": "Taplow",
-   "uid": "910GTAPLOW",
-   "lat": 51.52339942857143,
-   "lon": -0.6815272857142858
+   "label": "Taplow"
   },
   "TheobaldsGrove": {
-   "label": "Theobalds\nGrove",
-   "uid": "910GTHBLDSG",
-   "lat": 51.6921205,
-   "lon": -0.03528
+   "label": "Theobalds\nGrove"
   },
   "TurkeyStreet": {
-   "label": "Turkey\nStreet",
-   "uid": "910GTURKYST",
-   "lat": 51.6723266,
-   "lon": -0.045954
+   "label": "Turkey\nStreet"
   },
   "Twyford": {
-   "label": "Twyford",
-   "uid": "910GTWYFORD",
-   "lat": 51.475463000000005,
-   "lon": -0.8632431111111111
+   "label": "Twyford"
   },
   "UpperHolloway": {
-   "label": "Upper\nHolloway",
-   "uid": "910GUPRHLWY",
-   "lat": 51.563552400000006,
-   "lon": -0.1297642
+   "label": "Upper\nHolloway"
   },
   "Wapping": {
-   "label": "Wapping",
-   "uid": "910GWAPPING",
-   "lat": 51.504536200000004,
-   "lon": -0.0560774
+   "label": "Wapping"
   },
   "WatfordHighStreet": {
-   "label": "Watford\nHigh Street",
-   "uid": "910GWATFDHS",
-   "lat": 51.65229866666667,
-   "lon": -0.39187333333333335
+   "label": "Watford\nHigh Street"
   },
   "WoodgrangePark": {
-   "label": "Woodgrange\nPark",
-   "uid": "910GWDGRNPK",
-   "lat": 51.54927825,
-   "lon": 0.044395
+   "label": "Woodgrange\nPark"
   },
   "WestDrayton": {
-   "label": "West\nDrayton",
-   "uid": "910GWDRYTON",
-   "lat": 51.50984975,
-   "lon": -0.472152875
+   "label": "West\nDrayton"
   },
   "WoodStreet": {
-   "label": "Wood Street",
-   "uid": "910GWDST",
-   "lat": 51.5867145,
-   "lon": -0.0023235
+   "label": "Wood Street"
   },
   "WestEaling": {
-   "label": "West Ealing",
-   "uid": "910GWEALING",
-   "lat": 51.513509,
-   "lon": -0.321131
+   "label": "West Ealing"
   },
   "WhiteHartLane": {
-   "label": "White Hart\nLane",
-   "uid": "910GWHHRTLA",
-   "lat": 51.605019999999996,
-   "lon": -0.07105525
+   "label": "White Hart\nLane"
   },
   "WestHampstead_910GWHMDSTD": {
-   "label": "West\nHampstead",
-   "uid": "910GWHMDSTD",
-   "lat": 51.54736725,
-   "lon": -0.191639
+   "label": "West\nHampstead"
   },
   "WalthamstowQueensRoad": {
-   "label": "Walthamstow\nQueen's\nRoad",
-   "uid": "910GWLTHQRD",
-   "lat": 51.58159975,
-   "lon": -0.0240835
+   "label": "Walthamstow\nQueen's\nRoad"
   },
   "WandsworthRoad": {
-   "label": "Wandsworth\nRoad",
-   "uid": "910GWNDSWRD",
-   "lat": 51.4699744,
-   "lon": -0.1383334
+   "label": "Wandsworth\nRoad"
   },
   "WansteadPark": {
-   "label": "Wanstead\nPark",
-   "uid": "910GWNSTDPK",
-   "lat": 51.55181675,
-   "lon": 0.02559825
+   "label": "Wanstead\nPark"
   },
   "Woolwich": {
-   "label": "Woolwich",
-   "uid": "910GWOLWXR",
-   "lat": 51.492042000000005,
-   "lon": 0.0705238
+   "label": "Woolwich"
   },
   "BatterseaPowerStation": {
-   "label": "Battersea\nPower\nStation",
-   "uid": "940GZZBPSUST",
-   "lat": 51.479696875,
-   "lon": -0.14280874999999998
+   "label": "Battersea\nPower\nStation"
   },
   "AbbeyRoad": {
-   "label": "Abbey Road",
-   "uid": "940GZZDLABR",
-   "lat": 51.5324395,
-   "lon": 0.003701333333333333
+   "label": "Abbey Road"
   },
   "AllSaints": {
-   "label": "All Saints",
-   "uid": "940GZZDLALL",
-   "lat": 51.511087,
-   "lon": -0.013080999999999999
+   "label": "All Saints"
   },
   "Beckton": {
-   "label": "Beckton",
-   "uid": "940GZZDLBEC",
-   "lat": 51.514332499999995,
-   "lon": 0.060965000000000005
+   "label": "Beckton"
   },
   "Blackwall": {
-   "label": "Blackwall",
-   "uid": "940GZZDLBLA",
-   "lat": 51.508027600000005,
-   "lon": -0.0067047999999999995
+   "label": "Blackwall"
   },
   "BowChurch": {
-   "label": "Bow Church",
-   "uid": "940GZZDLBOW",
-   "lat": 51.52771775,
-   "lon": -0.02084875
+   "label": "Bow Church"
   },
   "BecktonPark": {
-   "label": "Beckton\nPark",
-   "uid": "940GZZDLBPK",
-   "lat": 51.508891750000004,
-   "lon": 0.0549585
+   "label": "Beckton\nPark"
   },
   "Crossharbour": {
-   "label": "Crossharbour",
-   "uid": "940GZZDLCLA",
-   "lat": 51.49560733333334,
-   "lon": -0.014472333333333332
+   "label": "Crossharbour"
   },
   "Cyprus": {
-   "label": "Cyprus",
-   "uid": "940GZZDLCYP",
-   "lat": 51.508376999999996,
-   "lon": 0.0638658
+   "label": "Cyprus"
   },
   "DeptfordBridge": {
-   "label": "Deptford\nBridge",
-   "uid": "940GZZDLDEP",
-   "lat": 51.474333,
-   "lon": -0.022505
+   "label": "Deptford\nBridge"
   },
   "DevonsRoad": {
-   "label": "Devons Road",
-   "uid": "940GZZDLDEV",
-   "lat": 51.52263083333333,
-   "lon": -0.017434333333333333
+   "label": "Devons Road"
   },
   "EastIndia": {
-   "label": "East India",
-   "uid": "940GZZDLEIN",
-   "lat": 51.50951033333333,
-   "lon": -0.002139666666666667
+   "label": "East India"
   },
   "ElversonRoad": {
-   "label": "Elverson\nRoad",
-   "uid": "940GZZDLELV",
-   "lat": 51.468697999999996,
-   "lon": -0.0164136
+   "label": "Elverson\nRoad"
   },
   "GallionsReach": {
-   "label": "Gallions\nReach",
-   "uid": "940GZZDLGAL",
-   "lat": 51.50894475,
-   "lon": 0.07187225
+   "label": "Gallions\nReach"
   },
   "HeronQuays": {
-   "label": "Heron Quays",
-   "uid": "940GZZDLHEQ",
-   "lat": 51.5031755,
-   "lon": -0.0214475
+   "label": "Heron Quays"
   },
   "IslandGardens": {
-   "label": "Island\nGardens",
-   "uid": "940GZZDLISL",
-   "lat": 51.48799833333334,
-   "lon": -0.010337333333333334
+   "label": "Island\nGardens"
   },
   "KingGeorgeV": {
-   "label": "King George\nV",
-   "uid": "940GZZDLKGV",
-   "lat": 51.501966,
-   "lon": 0.062334
+   "label": "King George\nV"
   },
   "LangdonPark": {
-   "label": "Langdon\nPark",
-   "uid": "940GZZDLLDP",
-   "lat": 51.515151333333336,
-   "lon": -0.014194166666666667
+   "label": "Langdon\nPark"
   },
   "Mudchute": {
-   "label": "Mudchute",
-   "uid": "940GZZDLMUD",
-   "lat": 51.4912328,
-   "lon": -0.0148622
+   "label": "Mudchute"
   },
   "PontoonDock": {
-   "label": "Pontoon\nDock",
-   "uid": "940GZZDLPDK",
-   "lat": 51.50234825,
-   "lon": 0.03336425
+   "label": "Pontoon\nDock"
   },
   "Poplar": {
-   "label": "Poplar",
-   "uid": "940GZZDLPOP",
-   "lat": 51.507710375,
-   "lon": -0.017462875
+   "label": "Poplar"
   },
   "PrinceRegent": {
-   "label": "Prince\nRegent",
-   "uid": "940GZZDLPRE",
-   "lat": 51.50935460000001,
-   "lon": 0.0337532
+   "label": "Prince\nRegent"
   },
   "PuddingMillLane": {
-   "label": "Pudding\nMill Lane",
-   "uid": "940GZZDLPUD",
-   "lat": 51.53402225,
-   "lon": -0.01317125
+   "label": "Pudding\nMill Lane"
   },
   "RoyalAlbert": {
-   "label": "Royal\nAlbert",
-   "uid": "940GZZDLRAL",
-   "lat": 51.50833675,
-   "lon": 0.04594125
+   "label": "Royal\nAlbert"
   },
   "RoyalVictoria": {
-   "label": "Royal\nVictoria",
-   "uid": "940GZZDLRVC",
-   "lat": 51.509220600000006,
-   "lon": 0.018401999999999998
+   "label": "Royal\nVictoria"
   },
   "StratfordHighStreet": {
-   "label": "Stratford\nHigh Street",
-   "uid": "940GZZDLSHS",
-   "lat": 51.537916833333334,
-   "lon": -0.00038149999999999995
+   "label": "Stratford\nHigh Street"
   },
   "StratfordInternational": {
-   "label": "Stratford\nInternational",
-   "uid": "940GZZDLSIT",
-   "lat": 51.54572149999999,
-   "lon": -0.009147
+   "label": "Stratford\nInternational"
   },
   "SouthQuay": {
-   "label": "South Quay",
-   "uid": "940GZZDLSOQ",
-   "lat": 51.50005783333334,
-   "lon": -0.0162
+   "label": "South Quay"
   },
   "StarLane": {
-   "label": "Star Lane",
-   "uid": "940GZZDLSTL",
-   "lat": 51.520732,
-   "lon": 0.0042541666666666665
+   "label": "Star Lane"
   },
   "Westferry": {
-   "label": "Westferry",
-   "uid": "940GZZDLWFE",
-   "lat": 51.50927525,
-   "lon": -0.026274
+   "label": "Westferry"
   },
   "WestIndiaQuay": {
-   "label": "West India\nQuay",
-   "uid": "940GZZDLWIQ",
-   "lat": 51.507095,
-   "lon": -0.02043475
+   "label": "West India\nQuay"
   },
   "WestSilvertown": {
-   "label": "West\nSilvertown",
-   "uid": "940GZZDLWSV",
-   "lat": 51.5028135,
-   "lon": 0.022704
+   "label": "West\nSilvertown"
   },
   "ActonTown": {
-   "label": "Acton Town",
-   "uid": "940GZZLUACT",
-   "lat": 51.502927625,
-   "lon": -0.28019625
+   "label": "Acton Town"
   },
   "Archway": {
-   "label": "Archway",
-   "uid": "940GZZLUACY",
-   "lat": 51.56514428571428,
-   "lon": -0.13492128571428572
+   "label": "Archway"
   },
   "AldgateEast": {
-   "label": "Aldgate\nEast",
-   "uid": "940GZZLUADE",
-   "lat": 51.51543345454545,
-   "lon": -0.07103963636363636
+   "label": "Aldgate\nEast"
   },
   "Angel": {
-   "label": "Angel",
-   "uid": "940GZZLUAGL",
-   "lat": 51.53213316666666,
-   "lon": -0.10594033333333334
+   "label": "Angel"
   },
   "Aldgate": {
-   "label": "Aldgate",
-   "uid": "940GZZLUALD",
-   "lat": 51.514132000000004,
-   "lon": -0.07558228571428571
+   "label": "Aldgate"
   },
   "Alperton": {
-   "label": "Alperton",
-   "uid": "940GZZLUALP",
-   "lat": 51.54066,
-   "lon": -0.2994844
+   "label": "Alperton"
   },
   "ArnosGrove": {
-   "label": "Arnos Grove",
-   "uid": "940GZZLUASG",
-   "lat": 51.6162323,
-   "lon": -0.1334063
+   "label": "Arnos Grove"
   },
   "Arsenal": {
-   "label": "Arsenal",
-   "uid": "940GZZLUASL",
-   "lat": 51.558426,
-   "lon": -0.10657975
+   "label": "Arsenal"
   },
   "BromleyByBow": {
-   "label": "Bromley-by-\nBow",
-   "uid": "940GZZLUBBB",
-   "lat": 51.5247545,
-   "lon": -0.011577833333333334
+   "label": "Bromley-by-\nBow"
   },
   "Barbican": {
-   "label": "Barbican",
-   "uid": "940GZZLUBBN",
-   "lat": 51.51998125,
-   "lon": -0.098473625
+   "label": "Barbican"
   },
   "BoundsGreen": {
-   "label": "Bounds\nGreen",
-   "uid": "940GZZLUBDS",
-   "lat": 51.607039500000006,
-   "lon": -0.1244705
+   "label": "Bounds\nGreen"
   },
   "Becontree": {
-   "label": "Becontree",
-   "uid": "940GZZLUBEC",
-   "lat": 51.5403514,
-   "lon": 0.1272218
+   "label": "Becontree"
   },
   "Barkingside": {
-   "label": "Barkingside",
-   "uid": "940GZZLUBKE",
-   "lat": 51.585696500000005,
-   "lon": 0.08855866666666667
+   "label": "Barkingside"
   },
   "BuckhurstHill": {
-   "label": "Buckhurst\nHill",
-   "uid": "940GZZLUBKH",
-   "lat": 51.626189857142855,
-   "lon": 0.04672
+   "label": "Buckhurst\nHill"
   },
   "BethnalGreen_940GZZLUBLG": {
-   "label": "Bethnal\nGreen",
-   "uid": "940GZZLUBLG",
-   "lat": 51.527320125,
-   "lon": -0.05520625
+   "label": "Bethnal\nGreen"
   },
   "Bermondsey": {
-   "label": "Bermondsey",
-   "uid": "940GZZLUBMY",
-   "lat": 51.49791233333334,
-   "lon": -0.06376066666666667
+   "label": "Bermondsey"
   },
   "Borough": {
-   "label": "Borough",
-   "uid": "940GZZLUBOR",
-   "lat": 51.501169000000004,
-   "lon": -0.0934028
+   "label": "Borough"
   },
   "BostonManor": {
-   "label": "Boston\nManor",
-   "uid": "940GZZLUBOS",
-   "lat": 51.495707,
-   "lon": -0.32471459999999996
+   "label": "Boston\nManor"
   },
   "BaronsCourt": {
-   "label": "Barons\nCourt",
-   "uid": "940GZZLUBSC",
-   "lat": 51.490344,
-   "lon": -0.21385371428571429
+   "label": "Barons\nCourt"
   },
   "BakerStreet": {
-   "label": "Baker\nStreet",
-   "uid": "940GZZLUBST",
-   "lat": 51.522759058823524,
-   "lon": -0.15713788235294118
+   "label": "Baker\nStreet"
   },
   "BurntOak": {
-   "label": "Burnt Oak",
-   "uid": "940GZZLUBTK",
-   "lat": 51.602734,
-   "lon": -0.264038
+   "label": "Burnt Oak"
   },
   "BrentCross": {
-   "label": "Brent Cross",
-   "uid": "940GZZLUBTX",
-   "lat": 51.576774666666665,
-   "lon": -0.21347566666666665
+   "label": "Brent Cross"
   },
   "BowRoad": {
-   "label": "Bow Road",
-   "uid": "940GZZLUBWR",
-   "lat": 51.526973,
-   "lon": -0.024979400000000002
+   "label": "Bow Road"
   },
   "Bayswater": {
-   "label": "Bayswater",
-   "uid": "940GZZLUBWT",
-   "lat": 51.51234480000001,
-   "lon": -0.1878
+   "label": "Bayswater"
   },
   "BelsizePark": {
-   "label": "Belsize\nPark",
-   "uid": "940GZZLUBZP",
-   "lat": 51.55037183333334,
-   "lon": -0.16454416666666669
+   "label": "Belsize\nPark"
   },
   "CaledonianRoad": {
-   "label": "Caledonian\nRoad",
-   "uid": "940GZZLUCAR",
-   "lat": 51.5486016,
-   "lon": -0.11828520000000001
+   "label": "Caledonian\nRoad"
   },
   "ChalkFarm": {
-   "label": "Chalk Farm",
-   "uid": "940GZZLUCFM",
-   "lat": 51.5441705,
-   "lon": -0.15358533333333332
+   "label": "Chalk Farm"
   },
   "CoventGarden": {
-   "label": "Covent\nGarden",
-   "uid": "940GZZLUCGN",
-   "lat": 51.51302928571429,
-   "lon": -0.12423442857142857
+   "label": "Covent\nGarden"
   },
   "ChanceryLane": {
-   "label": "Chancery\nLane",
-   "uid": "940GZZLUCHL",
-   "lat": 51.518216571428574,
-   "lon": -0.11165228571428572
+   "label": "Chancery\nLane"
   },
   "Cockfosters": {
-   "label": "Cockfosters",
-   "uid": "940GZZLUCKS",
-   "lat": 51.651583875,
-   "lon": -0.149573125
+   "label": "Cockfosters"
   },
   "Colindale": {
-   "label": "Colindale",
-   "uid": "940GZZLUCND",
-   "lat": 51.5953882,
-   "lon": -0.2499062
+   "label": "Colindale"
   },
   "ClaphamCommon": {
-   "label": "Clapham\nCommon",
-   "uid": "940GZZLUCPC",
-   "lat": 51.46183975,
-   "lon": -0.137978625
+   "label": "Clapham\nCommon"
   },
   "CanonsPark": {
-   "label": "Canons Park",
-   "uid": "940GZZLUCPK",
-   "lat": 51.60778316666667,
-   "lon": -0.29468283333333334
+   "label": "Canons Park"
   },
   "ClaphamNorth": {
-   "label": "Clapham\nNorth",
-   "uid": "940GZZLUCPN",
-   "lat": 51.46518783333334,
-   "lon": -0.12975499999999998
+   "label": "Clapham\nNorth"
   },
   "ClaphamSouth": {
-   "label": "Clapham\nSouth",
-   "uid": "940GZZLUCPS",
-   "lat": 51.4528272,
-   "lon": -0.14764680000000002
+   "label": "Clapham\nSouth"
   },
   "ColliersWood": {
-   "label": "Colliers\nWood",
-   "uid": "940GZZLUCSD",
-   "lat": 51.418210666666674,
-   "lon": -0.17800266666666667
+   "label": "Colliers\nWood"
   },
   "Chesham": {
-   "label": "Chesham",
-   "uid": "940GZZLUCSM",
-   "lat": 51.70531433333334,
-   "lon": -0.6110553333333333
+   "label": "Chesham"
   },
   "CamdenTown": {
-   "label": "Camden Town",
-   "uid": "940GZZLUCTN",
-   "lat": 51.53925655555556,
-   "lon": -0.14264166666666667
+   "label": "Camden Town"
   },
   "Chigwell": {
-   "label": "Chigwell",
-   "uid": "940GZZLUCWL",
-   "lat": 51.6178036,
-   "lon": 0.0748738
+   "label": "Chigwell"
   },
   "ChiswickPark": {
-   "label": "Chiswick\nPark",
-   "uid": "940GZZLUCWP",
-   "lat": 51.49445671428571,
-   "lon": -0.267845
+   "label": "Chiswick\nPark"
   },
   "Croxley": {
-   "label": "Croxley",
-   "uid": "940GZZLUCXY",
-   "lat": 51.64710314285714,
-   "lon": -0.441396
+   "label": "Croxley"
   },
   "Debden": {
-   "label": "Debden",
-   "uid": "940GZZLUDBN",
-   "lat": 51.64533614285715,
-   "lon": 0.08398628571428571
+   "label": "Debden"
   },
   "DagenhamEast": {
-   "label": "Dagenham\nEast",
-   "uid": "940GZZLUDGE",
-   "lat": 51.5441508,
-   "lon": 0.1657766
+   "label": "Dagenham\nEast"
   },
   "DagenhamHeathway": {
-   "label": "Dagenham\nHeathway",
-   "uid": "940GZZLUDGY",
-   "lat": 51.541664000000004,
-   "lon": 0.1470782
+   "label": "Dagenham\nHeathway"
   },
   "DollisHill": {
-   "label": "Dollis Hill",
-   "uid": "940GZZLUDOH",
-   "lat": 51.55199566666667,
-   "lon": -0.2389123333333333
+   "label": "Dollis Hill"
   },
   "Eastcote": {
-   "label": "Eastcote",
-   "uid": "940GZZLUEAE",
-   "lat": 51.57655116666667,
-   "lon": -0.3970371666666666
+   "label": "Eastcote"
   },
   "EastActon": {
-   "label": "East Acton",
-   "uid": "940GZZLUEAN",
-   "lat": 51.516793199999995,
-   "lon": -0.2475874
+   "label": "East Acton"
   },
   "EalingCommon": {
-   "label": "Ealing\nCommon",
-   "uid": "940GZZLUECM",
-   "lat": 51.510209800000005,
-   "lon": -0.2882192
+   "label": "Ealing\nCommon"
   },
   "EarlsCourt": {
-   "label": "Earl's\nCourt",
-   "uid": "940GZZLUECT",
-   "lat": 51.491629749999994,
-   "lon": -0.1939189166666667
+   "label": "Earl's\nCourt"
   },
   "EastFinchley": {
-   "label": "East\nFinchley",
-   "uid": "940GZZLUEFY",
-   "lat": 51.58705466666667,
-   "lon": -0.16471883333333334
+   "label": "East\nFinchley"
   },
   "Edgware": {
-   "label": "Edgware",
-   "uid": "940GZZLUEGW",
-   "lat": 51.613620000000004,
-   "lon": -0.27525560000000004
+   "label": "Edgware"
   },
   "EastHam": {
-   "label": "East Ham",
-   "uid": "940GZZLUEHM",
-   "lat": 51.539157499999995,
-   "lon": 0.05162283333333333
+   "label": "East Ham"
   },
   "Embankment": {
-   "label": "Embankment",
-   "uid": "940GZZLUEMB",
-   "lat": 51.507044692307694,
-   "lon": -0.12247146153846153
+   "label": "Embankment"
   },
   "Epping": {
-   "label": "Epping",
-   "uid": "940GZZLUEPG",
-   "lat": 51.69366383333334,
-   "lon": 0.11383166666666666
+   "label": "Epping"
   },
   "ElmPark": {
-   "label": "Elm Park",
-   "uid": "940GZZLUEPK",
-   "lat": 51.5497528,
-   "lon": 0.19839679999999998
+   "label": "Elm Park"
   },
   "EastPutney": {
-   "label": "East Putney",
-   "uid": "940GZZLUEPY",
-   "lat": 51.458966,
-   "lon": -0.21102919999999997
+   "label": "East Putney"
   },
   "EdgwareRoad_940GZZLUERB": {
-   "label": "Edgware\nRoad",
-   "uid": "940GZZLUERB",
-   "lat": 51.520401166666666,
-   "lon": -0.17017933333333335
+   "label": "Edgware\nRoad"
   },
   "EdgwareRoad_940GZZLUERC": {
-   "label": "Edgware\nRoad",
-   "uid": "940GZZLUERC",
-   "lat": 51.52004525,
-   "lon": -0.16725362500000002
+   "label": "Edgware\nRoad"
   },
   "EustonSquare": {
-   "label": "Euston\nSquare",
-   "uid": "940GZZLUESQ",
-   "lat": 51.52563216666667,
-   "lon": -0.13564299999999999
+   "label": "Euston\nSquare"
   },
   "FulhamBroadway": {
-   "label": "Fulham\nBroadway",
-   "uid": "940GZZLUFBY",
-   "lat": 51.48024339999999,
-   "lon": -0.195231
+   "label": "Fulham\nBroadway"
   },
   "Fairlop": {
-   "label": "Fairlop",
-   "uid": "940GZZLUFLP",
-   "lat": 51.595741999999994,
-   "lon": 0.0909462
+   "label": "Fairlop"
   },
   "FinchleyCentral": {
-   "label": "Finchley\nCentral",
-   "uid": "940GZZLUFYC",
-   "lat": 51.601138999999996,
-   "lon": -0.19278842857142856
+   "label": "Finchley\nCentral"
   },
   "FinchleyRoad": {
-   "label": "Finchley\nRoad",
-   "uid": "940GZZLUFYR",
-   "lat": 51.547045625,
-   "lon": -0.180207625
+   "label": "Finchley\nRoad"
   },
   "GoodgeStreet": {
-   "label": "Goodge\nStreet",
-   "uid": "940GZZLUGDG",
-   "lat": 51.5206315,
-   "lon": -0.134473
+   "label": "Goodge\nStreet"
   },
   "GrangeHill": {
-   "label": "Grange Hill",
-   "uid": "940GZZLUGGH",
-   "lat": 51.6133556,
-   "lon": 0.0921052
+   "label": "Grange Hill"
   },
   "GoldersGreen": {
-   "label": "Golders\nGreen",
-   "uid": "940GZZLUGGN",
-   "lat": 51.57230533333333,
-   "lon": -0.1941695
+   "label": "Golders\nGreen"
   },
   "GoldhawkRoad": {
-   "label": "Goldhawk\nRoad",
-   "uid": "940GZZLUGHK",
-   "lat": 51.5019045,
-   "lon": -0.22673583333333333
+   "label": "Goldhawk\nRoad"
   },
   "GreenPark": {
-   "label": "Green Park",
-   "uid": "940GZZLUGPK",
-   "lat": 51.506627,
-   "lon": -0.14236216666666668
+   "label": "Green Park"
   },
   "GreatPortlandStreet": {
-   "label": "Great\nPortland\nStreet",
-   "uid": "940GZZLUGPS",
-   "lat": 51.523801285714285,
-   "lon": -0.14386814285714286
+   "label": "Great\nPortland\nStreet"
   },
   "GantsHill": {
-   "label": "Gants Hill",
-   "uid": "940GZZLUGTH",
-   "lat": 51.57663246153846,
-   "lon": 0.0661276923076923
+   "label": "Gants Hill"
   },
   "GloucesterRoad": {
-   "label": "Gloucester\nRoad",
-   "uid": "940GZZLUGTR",
-   "lat": 51.4944273,
-   "lon": -0.1830753
+   "label": "Gloucester\nRoad"
   },
   "Holborn": {
-   "label": "Holborn",
-   "uid": "940GZZLUHBN",
-   "lat": 51.5174168,
-   "lon": -0.1199268
+   "label": "Holborn"
   },
   "HighBarnet": {
-   "label": "High Barnet",
-   "uid": "940GZZLUHBT",
-   "lat": 51.6504895,
-   "lon": -0.194295
+   "label": "High Barnet"
   },
   "Hornchurch": {
-   "label": "Hornchurch",
-   "uid": "940GZZLUHCH",
-   "lat": 51.5540312,
-   "lon": 0.2188622
+   "label": "Hornchurch"
   },
   "HendonCentral": {
-   "label": "Hendon\nCentral",
-   "uid": "940GZZLUHCL",
-   "lat": 51.5831802,
-   "lon": -0.2265562
+   "label": "Hendon\nCentral"
   },
   "Hillingdon": {
-   "label": "Hillingdon",
-   "uid": "940GZZLUHGD",
-   "lat": 51.553714875,
-   "lon": -0.449647625
+   "label": "Hillingdon"
   },
   "HangerLane": {
-   "label": "Hanger Lane",
-   "uid": "940GZZLUHGR",
-   "lat": 51.52993075,
-   "lon": -0.29282675
+   "label": "Hanger Lane"
   },
   "Highgate": {
-   "label": "Highgate",
-   "uid": "940GZZLUHGT",
-   "lat": 51.57766385714286,
-   "lon": -0.1460207142857143
+   "label": "Highgate"
   },
   "Hainault": {
-   "label": "Hainault",
-   "uid": "940GZZLUHLT",
-   "lat": 51.60371216666667,
-   "lon": 0.093335
+   "label": "Hainault"
   },
   "HattonCross": {
-   "label": "Hatton\nCross",
-   "uid": "940GZZLUHNX",
-   "lat": 51.4667225,
-   "lon": -0.42320166666666664
+   "label": "Hatton\nCross"
   },
   "HydeParkCorner": {
-   "label": "Hyde Park\nCorner",
-   "uid": "940GZZLUHPC",
-   "lat": 51.502922999999996,
-   "lon": -0.1527098
+   "label": "Hyde Park\nCorner"
   },
   "HollandPark": {
-   "label": "Holland\nPark",
-   "uid": "940GZZLUHPK",
-   "lat": 51.50723142857142,
-   "lon": -0.20565057142857143
+   "label": "Holland\nPark"
   },
   "HighStreetKensington": {
-   "label": "High Street\nKensington",
-   "uid": "940GZZLUHSK",
-   "lat": 51.500742200000005,
-   "lon": -0.1925164
+   "label": "High Street\nKensington"
   },
   "Hampstead": {
-   "label": "Hampstead",
-   "uid": "940GZZLUHTD",
-   "lat": 51.55662828571428,
-   "lon": -0.17833057142857142
+   "label": "Hampstead"
   },
   "HounslowCentral": {
-   "label": "Hounslow\nCentral",
-   "uid": "940GZZLUHWC",
-   "lat": 51.471263,
-   "lon": -0.366574
+   "label": "Hounslow\nCentral"
   },
   "HounslowEast": {
-   "label": "Hounslow\nEast",
-   "uid": "940GZZLUHWE",
-   "lat": 51.4733472,
-   "lon": -0.3563914
+   "label": "Hounslow\nEast"
   },
   "HounslowWest": {
-   "label": "Hounslow\nWest",
-   "uid": "940GZZLUHWT",
-   "lat": 51.4733896,
-   "lon": -0.3858646
+   "label": "Hounslow\nWest"
   },
   "HollowayRoad": {
-   "label": "Holloway\nRoad",
-   "uid": "940GZZLUHWY",
-   "lat": 51.552787333333335,
-   "lon": -0.11302816666666667
+   "label": "Holloway\nRoad"
   },
   "Ickenham": {
-   "label": "Ickenham",
-   "uid": "940GZZLUICK",
-   "lat": 51.5619028,
-   "lon": -0.4420706
+   "label": "Ickenham"
   },
   "Kilburn": {
-   "label": "Kilburn",
-   "uid": "940GZZLUKBN",
-   "lat": 51.546918000000005,
-   "lon": -0.20444900000000002
+   "label": "Kilburn"
   },
   "Kingsbury": {
-   "label": "Kingsbury",
-   "uid": "940GZZLUKBY",
-   "lat": 51.584961799999995,
-   "lon": -0.27856960000000003
+   "label": "Kingsbury"
   },
   "Knightsbridge": {
-   "label": "Knightsbridge",
-   "uid": "940GZZLUKNB",
-   "lat": 51.501210375,
-   "lon": -0.161152125
+   "label": "Knightsbridge"
   },
   "Kennington": {
-   "label": "Kennington",
-   "uid": "940GZZLUKNG",
-   "lat": 51.488329428571426,
-   "lon": -0.1056997142857143
+   "label": "Kennington"
   },
   "KilburnPark": {
-   "label": "Kilburn\nPark",
-   "uid": "940GZZLUKPK",
-   "lat": 51.5350428,
-   "lon": -0.1940418
+   "label": "Kilburn\nPark"
   },
   "LadbrokeGrove": {
-   "label": "Ladbroke\nGrove",
-   "uid": "940GZZLULAD",
-   "lat": 51.517368,
-   "lon": -0.21051199999999998
+   "label": "Ladbroke\nGrove"
   },
   "LambethNorth": {
-   "label": "Lambeth\nNorth",
-   "uid": "940GZZLULBN",
-   "lat": 51.49876883333334,
-   "lon": -0.11187433333333334
+   "label": "Lambeth\nNorth"
   },
   "Loughton": {
-   "label": "Loughton",
-   "uid": "940GZZLULGN",
-   "lat": 51.6414682,
-   "lon": 0.055387
+   "label": "Loughton"
   },
   "LancasterGate": {
-   "label": "Lancaster\nGate",
-   "uid": "940GZZLULGT",
-   "lat": 51.51176866666666,
-   "lon": -0.17510833333333334
+   "label": "Lancaster\nGate"
   },
   "LatimerRoad": {
-   "label": "Latimer\nRoad",
-   "uid": "940GZZLULRD",
-   "lat": 51.5135428,
-   "lon": -0.2177152
+   "label": "Latimer\nRoad"
   },
   "LeicesterSquare": {
-   "label": "Leicester\nSquare",
-   "uid": "940GZZLULSQ",
-   "lat": 51.511617083333334,
-   "lon": -0.12815308333333333
+   "label": "Leicester\nSquare"
   },
   "Leyton": {
-   "label": "Leyton",
-   "uid": "940GZZLULYN",
-   "lat": 51.55669,
-   "lon": -0.005412
+   "label": "Leyton"
   },
   "Leytonstone": {
-   "label": "Leytonstone",
-   "uid": "940GZZLULYS",
-   "lat": 51.56826216666667,
-   "lon": 0.008058833333333333
+   "label": "Leytonstone"
   },
   "MarbleArch": {
-   "label": "Marble Arch",
-   "uid": "940GZZLUMBA",
-   "lat": 51.5126661875,
-   "lon": -0.158339
+   "label": "Marble Arch"
   },
   "Morden": {
-   "label": "Morden",
-   "uid": "940GZZLUMDN",
-   "lat": 51.402271500000005,
-   "lon": -0.19469033333333333
+   "label": "Morden"
   },
   "MileEnd": {
-   "label": "Mile End",
-   "uid": "940GZZLUMED",
-   "lat": 51.525293999999995,
-   "lon": -0.03342671428571429
+   "label": "Mile End"
   },
   "MillHillEast": {
-   "label": "Mill Hill\nEast",
-   "uid": "940GZZLUMHL",
-   "lat": 51.6082575,
-   "lon": -0.209873
+   "label": "Mill Hill\nEast"
   },
   "Monument": {
-   "label": "Monument",
-   "uid": "940GZZLUMMT",
-   "lat": 51.5108429,
-   "lon": -0.0864835
+   "label": "Monument"
   },
   "MoorPark": {
-   "label": "Moor Park",
-   "uid": "940GZZLUMPK",
-   "lat": 51.629735857142855,
-   "lon": -0.43223042857142857
+   "label": "Moor Park"
   },
   "ManorHouse": {
-   "label": "Manor House",
-   "uid": "940GZZLUMRH",
-   "lat": 51.57069381818182,
-   "lon": -0.09603345454545455
+   "label": "Manor House"
   },
   "MansionHouse": {
-   "label": "Mansion\nHouse",
-   "uid": "940GZZLUMSH",
-   "lat": 51.5121209,
-   "lon": -0.0942828
+   "label": "Mansion\nHouse"
   },
   "MorningtonCrescent": {
-   "label": "Mornington\nCrescent",
-   "uid": "940GZZLUMTC",
-   "lat": 51.53434816666667,
-   "lon": -0.13863433333333333
+   "label": "Mornington\nCrescent"
   },
   "MaidaVale": {
-   "label": "Maida Vale",
-   "uid": "940GZZLUMVL",
-   "lat": 51.529753666666664,
-   "lon": -0.18572583333333334
+   "label": "Maida Vale"
   },
   "NorthActon": {
-   "label": "North Acton",
-   "uid": "940GZZLUNAN",
-   "lat": 51.523507200000005,
-   "lon": -0.25972080000000003
+   "label": "North Acton"
   },
   "NewburyPark": {
-   "label": "Newbury\nPark",
-   "uid": "940GZZLUNBP",
-   "lat": 51.575495999999994,
-   "lon": 0.090133
+   "label": "Newbury\nPark"
   },
   "Neasden": {
-   "label": "Neasden",
-   "uid": "940GZZLUNDN",
-   "lat": 51.554101200000005,
-   "lon": -0.2500256
+   "label": "Neasden"
   },
   "NorthEaling": {
-   "label": "North\nEaling",
-   "uid": "940GZZLUNEN",
-   "lat": 51.5176436,
-   "lon": -0.2887594
+   "label": "North\nEaling"
   },
   "Northfields": {
-   "label": "Northfields",
-   "uid": "940GZZLUNFD",
-   "lat": 51.49936720000001,
-   "lon": -0.3143282
+   "label": "Northfields"
   },
   "NorthGreenwich": {
-   "label": "North\nGreenwich",
-   "uid": "940GZZLUNGW",
-   "lat": 51.50042366666667,
-   "lon": 0.003992166666666666
+   "label": "North\nGreenwich"
   },
   "NorthHarrow": {
-   "label": "North\nHarrow",
-   "uid": "940GZZLUNHA",
-   "lat": 51.58491983333334,
-   "lon": -0.3624205
+   "label": "North\nHarrow"
   },
   "NottingHillGate": {
-   "label": "Notting\nHill Gate",
-   "uid": "940GZZLUNHG",
-   "lat": 51.50897181818182,
-   "lon": -0.19628981818181818
+   "label": "Notting\nHill Gate"
   },
   "Northolt": {
-   "label": "Northolt",
-   "uid": "940GZZLUNHT",
-   "lat": 51.548262,
-   "lon": -0.3685755
+   "label": "Northolt"
   },
   "NorthwickPark": {
-   "label": "Northwick\nPark",
-   "uid": "940GZZLUNKP",
-   "lat": 51.5784705,
-   "lon": -0.3179746666666667
+   "label": "Northwick\nPark"
   },
   "Northwood": {
-   "label": "Northwood",
-   "uid": "940GZZLUNOW",
-   "lat": 51.6110958,
-   "lon": -0.4238186
+   "label": "Northwood"
   },
   "NorthwoodHills": {
-   "label": "Northwood\nHills",
-   "uid": "940GZZLUNWH",
-   "lat": 51.6005988,
-   "lon": -0.40932139999999995
+   "label": "Northwood\nHills"
   },
   "Oakwood": {
-   "label": "Oakwood",
-   "uid": "940GZZLUOAK",
-   "lat": 51.647665999999994,
-   "lon": -0.1320355
+   "label": "Oakwood"
   },
   "Osterley": {
-   "label": "Osterley",
-   "uid": "940GZZLUOSY",
-   "lat": 51.481256,
-   "lon": -0.35182816666666666
+   "label": "Osterley"
   },
   "Oval": {
-   "label": "Oval",
-   "uid": "940GZZLUOVL",
-   "lat": 51.4819405,
-   "lon": -0.11260566666666666
+   "label": "Oval"
   },
   "OxfordCircus": {
-   "label": "Oxford\nCircus",
-   "uid": "940GZZLUOXC",
-   "lat": 51.51535252631579,
-   "lon": -0.14175105263157894
+   "label": "Oxford\nCircus"
   },
   "PiccadillyCircus": {
-   "label": "Piccadilly\nCircus",
-   "uid": "940GZZLUPCC",
-   "lat": 51.509889529411765,
-   "lon": -0.13470476470588236
+   "label": "Piccadilly\nCircus"
   },
   "Pimlico": {
-   "label": "Pimlico",
-   "uid": "940GZZLUPCO",
-   "lat": 51.489132,
-   "lon": -0.133728625
+   "label": "Pimlico"
   },
   "ParkRoyal": {
-   "label": "Park Royal",
-   "uid": "940GZZLUPKR",
-   "lat": 51.526912333333335,
-   "lon": -0.2842651666666667
+   "label": "Park Royal"
   },
   "Plaistow": {
-   "label": "Plaistow",
-   "uid": "940GZZLUPLW",
-   "lat": 51.531290500000004,
-   "lon": 0.0173865
+   "label": "Plaistow"
   },
   "Pinner": {
-   "label": "Pinner",
-   "uid": "940GZZLUPNR",
-   "lat": 51.592644625,
-   "lon": -0.380910625
+   "label": "Pinner"
   },
   "PrestonRoad": {
-   "label": "Preston\nRoad",
-   "uid": "940GZZLUPRD",
-   "lat": 51.571969,
-   "lon": -0.2951474
+   "label": "Preston\nRoad"
   },
   "ParsonsGreen": {
-   "label": "Parsons\nGreen",
-   "uid": "940GZZLUPSG",
-   "lat": 51.475272,
-   "lon": -0.201242
+   "label": "Parsons\nGreen"
   },
   "Perivale": {
-   "label": "Perivale",
-   "uid": "940GZZLUPVL",
-   "lat": 51.536632,
-   "lon": -0.32340083333333336
+   "label": "Perivale"
   },
   "PutneyBridge": {
-   "label": "Putney\nBridge",
-   "uid": "940GZZLUPYB",
-   "lat": 51.4681436,
-   "lon": -0.20888240000000002
+   "label": "Putney\nBridge"
   },
   "Queensbury": {
-   "label": "Queensbury",
-   "uid": "940GZZLUQBY",
-   "lat": 51.5941202,
-   "lon": -0.2858606
+   "label": "Queensbury"
   },
   "Queensway": {
-   "label": "Queensway",
-   "uid": "940GZZLUQWY",
-   "lat": 51.51035414285714,
-   "lon": -0.187187
+   "label": "Queensway"
   },
   "Redbridge": {
-   "label": "Redbridge",
-   "uid": "940GZZLURBG",
-   "lat": 51.576311,
-   "lon": 0.04577166666666666
+   "label": "Redbridge"
   },
   "RegentsPark": {
-   "label": "Regent's\nPark",
-   "uid": "940GZZLURGP",
-   "lat": 51.5233104,
-   "lon": -0.1464776
+   "label": "Regent's\nPark"
   },
   "RuislipGardens": {
-   "label": "Ruislip\nGardens",
-   "uid": "940GZZLURSG",
-   "lat": 51.56063816666667,
-   "lon": -0.41083816666666667
+   "label": "Ruislip\nGardens"
   },
   "RuislipManor": {
-   "label": "Ruislip\nManor",
-   "uid": "940GZZLURSM",
-   "lat": 51.57322183333333,
-   "lon": -0.41286700000000004
+   "label": "Ruislip\nManor"
   },
   "Ruislip": {
-   "label": "Ruislip",
-   "uid": "940GZZLURSP",
-   "lat": 51.571429125,
-   "lon": -0.421462375
+   "label": "Ruislip"
   },
   "RussellSquare": {
-   "label": "Russell\nSquare",
-   "uid": "940GZZLURSQ",
-   "lat": 51.52318016666667,
-   "lon": -0.1242735
+   "label": "Russell\nSquare"
   },
   "RavenscourtPark": {
-   "label": "Ravenscourt\nPark",
-   "uid": "940GZZLURVP",
-   "lat": 51.494080833333335,
-   "lon": -0.23615366666666668
+   "label": "Ravenscourt\nPark"
   },
   "RodingValley": {
-   "label": "Roding\nValley",
-   "uid": "940GZZLURVY",
-   "lat": 51.61718871428571,
-   "lon": 0.04373314285714286
+   "label": "Roding\nValley"
   },
   "RaynersLane": {
-   "label": "Rayners\nLane",
-   "uid": "940GZZLURYL",
-   "lat": 51.575109,
-   "lon": -0.3711142
+   "label": "Rayners\nLane"
   },
   "RoyalOak": {
-   "label": "Royal Oak",
-   "uid": "940GZZLURYO",
-   "lat": 51.5191066,
-   "lon": -0.188558
+   "label": "Royal Oak"
   },
   "ShepherdsBushMarket": {
-   "label": "Shepherd's\nBush Market",
-   "uid": "940GZZLUSBM",
-   "lat": 51.505798666666664,
-   "lon": -0.22637816666666666
+   "label": "Shepherd's\nBush Market"
   },
   "SouthEaling": {
-   "label": "South\nEaling",
-   "uid": "940GZZLUSEA",
-   "lat": 51.5011406,
-   "lon": -0.3071884
+   "label": "South\nEaling"
   },
   "StamfordBrook": {
-   "label": "Stamford\nBrook",
-   "uid": "940GZZLUSFB",
-   "lat": 51.494950499999995,
-   "lon": -0.24567366666666668
+   "label": "Stamford\nBrook"
   },
   "Southfields": {
-   "label": "Southfields",
-   "uid": "940GZZLUSFS",
-   "lat": 51.44516383333333,
-   "lon": -0.20655516666666665
+   "label": "Southfields"
   },
   "StepneyGreen": {
-   "label": "Stepney\nGreen",
-   "uid": "940GZZLUSGN",
-   "lat": 51.5217458,
-   "lon": -0.046738800000000004
+   "label": "Stepney\nGreen"
   },
   "Southgate": {
-   "label": "Southgate",
-   "uid": "940GZZLUSGT",
-   "lat": 51.63233516666667,
-   "lon": -0.12787516666666668
+   "label": "Southgate"
   },
   "SouthHarrow": {
-   "label": "South\nHarrow",
-   "uid": "940GZZLUSHH",
-   "lat": 51.56481466666667,
-   "lon": -0.35254783333333334
+   "label": "South\nHarrow"
   },
   "StJamessPark": {
-   "label": "St James's\nPark",
-   "uid": "940GZZLUSJP",
-   "lat": 51.49939711111111,
-   "lon": -0.13409555555555555
+   "label": "St James's\nPark"
   },
   "StJohnsWood": {
-   "label": "St John's\nWood",
-   "uid": "940GZZLUSJW",
-   "lat": 51.534745199999996,
-   "lon": -0.174112
+   "label": "St John's\nWood"
   },
   "SouthKensington": {
-   "label": "South\nKensington",
-   "uid": "940GZZLUSKS",
-   "lat": 51.494240999999995,
-   "lon": -0.17362691666666666
+   "label": "South\nKensington"
   },
   "Stockwell": {
-   "label": "Stockwell",
-   "uid": "940GZZLUSKW",
-   "lat": 51.472094444444444,
-   "lon": -0.122801
+   "label": "Stockwell"
   },
   "Snaresbrook": {
-   "label": "Snaresbrook",
-   "uid": "940GZZLUSNB",
-   "lat": 51.580928,
-   "lon": 0.021537666666666667
+   "label": "Snaresbrook"
   },
   "StPauls": {
-   "label": "St Paul's",
-   "uid": "940GZZLUSPU",
-   "lat": 51.51516183333333,
-   "lon": -0.09794183333333334
+   "label": "St Paul's"
   },
   "SloaneSquare": {
-   "label": "Sloane\nSquare",
-   "uid": "940GZZLUSSQ",
-   "lat": 51.4923115,
-   "lon": -0.15628683333333335
+   "label": "Sloane\nSquare"
   },
   "Stanmore": {
-   "label": "Stanmore",
-   "uid": "940GZZLUSTM",
-   "lat": 51.61959014285714,
-   "lon": -0.3029661428571429
+   "label": "Stanmore"
   },
   "SudburyHill": {
-   "label": "Sudbury\nHill",
-   "uid": "940GZZLUSUH",
-   "lat": 51.5569986,
-   "lon": -0.3364764
+   "label": "Sudbury\nHill"
   },
   "SudburyTown": {
-   "label": "Sudbury\nTown",
-   "uid": "940GZZLUSUT",
-   "lat": 51.55080042857143,
-   "lon": -0.31569357142857146
+   "label": "Sudbury\nTown"
   },
   "SwissCottage": {
-   "label": "Swiss\nCottage",
-   "uid": "940GZZLUSWC",
-   "lat": 51.543517111111115,
-   "lon": -0.17490866666666668
+   "label": "Swiss\nCottage"
   },
   "SouthWoodford": {
-   "label": "South\nWoodford",
-   "uid": "940GZZLUSWF",
-   "lat": 51.5919405,
-   "lon": 0.027426125
+   "label": "South\nWoodford"
   },
   "Southwark": {
-   "label": "Southwark",
-   "uid": "940GZZLUSWK",
-   "lat": 51.504080625,
-   "lon": -0.105519125
+   "label": "Southwark"
   },
   "SouthWimbledon": {
-   "label": "South\nWimbledon",
-   "uid": "940GZZLUSWN",
-   "lat": 51.415267199999995,
-   "lon": -0.1923462
+   "label": "South\nWimbledon"
   },
   "TotteridgeWhetstone": {
-   "label": "Totteridge\n& Whetstone",
-   "uid": "940GZZLUTAW",
-   "lat": 51.6304348,
-   "lon": -0.1792138
+   "label": "Totteridge\n& Whetstone"
   },
   "TootingBec": {
-   "label": "Tooting Bec",
-   "uid": "940GZZLUTBC",
-   "lat": 51.435680250000004,
-   "lon": -0.159482
+   "label": "Tooting Bec"
   },
   "TootingBroadway": {
-   "label": "Tooting\nBroadway",
-   "uid": "940GZZLUTBY",
-   "lat": 51.4278216,
-   "lon": -0.1681732
+   "label": "Tooting\nBroadway"
   },
   "TufnellPark": {
-   "label": "Tufnell\nPark",
-   "uid": "940GZZLUTFP",
-   "lat": 51.556752857142854,
-   "lon": -0.1380737142857143
+   "label": "Tufnell\nPark"
   },
   "TheydonBois": {
-   "label": "Theydon\nBois",
-   "uid": "940GZZLUTHB",
-   "lat": 51.67145571428572,
-   "lon": 0.10315614285714285
+   "label": "Theydon\nBois"
   },
   "Temple": {
-   "label": "Temple",
-   "uid": "940GZZLUTMP",
-   "lat": 51.510958800000004,
-   "lon": -0.1143572
+   "label": "Temple"
   },
   "TurnhamGreen": {
-   "label": "Turnham\nGreen",
-   "uid": "940GZZLUTNG",
-   "lat": 51.49520857142857,
-   "lon": -0.2546922857142857
+   "label": "Turnham\nGreen"
   },
   "TurnpikeLane": {
-   "label": "Turnpike\nLane",
-   "uid": "940GZZLUTPN",
-   "lat": 51.590306,
-   "lon": -0.10302185714285715
+   "label": "Turnpike\nLane"
   },
   "TowerHill": {
-   "label": "Tower Hill",
-   "uid": "940GZZLUTWH",
-   "lat": 51.50989928571429,
-   "lon": -0.07676328571428571
+   "label": "Tower Hill"
   },
   "UpminsterBridge": {
-   "label": "Upminster\nBridge",
-   "uid": "940GZZLUUPB",
-   "lat": 51.5585428,
-   "lon": 0.235399
+   "label": "Upminster\nBridge"
   },
   "UptonPark": {
-   "label": "Upton Park",
-   "uid": "940GZZLUUPK",
-   "lat": 51.53530814285715,
-   "lon": 0.03495271428571429
+   "label": "Upton Park"
   },
   "Upney": {
-   "label": "Upney",
-   "uid": "940GZZLUUPY",
-   "lat": 51.5383872,
-   "lon": 0.1009596
+   "label": "Upney"
   },
   "Uxbridge": {
-   "label": "Uxbridge",
-   "uid": "940GZZLUUXB",
-   "lat": 51.5463474,
-   "lon": -0.47846960000000005
+   "label": "Uxbridge"
   },
   "Watford": {
-   "label": "Watford",
-   "uid": "940GZZLUWAF",
-   "lat": 51.65750566666667,
-   "lon": -0.41739166666666666
+   "label": "Watford"
   },
   "WhiteCity": {
-   "label": "White City",
-   "uid": "940GZZLUWCY",
-   "lat": 51.5119994,
-   "lon": -0.22434120000000002
+   "label": "White City"
   },
   "WestFinchley": {
-   "label": "West\nFinchley",
-   "uid": "940GZZLUWFN",
-   "lat": 51.60928557142857,
-   "lon": -0.18841685714285714
+   "label": "West\nFinchley"
   },
   "WestHampstead_940GZZLUWHP": {
-   "label": "West\nHampstead",
-   "uid": "940GZZLUWHP",
-   "lat": 51.546756200000004,
-   "lon": -0.190757
+   "label": "West\nHampstead"
   },
   "WestHarrow": {
-   "label": "West Harrow",
-   "uid": "940GZZLUWHW",
-   "lat": 51.57983616666667,
-   "lon": -0.3531978333333334
+   "label": "West Harrow"
   },
   "WillesdenGreen": {
-   "label": "Willesden\nGreen",
-   "uid": "940GZZLUWIG",
-   "lat": 51.549253375,
-   "lon": -0.221642375
+   "label": "Willesden\nGreen"
   },
   "WimbledonPark": {
-   "label": "Wimbledon\nPark",
-   "uid": "940GZZLUWIP",
-   "lat": 51.4344922,
-   "lon": -0.1995176
+   "label": "Wimbledon\nPark"
   },
   "WarwickAvenue": {
-   "label": "Warwick\nAvenue",
-   "uid": "940GZZLUWKA",
-   "lat": 51.523121833333335,
-   "lon": -0.18359883333333335
+   "label": "Warwick\nAvenue"
   },
   "WestKensington": {
-   "label": "West\nKensington",
-   "uid": "940GZZLUWKN",
-   "lat": 51.4906078,
-   "lon": -0.2065932
+   "label": "West\nKensington"
   },
   "WoodLane": {
-   "label": "Wood Lane",
-   "uid": "940GZZLUWLA",
-   "lat": 51.5097972,
-   "lon": -0.2242798
+   "label": "Wood Lane"
   },
   "Woodford": {
-   "label": "Woodford",
-   "uid": "940GZZLUWOF",
-   "lat": 51.60725042857143,
-   "lon": 0.03401071428571429
+   "label": "Woodford"
   },
   "WoodGreen": {
-   "label": "Wood Green",
-   "uid": "940GZZLUWOG",
-   "lat": 51.5974014,
-   "lon": -0.10997059999999999
+   "label": "Wood Green"
   },
   "WoodsidePark": {
-   "label": "Woodside\nPark",
-   "uid": "940GZZLUWOP",
-   "lat": 51.617911285714285,
-   "lon": -0.18547742857142854
+   "label": "Woodside\nPark"
   },
   "WarrenStreet": {
-   "label": "Warren\nStreet",
-   "uid": "940GZZLUWRR",
-   "lat": 51.5244469,
-   "lon": -0.13830119999999999
+   "label": "Warren\nStreet"
   },
   "Wanstead": {
-   "label": "Wanstead",
-   "uid": "940GZZLUWSD",
-   "lat": 51.57552866666666,
-   "lon": 0.02859333333333333
+   "label": "Wanstead"
   },
   "WestbournePark": {
-   "label": "Westbourne\nPark",
-   "uid": "940GZZLUWSP",
-   "lat": 51.5209728,
-   "lon": -0.2011514
+   "label": "Westbourne\nPark"
   },
   "WestActon": {
-   "label": "West Acton",
-   "uid": "940GZZLUWTA",
-   "lat": 51.518027000000004,
-   "lon": -0.2808984
+   "label": "West Acton"
   },
   "WembleyPark": {
-   "label": "Wembley\nPark",
-   "uid": "940GZZLUWYP",
-   "lat": 51.56341054545454,
-   "lon": -0.27965772727272725
+   "label": "Wembley\nPark"
   },
   "NineElms": {
-   "label": "Nine Elms",
-   "uid": "940GZZNEUGST",
-   "lat": 51.47992860000001,
-   "lon": -0.128461
+   "label": "Nine Elms"
   },
   "AbbeyWood": {
-   "label": "Abbey Wood",
-   "uid": "HUBABW",
-   "lat": 51.491202099999995,
-   "lon": 0.1212291
+   "label": "Abbey Wood"
   },
   "Amersham": {
-   "label": "Amersham",
-   "uid": "HUBAMR",
-   "lat": 51.67410544444444,
-   "lon": -0.607538
+   "label": "Amersham"
   },
   "Balham": {
-   "label": "Balham",
-   "uid": "HUBBAL",
-   "lat": 51.44331927272728,
-   "lon": -0.15251472727272727
+   "label": "Balham"
   },
   "Bank": {
-   "label": "Bank",
-   "uid": "HUBBAN",
-   "lat": 51.51286024242424,
-   "lon": -0.08883760606060606
+   "label": "Bank"
   },
   "BondStreet": {
-   "label": "Bond Street",
-   "uid": "HUBBDS",
-   "lat": 51.51407808,
-   "lon": -0.14856284
+   "label": "Bond Street"
   },
   "Blackfriars": {
-   "label": "Blackfriars",
-   "uid": "HUBBFR",
-   "lat": 51.511223,
-   "lon": -0.103384
+   "label": "Blackfriars"
   },
   "BlackhorseRoad": {
-   "label": "Blackhorse\nRoad",
-   "uid": "HUBBHO",
-   "lat": 51.586844199999994,
-   "lon": -0.041262900000000005
+   "label": "Blackhorse\nRoad"
   },
   "Barking": {
-   "label": "Barking",
-   "uid": "HUBBKG",
-   "lat": 51.539804000000004,
-   "lon": 0.08052833333333333
+   "label": "Barking"
   },
   "Brixton": {
-   "label": "Brixton",
-   "uid": "HUBBRX",
-   "lat": 51.462567,
-   "lon": -0.1145188
+   "label": "Brixton"
   },
   "Bushey": {
-   "label": "Bushey",
-   "uid": "HUBBSH",
-   "lat": 51.64570746153846,
-   "lon": -0.38506907692307696
+   "label": "Bushey"
   },
   "CanningTown": {
-   "label": "Canning\nTown",
-   "uid": "HUBCAN",
-   "lat": 51.51409493333333,
-   "lon": 0.008287666666666667
+   "label": "Canning\nTown"
   },
   "CanaryWharf": {
-   "label": "Canary\nWharf",
-   "uid": "HUBCAW",
-   "lat": 51.50487699999999,
-   "lon": -0.019299681818181817
+   "label": "Canary\nWharf"
   },
   "ChalfontLatimer": {
-   "label": "Chalfont &\nLatimer",
-   "uid": "HUBCFO",
-   "lat": 51.66799558333333,
-   "lon": -0.560624
+   "label": "Chalfont &\nLatimer"
   },
   "CharingCross": {
-   "label": "Charing\nCross",
-   "uid": "HUBCHX",
-   "lat": 51.50815944,
-   "lon": -0.12597192
+   "label": "Charing\nCross"
   },
   "ClaphamJunction": {
-   "label": "Clapham\nJunction",
-   "uid": "HUBCLJ",
-   "lat": 51.464593,
-   "lon": -0.17005344444444445
+   "label": "Clapham\nJunction"
   },
   "Chorleywood": {
-   "label": "Chorleywood",
-   "uid": "HUBCLW",
-   "lat": 51.65421475,
-   "lon": -0.5185535833333333
+   "label": "Chorleywood"
   },
   "CannonStreet": {
-   "label": "Cannon\nStreet",
-   "uid": "HUBCST",
-   "lat": 51.511272444444444,
-   "lon": -0.09050722222222223
+   "label": "Cannon\nStreet"
   },
   "CustomHouseForExcel": {
-   "label": "Custom\nHouse for\nExCel",
-   "uid": "HUBCUS",
-   "lat": 51.509674153846156,
-   "lon": 0.026641615384615385
+   "label": "Custom\nHouse for\nExCel"
   },
   "CuttySarkForMaritimeGreenwich": {
-   "label": "Cutty Sark\nfor\nMaritime\nGreenwich",
-   "uid": "HUBCUT",
-   "lat": 51.481674399999996,
-   "lon": -0.0106658
+   "label": "Cutty Sark\nfor\nMaritime\nGreenwich"
   },
   "CrystalPalace": {
-   "label": "Crystal\nPalace",
-   "uid": "HUBCYP",
-   "lat": 51.417655375,
-   "lon": -0.072400625
+   "label": "Crystal\nPalace"
   },
   "EalingBroadway": {
-   "label": "Ealing\nBroadway",
-   "uid": "HUBEAL",
-   "lat": 51.51494816666667,
-   "lon": -0.3015855
+   "label": "Ealing\nBroadway"
   },
   "ElephantCastle": {
-   "label": "Elephant &\nCastle",
-   "uid": "HUBEPH",
-   "lat": 51.4952645,
-   "lon": -0.1007269
+   "label": "Elephant &\nCastle"
   },
   "Euston": {
-   "label": "Euston",
-   "uid": "HUBEUS",
-   "lat": 51.528095071428574,
-   "lon": -0.13354314285714286
+   "label": "Euston"
   },
   "FinsburyPark": {
-   "label": "Finsbury\nPark",
-   "uid": "HUBFPK",
-   "lat": 51.56458378947368,
-   "lon": -0.10644410526315791
+   "label": "Finsbury\nPark"
   },
   "Greenford": {
-   "label": "Greenford",
-   "uid": "HUBGFD",
-   "lat": 51.54235557142857,
-   "lon": -0.3457578571428571
+   "label": "Greenford"
   },
   "Greenwich": {
-   "label": "Greenwich",
-   "uid": "HUBGNW",
-   "lat": 51.478126777777774,
-   "lon": -0.014898666666666668
+   "label": "Greenwich"
   },
   "Gunnersbury": {
-   "label": "Gunnersbury",
-   "uid": "HUBGUN",
-   "lat": 51.491698,
-   "lon": -0.27529585714285715
+   "label": "Gunnersbury"
   },
   "HeathrowTerminals23": {
-   "label": "Heathrow\nTerminals 2\n& 3",
-   "uid": "HUBH13",
-   "lat": 51.4713275,
-   "lon": -0.4532503333333333
+   "label": "Heathrow\nTerminals 2\n& 3"
   },
   "Harlesden": {
-   "label": "Harlesden",
-   "uid": "HUBHDN",
-   "lat": 51.53623628571428,
-   "lon": -0.257583
+   "label": "Harlesden"
   },
   "HighburyIslington": {
-   "label": "Highbury &\nIslington",
-   "uid": "HUBHHY",
-   "lat": 51.54644181818182,
-   "lon": -0.10375518181818183
+   "label": "Highbury &\nIslington"
   },
   "Hammersmith": {
-   "label": "Hammersmith",
-   "uid": "HUBHMS",
-   "lat": 51.49274585714286,
-   "lon": -0.22405650000000002
+   "label": "Hammersmith"
   },
   "HarrowOnTheHill": {
-   "label": "Harrow-on-\nthe-Hill",
-   "uid": "HUBHOH",
-   "lat": 51.57927957142857,
-   "lon": -0.33671885714285715
+   "label": "Harrow-on-\nthe-Hill"
   },
   "HarrowWealdstone": {
-   "label": "Harrow &\nWealdstone",
-   "uid": "HUBHRW",
-   "lat": 51.59216527272727,
-   "lon": -0.33491263636363633
+   "label": "Harrow &\nWealdstone"
   },
   "HeathrowTerminal4": {
-   "label": "Heathrow\nTerminal 4",
-   "uid": "HUBHX4",
-   "lat": 51.459024,
-   "lon": -0.446263625
+   "label": "Heathrow\nTerminal 4"
   },
   "HeathrowTerminal5": {
-   "label": "Heathrow\nTerminal 5",
-   "uid": "HUBHX5",
-   "lat": 51.471953000000006,
-   "lon": -0.4874711666666667
+   "label": "Heathrow\nTerminal 5"
   },
   "ImperialWharf": {
-   "label": "Imperial\nWharf",
-   "uid": "HUBIMP",
-   "lat": 51.47516983333333,
-   "lon": -0.18297966666666665
+   "label": "Imperial\nWharf"
   },
   "KingsCrossStPancras": {
-   "label": "King's\nCross St\nPancras",
-   "uid": "HUBKGX",
-   "lat": 51.53105889361702,
-   "lon": -0.12426048936170213
+   "label": "King's\nCross St\nPancras"
   },
   "KensalGreen": {
-   "label": "Kensal\nGreen",
-   "uid": "HUBKNL",
-   "lat": 51.53043825,
-   "lon": -0.224871875
+   "label": "Kensal\nGreen"
   },
   "Kenton": {
-   "label": "Kenton",
-   "uid": "HUBKNT",
-   "lat": 51.581736285714285,
-   "lon": -0.316845
+   "label": "Kenton"
   },
   "KensingtonOlympia": {
-   "label": "Kensington\n(Olympia)",
-   "uid": "HUBKPA",
-   "lat": 51.49781528571429,
-   "lon": -0.21005428571428572
+   "label": "Kensington\n(Olympia)"
   },
   "KentishTown": {
-   "label": "Kentish\nTown",
-   "uid": "HUBKTN",
-   "lat": 51.55047627272727,
-   "lon": -0.1403288181818182
+   "label": "Kentish\nTown"
   },
   "KewGardens": {
-   "label": "Kew Gardens",
-   "uid": "HUBKWG",
-   "lat": 51.47707033333333,
-   "lon": -0.2850936666666667
+   "label": "Kew Gardens"
   },
   "LondonBridge": {
-   "label": "London\nBridge",
-   "uid": "HUBLBG",
-   "lat": 51.50540203846154,
-   "lon": -0.08722653846153847
+   "label": "London\nBridge"
   },
   "LondonCityAirport": {
-   "label": "London City\nAirport",
-   "uid": "HUBLCY",
-   "lat": 51.503353833333335,
-   "lon": 0.049176
+   "label": "London City\nAirport"
   },
   "Lewisham": {
-   "label": "Lewisham",
-   "uid": "HUBLEW",
-   "lat": 51.46485259999999,
-   "lon": -0.013003999999999998
+   "label": "Lewisham"
   },
   "Limehouse": {
-   "label": "Limehouse",
-   "uid": "HUBLHS",
-   "lat": 51.512452714285715,
-   "lon": -0.03981471428571428
+   "label": "Limehouse"
   },
   "LiverpoolStreet": {
-   "label": "Liverpool\nStreet",
-   "uid": "HUBLST",
-   "lat": 51.517699449999995,
-   "lon": -0.08203350000000001
+   "label": "Liverpool\nStreet"
   },
   "Marylebone": {
-   "label": "Marylebone",
-   "uid": "HUBMYB",
-   "lat": 51.522414285714284,
-   "lon": -0.1631662857142857
+   "label": "Marylebone"
   },
   "NorthWembley": {
-   "label": "North\nWembley",
-   "uid": "HUBNWB",
-   "lat": 51.56255228571428,
-   "lon": -0.30393014285714287
+   "label": "North\nWembley"
   },
   "NorwoodJunction": {
-   "label": "Norwood\nJunction",
-   "uid": "HUBNWD",
-   "lat": 51.397352749999996,
-   "lon": -0.074628875
+   "label": "Norwood\nJunction"
   },
   "NewCross": {
-   "label": "New Cross",
-   "uid": "HUBNWX",
-   "lat": 51.47657516666666,
-   "lon": -0.0326565
+   "label": "New Cross"
   },
   "NewCrossGate": {
-   "label": "New Cross\nGate",
-   "uid": "HUBNXG",
-   "lat": 51.475574200000004,
-   "lon": -0.040604600000000005
+   "label": "New Cross\nGate"
   },
   "OldStreet": {
-   "label": "Old Street",
-   "uid": "HUBOLD",
-   "lat": 51.52567254545455,
-   "lon": -0.08754572727272726
+   "label": "Old Street"
   },
   "Paddington": {
-   "label": "Paddington",
-   "uid": "HUBPAD",
-   "lat": 51.516693942857145,
-   "lon": -0.17657102857142856
+   "label": "Paddington"
   },
   "QueensPark": {
-   "label": "Queen's\nPark",
-   "uid": "HUBQPW",
-   "lat": 51.534019888888885,
-   "lon": -0.20500522222222223
+   "label": "Queen's\nPark"
   },
   "Rickmansworth": {
-   "label": "Rickmansworth",
-   "uid": "HUBRIC",
-   "lat": 51.640238333333336,
-   "lon": -0.47344155555555556
+   "label": "Rickmansworth"
   },
   "Richmond": {
-   "label": "Richmond",
-   "uid": "HUBRMD",
-   "lat": 51.463204777777776,
-   "lon": -0.3012123333333333
+   "label": "Richmond"
   },
   "StonebridgePark": {
-   "label": "Stonebridge\nPark",
-   "uid": "HUBSBP",
-   "lat": 51.543902,
-   "lon": -0.2758012857142857
+   "label": "Stonebridge\nPark"
   },
   "Shadwell": {
-   "label": "Shadwell",
-   "uid": "HUBSDE",
-   "lat": 51.511439454545446,
-   "lon": -0.05644681818181818
+   "label": "Shadwell"
   },
   "SouthKenton": {
-   "label": "South\nKenton",
-   "uid": "HUBSOK",
-   "lat": 51.57043857142857,
-   "lon": -0.30855714285714286
+   "label": "South\nKenton"
   },
   "ShepherdsBush": {
-   "label": "Shepherd's\nBush",
-   "uid": "HUBSPB",
-   "lat": 51.50506735714286,
-   "lon": -0.21806185714285714
+   "label": "Shepherd's\nBush"
   },
   "Stratford": {
-   "label": "Stratford",
-   "uid": "HUBSRA",
-   "lat": 51.5418314,
-   "lon": -0.00332908
+   "label": "Stratford"
   },
   "SouthRuislip": {
-   "label": "South\nRuislip",
-   "uid": "HUBSRU",
-   "lat": 51.55685575,
-   "lon": -0.39909525
+   "label": "South\nRuislip"
   },
   "SevenSisters": {
-   "label": "Seven\nSisters",
-   "uid": "HUBSVS",
-   "lat": 51.582761625,
-   "lon": -0.0737895
+   "label": "Seven\nSisters"
   },
   "Sydenham": {
-   "label": "Sydenham",
-   "uid": "HUBSYD",
-   "lat": 51.427565,
-   "lon": -0.05440714285714286
+   "label": "Sydenham"
   },
   "TottenhamCourtRoad": {
-   "label": "Tottenham\nCourt Road",
-   "uid": "HUBTCR",
-   "lat": 51.51595028571428,
-   "lon": -0.1311334761904762
+   "label": "Tottenham\nCourt Road"
   },
   "TowerGateway": {
-   "label": "Tower\nGateway",
-   "uid": "HUBTOG",
-   "lat": 51.51055325,
-   "lon": -0.074086
+   "label": "Tower\nGateway"
   },
   "TottenhamHale": {
-   "label": "Tottenham\nHale",
-   "uid": "HUBTOM",
-   "lat": 51.58831275,
-   "lon": -0.060436500000000004
+   "label": "Tottenham\nHale"
   },
   "Upminster": {
-   "label": "Upminster",
-   "uid": "HUBUPM",
-   "lat": 51.55900718181818,
-   "lon": 0.25137227272727275
+   "label": "Upminster"
   },
   "Victoria": {
-   "label": "Victoria",
-   "uid": "HUBVIC",
-   "lat": 51.49601713636364,
-   "lon": -0.1435894090909091
+   "label": "Victoria"
   },
   "Vauxhall": {
-   "label": "Vauxhall",
-   "uid": "HUBVXH",
-   "lat": 51.485868,
-   "lon": -0.12357711764705884
+   "label": "Vauxhall"
   },
   "Waterloo": {
-   "label": "Waterloo",
-   "uid": "HUBWAT",
-   "lat": 51.50324114814815,
-   "lon": -0.11337181481481481
+   "label": "Waterloo"
   },
   "WestBrompton": {
-   "label": "West\nBrompton",
-   "uid": "HUBWBP",
-   "lat": 51.487087571428575,
-   "lon": -0.19533028571428573
+   "label": "West\nBrompton"
   },
   "WestCroydon": {
-   "label": "West\nCroydon",
-   "uid": "HUBWCY",
-   "lat": 51.3785575,
-   "lon": -0.102267
+   "label": "West\nCroydon"
   },
   "WestHam": {
-   "label": "West Ham",
-   "uid": "HUBWEH",
-   "lat": 51.5280652,
-   "lon": 0.0048964
+   "label": "West Ham"
   },
   "WatfordJunction": {
-   "label": "Watford\nJunction",
-   "uid": "HUBWFJ",
-   "lat": 51.66358760000001,
-   "lon": -0.3963097
+   "label": "Watford\nJunction"
   },
   "WalthamstowCentral": {
-   "label": "Walthamstow\nCentral",
-   "uid": "HUBWHC",
-   "lat": 51.58293536363636,
-   "lon": -0.01989309090909091
+   "label": "Walthamstow\nCentral"
   },
   "WillesdenJunction": {
-   "label": "Willesden\nJunction",
-   "uid": "HUBWIJ",
-   "lat": 51.53236727272727,
-   "lon": -0.24345300000000003
+   "label": "Willesden\nJunction"
   },
   "Wimbledon": {
-   "label": "Wimbledon",
-   "uid": "HUBWIM",
-   "lat": 51.421344899999994,
-   "lon": -0.2060783
+   "label": "Wimbledon"
   },
   "WembleyCentral": {
-   "label": "Wembley\nCentral",
-   "uid": "HUBWMB",
-   "lat": 51.552011,
-   "lon": -0.2963183333333333
+   "label": "Wembley\nCentral"
   },
   "WestRuislip": {
-   "label": "West\nRuislip",
-   "uid": "HUBWRU",
-   "lat": 51.5696295,
-   "lon": -0.43741875
+   "label": "West\nRuislip"
   },
   "Westminster": {
-   "label": "Westminster",
-   "uid": "HUBWSM",
-   "lat": 51.50112016666666,
-   "lon": -0.12531741666666665
+   "label": "Westminster"
   },
   "WoolwichArsenal": {
-   "label": "Woolwich\nArsenal",
-   "uid": "HUBWWA",
-   "lat": 51.490132800000005,
-   "lon": 0.0690889
+   "label": "Woolwich\nArsenal"
   },
   "CanadaWater": {
-   "label": "Canada\nWater",
-   "uid": "HUBZCW",
-   "lat": 51.49799266666667,
-   "lon": -0.04967644444444444
+   "label": "Canada\nWater"
   },
   "Farringdon": {
-   "label": "Farringdon",
-   "uid": "HUBZFD",
-   "lat": 51.52033595238096,
-   "lon": -0.10447328571428571
+   "label": "Farringdon"
   },
   "Moorgate": {
-   "label": "Moorgate",
-   "uid": "HUBZMG",
-   "lat": 51.51843004761905,
-   "lon": -0.08851057142857142
+   "label": "Moorgate"
   },
   "Whitechapel": {
-   "label": "Whitechapel",
-   "uid": "HUBZWL",
-   "lat": 51.51961892857143,
-   "lon": -0.06002342857142857
+   "label": "Whitechapel"
   }
  },
  "lines": [

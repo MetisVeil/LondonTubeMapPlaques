@@ -165,7 +165,7 @@
   "title": "Emerson Park railway station",
   "url": "https://en.wikipedia.org/wiki/Emerson_Park_railway_station",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Entrance_to_Emerson_Park_railway_station_2021.jpg/960px-Entrance_to_Emerson_Park_railway_station_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "summary": "Emerson Park is a London Overground station on Butts Green Road, in the Emerson Park neighbourhood of the London Borough of Havering, East London. It is the only intermediate station on the single-track Liberty line, located between Romford and Upminster. It was opened in 1909 by the London, Tilbury and Southend Railway on a branch line which had connected Romford with Upminster and Grays since 1893. Service frequency was increased in 1934 with the introduction of push\u2013pull operation. As part of the Beeching cuts, the station faced two attempts at closure in 1963 and 1968. It has minimal station buildings other than a canopy over the single platform. Emerson Park is one of the least used stations in London and the least used London Overground station. It is in London fare zone 6."
+  "summary": "Emerson Park railway station serves the Emerson Park neighbourhood of the London Borough of Havering, in east London, England. It is the only intermediate station on London Overground's single-tracked Liberty line, sited between Romford and Upminster in London fare zone 6."
  },
  "EnfieldTown": {
   "title": "Enfield Town railway station",
@@ -429,7 +429,7 @@
   "title": "Shenfield railway station",
   "url": "https://en.wikipedia.org/wiki/Shenfield_railway_station",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Shenfield_entrance%2C_June_2024.jpg/960px-Shenfield_entrance%2C_June_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "summary": "Shenfield railway station is on the Great Eastern Main Line in the East of England, serving the suburb of Shenfield, Essex. As well as being a key interchange for medium- and long-distance services on the main line, it is also the western terminus of the Shenfield to Southend Line branch line and one of two eastern termini of the Elizabeth line. The station is 20 miles 16 chains (32.51 km) down the line from Liverpool Street; it is situated between Brentwood and either Ingatestone on the main line or Billericay on the branch line."
+  "summary": "Shenfield railway station is on the Great Eastern Main Line in the East of England, serving the suburb of Shenfield, in Essex. As well as being a key interchange for medium- and long-distance services on the main line, it is also the western terminus of the Shenfield to Southend Line branch line and one of two eastern termini of the Elizabeth line. The station is 20 miles 16 chains (20.2 mi; 32.5 km) down the line from London Liverpool Street; it is situated between Brentwood, and either Ingatestone on the main line or Billericay on the branch line."
  },
  "SouthHampstead": {
   "title": "South Hampstead railway station",
@@ -879,7 +879,7 @@
   "title": "Bethnal Green tube station",
   "url": "https://en.wikipedia.org/wiki/Bethnal_Green_tube_station",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bethnal_Green_stn_eastbound_look_east.JPG/960px-Bethnal_Green_stn_eastbound_look_east.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "summary": "Bethnal Green is a London Underground station in Bethnal Green, east London, England. It is on the Central line between Liverpool Street and Mile End stations\u00bf It is open 24 hours on a Friday and Saturday, as part of the Night Tube service. The station was opened as part of the long planned Central line eastern extension on 4 December 1946."
+  "summary": "Bethnal Green is a London Underground station in Bethnal Green, east London, England. It is on the Central line between Liverpool Street and Mile End stations. It is open 24 hours on Fridays and Saturdays, as part of the Night Tube service. The station was opened as part of the long planned Central line eastern extension on 4 December 1946."
  },
  "Bermondsey": {
   "title": "Bermondsey tube station",
@@ -1226,7 +1226,7 @@
  "HighBarnet": {
   "title": "High Barnet tube station",
   "url": "https://en.wikipedia.org/wiki/High_Barnet_tube_station",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/High_Barnet_station_bldg_2020.jpg/960px-High_Barnet_station_bldg_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/High_Barnet_tube_station.jpg/960px-High_Barnet_tube_station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "summary": "High Barnet is a London Underground station, and former railway station, located in Chipping Barnet, North London. It is the northern terminus of its branch of the Northern line and the next station towards south is Totteridge & Whetstone. The station is situated 10.2 miles (16.4 km) north north-west of Charing Cross and is in London fare zone 5."
  },
  "Hornchurch": {
@@ -1479,7 +1479,7 @@
   "title": "Neasden tube station",
   "url": "https://en.wikipedia.org/wiki/Neasden_tube_station",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Neasden_station_building_2012.JPG/960px-Neasden_station_building_2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "summary": "Neasden is a London Underground station in Neasden, north-west London. It is on the Jubilee line between Wembley Park and Dollis Hill stations, and is in London fare zone 3. Metropolitan line trains pass through the station but do not stop. The Chiltern Main Line/London to Aylesbury Line runs to the west of the station."
+  "summary": "Neasden is a London Underground station in Neasden, in the London Borough of Brent. It is on the Jubilee line between Wembley Park and Dollis Hill stations, and is in London fare zone 3. Metropolitan line trains pass through the station but do not stop. The Chiltern Main Line/London to Aylesbury Line runs to the west of the station."
  },
  "NorthEaling": {
   "title": "North Ealing tube station",
@@ -1983,7 +1983,7 @@
   "title": "Westbourne Park tube station",
   "url": "https://en.wikipedia.org/wiki/Westbourne_Park_tube_station",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Westbourne_Park_tube_station_MMB_01_S_Stock.jpg/960px-Westbourne_Park_tube_station_MMB_01_S_Stock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-  "summary": "Westbourne Park is a London Underground station. It is located in the Notting Hill area of the Royal Borough of Kensington and Chelsea. The station is on the Circle and Hammersmith & City lines, between Ladbroke Grove and Royal Oak stations. It is in London fare zone 2."
+  "summary": "Westbourne Park is a London Underground station. It is located in the Notting Hill area of the Royal Borough of Kensington and Chelsea and adjacent to the borough's boundary with the City of Westminster. The station is on the Circle and Hammersmith & City lines, between Ladbroke Grove and Royal Oak stations. It is in London fare zone 2."
  },
  "WestActon": {
   "title": "West Acton tube station",

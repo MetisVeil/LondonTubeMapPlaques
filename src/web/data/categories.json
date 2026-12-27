@@ -13859,6 +13859,15 @@
     "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Maugham_retouched.jpg/960px-Maugham_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "label": "W. Somerset\nMaugham"
    },
+   "MorningtonCrescent": {
+    "plaque": "9554",
+    "person": "Arthur Rimbaud",
+    "role": "poet",
+    "distance_m": 437,
+    "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Rimbaud",
+    "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Rimbaud.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "label": "Arthur\nRimbaud"
+   },
    "EarlsCourt": {
     "plaque": "27933",
     "person": "Kenny Everett",
@@ -23594,7 +23603,7 @@
     "role": "51st Prime Minister of the United Kingdom",
     "distance_m": 207,
     "wikipedia": "https://en.wikipedia.org/wiki/Henry_Campbell-Bannerman",
-    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sir-Henry-Campbell-Bannerman.jpg/960px-Sir-Henry-Campbell-Bannerman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Review_of_reviews_and_world%27s_work_%281890%29_%2814597965108%29.jpg/960px-Review_of_reviews_and_world%27s_work_%281890%29_%2814597965108%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "label": "Henry\nCampbell-\nBannerman"
    },
    "MorningtonCrescent": {

@@ -1,73 +1,26 @@
 {
- "name": "Performing arts",
- "group": "Arts & Literature",
- "when": {
-  "month": 12,
-  "day": null,
-  "note": "panto season"
- },
- "about": {
-  "title": "Pantomime",
-  "extract": [
-   "Pantomime (informally panto) is a type of musical comedy stage production designed for family entertainment, generally combining broad and topical humour and cross-dressing actors with a story based on a well-known fairy tale, fable or folk tale. Pantomime is a participatory form of theatre developed in England in the 18th century in which the audience is encouraged and expected to sing along with certain parts of the music and to shout out phrases to the performers.",
-   "The origins of pantomime reach back to ancient Greek classical theatre. It developed partly from the 16th century commedia dell'arte tradition of Italy and partly from other European and British stage traditions, such as 17th-century masques and music hall. An important part of the pantomime, until the late 19th century, was the harlequinade. Modern pantomime is performed throughout the United Kingdom, Ireland and (to a lesser extent) in other English-speaking countries, especially during the Christmas and New Year season, and includes songs, gags, slapstick comedy and dancing."
-  ],
-  "url": "https://en.wikipedia.org/wiki/Pantomime"
- },
+ "name": "Social, Law, Activism & Religion",
+ "group": null,
+ "when": null,
+ "about": null,
  "stations": {
-  "MorningtonCrescent": {
-   "plaque": "1898",
-   "person": "Willie Rushton",
-   "role": "satirist",
+  "BondStreet": {
+   "plaque": "145",
+   "person": "Ernest Bevin",
+   "role": "trade union leader",
    "distance_m": 21,
-   "wikipedia": "https://en.wikipedia.org/wiki/Willie_Rushton",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Willie_Rushton.jpg/960px-Willie_Rushton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Willie\nRushton"
+   "wikipedia": "https://en.wikipedia.org/wiki/Ernest_Bevin",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Ernest_Bevin_MP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Ernest\nBevin"
   },
-  "CoventGarden": {
-   "plaque": "1957",
-   "person": "Charles Wyndham",
-   "role": "actor-manager",
-   "distance_m": 32,
-   "wikipedia": "https://en.wikipedia.org/wiki/Charles_Wyndham_(actor)",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/7/7e/Sir-Charles-Wyndham-card.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Charles\nWyndham"
-  },
-  "Shadwell": {
-   "plaque": "10381",
-   "person": "Jack (Kid) Berg",
-   "role": "Whitechapel Windmill",
-   "distance_m": 41,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jack_Kid_Berg",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Jack_Kid_Berg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Jack (Kid)\nBerg"
-  },
-  "Marylebone": {
-   "plaque": "8211",
-   "person": "John Betjeman",
-   "role": "poet",
-   "distance_m": 42,
-   "wikipedia": "https://en.wikipedia.org/wiki/John_Betjeman",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Sir_John_Betjeman_%281906-1984%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "John\nBetjeman"
-  },
-  "RussellSquare": {
-   "plaque": "12239",
-   "person": "David Letterman",
-   "role": "talk show host",
-   "distance_m": 46,
-   "wikipedia": "https://en.wikipedia.org/wiki/David_Letterman",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Celebration_of_Service_160505-F-HS721-010_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "David\nLetterman"
-  },
-  "BaronsCourt": {
-   "plaque": "55922",
-   "person": "Nikolai Gustavovich Legat",
-   "role": "ballet dancer",
-   "distance_m": 51,
-   "wikipedia": "https://en.wikipedia.org/wiki/Nikolai_Legat",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Fille_Mal_Gardee_-Anna_Pavlova_as_Lise%2C_Nikolai_Legat_as_Colas_-circa_1910.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Nikolai\nGustavovich\nLegat"
+  "TowerHill": {
+   "plaque": "472",
+   "person": "Philip Clayton",
+   "role": "Reverend",
+   "distance_m": 54,
+   "wikipedia": "https://en.wikipedia.org/wiki/Tubby_Clayton",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Philip_%E2%80%98Tubby%E2%80%99_Clayton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Philip\nClayton"
   },
   "NorthwoodHills": {
    "plaque": "4978",
@@ -78,212 +31,383 @@
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Elton John"
   },
-  "Hammersmith": {
-   "plaque": "30958",
-   "person": "Rik Mayall",
-   "role": "comedian",
-   "distance_m": 56,
-   "wikipedia": "https://en.wikipedia.org/wiki/Rik_Mayall",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e1/Rik_Mayall_obit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Rik Mayall"
-  },
-  "TottenhamCourtRoad": {
-   "plaque": "50954",
-   "person": "Eduardo Luigi Paolozzi",
-   "role": "sculptor",
-   "distance_m": 58,
-   "wikipedia": "https://en.wikipedia.org/wiki/Eduardo_Paolozzi",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Statue_of_Newton_%28after_Paolozzi%29_in_the_British_Library_courtyard_%2813598958575%29.jpg/960px-Statue_of_Newton_%28after_Paolozzi%29_in_the_British_Library_courtyard_%2813598958575%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Eduardo\nLuigi\nPaolozzi"
-  },
-  "Borough": {
-   "plaque": "71682",
-   "person": "Pete Waterman",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 69,
-   "wikipedia": "https://en.wikipedia.org/wiki/Pete_Waterman",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Pete_Waterman_speaking_at_the_2014_TGTG_Conference_2014_3_%28cropped%29.jpg/960px-Pete_Waterman_speaking_at_the_2014_TGTG_Conference_2014_3_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Pete\nWaterman"
-  },
-  "RegentsPark": {
-   "plaque": "691",
-   "person": "Marie Tempest",
-   "role": "actor",
-   "distance_m": 83,
-   "wikipedia": "https://en.wikipedia.org/wiki/Marie_Tempest",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Marie_Tempest%2C_stage_actress_%28SAYRE_9234%29.jpg/960px-Marie_Tempest%2C_stage_actress_%28SAYRE_9234%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Marie\nTempest"
-  },
-  "ActonCentral": {
-   "plaque": "51960",
-   "person": "Adam Faith",
-   "role": "singer",
-   "distance_m": 88,
-   "wikipedia": "https://en.wikipedia.org/wiki/Adam_Faith",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Adam_Faith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Adam Faith"
-  },
-  "LeicesterSquare": {
-   "plaque": "57691",
-   "person": "John Logie Baird",
-   "role": "television pioneer",
-   "distance_m": 91,
-   "wikipedia": "https://en.wikipedia.org/wiki/John_Logie_Baird",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/John_Logie_Baird_in_1917.jpg/960px-John_Logie_Baird_in_1917.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "John Logie\nBaird"
+  "RoyalOak": {
+   "plaque": "59652",
+   "person": "John Clifford",
+   "role": "Reverend",
+   "distance_m": 68,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Clifford_(minister)",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/John_Clifford_by_John_Collier.jpg/960px-John_Clifford_by_John_Collier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "John\nClifford"
   },
   "BakerStreet": {
-   "plaque": "30556",
+   "plaque": "3129",
+   "person": "Juan Pablo Viscardo Y Guzman",
+   "role": "essayist",
+   "distance_m": 70,
+   "wikipedia": "https://en.wikipedia.org/wiki/Juan_Pablo_Vizcardo_y_Guzm\u00e1n",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Juan_Pablo_Viscardo_y_Guzm%C3%A1n.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Juan Pablo\nViscardo Y\nGuzman"
+  },
+  "Bank": {
+   "plaque": "43768",
+   "person": "Chad Varah",
+   "role": "Commander of the Most Excellent Order of the British Empire",
+   "distance_m": 75,
+   "wikipedia": "https://en.wikipedia.org/wiki/Chad_Varah",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/6/6f/Varah190.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Chad Varah"
+  },
+  "BowRoad": {
+   "plaque": "42077",
+   "person": "Thomas John Barnardo",
+   "role": "Doctor - Bachelor of Medicine MBBS",
+   "distance_m": 77,
+   "wikipedia": "https://en.wikipedia.org/wiki/Thomas_John_Barnardo",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Drbarnardo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Thomas John\nBarnardo"
+  },
+  "DollisHill": {
+   "plaque": "54420",
+   "person": "Jayaben Desai",
+   "role": "leader of the Grunwick workers strike",
+   "distance_m": 77,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jayaben_Desai",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/2/26/Jayaben_Desai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Jayaben\nDesai"
+  },
+  "Southwark": {
+   "plaque": "9348",
+   "person": "Rowland Hill",
+   "role": "preacher",
+   "distance_m": 82,
+   "wikipedia": "https://en.wikipedia.org/wiki/Rowland_Hill_(preacher)",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Rowland_Hill_by_Samuel_Mountjoy_Smith.jpg/960px-Rowland_Hill_by_Samuel_Mountjoy_Smith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Rowland\nHill"
+  },
+  "StJamessPark": {
+   "plaque": "1316",
+   "person": "Jeremy Bentham",
+   "role": "philosopher",
+   "distance_m": 86,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Jeremy_Bentham_by_Henry_William_Pickersgill.jpg/960px-Jeremy_Bentham_by_Henry_William_Pickersgill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Jeremy\nBentham"
+  },
+  "ClaphamCommon": {
+   "plaque": "330",
+   "person": "Zachary Macaulay",
+   "role": "philanthropist",
+   "distance_m": 89,
+   "wikipedia": "https://en.wikipedia.org/wiki/Zachary_Macaulay",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Zachary_Macaulay.jpg/960px-Zachary_Macaulay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Zachary\nMacaulay"
+  },
+  "Borough": {
+   "plaque": "1153",
+   "person": "John Harvard",
+   "role": "1st benefactor of Harvard University",
+   "distance_m": 96,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Harvard",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/John_Harvard_statue.jpg/960px-John_Harvard_statue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "John\nHarvard"
+  },
+  "Whitechapel": {
+   "plaque": "639",
+   "person": "Edith Cavell",
+   "role": "pioneer of modern nursing in Belgium",
+   "distance_m": 96,
+   "wikipedia": "https://en.wikipedia.org/wiki/Edith_Cavell",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Edith_Cavell.jpg/960px-Edith_Cavell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Edith\nCavell"
+  },
+  "RussellSquare": {
+   "plaque": "50871",
+   "person": "Sylvia Pankhurst",
+   "role": "campaigner for women's rights",
+   "distance_m": 97,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sylvia_Pankhurst",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Sylvia_Panhurst_c_1920.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Sylvia\nPankhurst"
+  },
+  "Stockwell": {
+   "plaque": "50821",
+   "person": "Violette Szabo",
+   "role": "secret agent",
+   "distance_m": 97,
+   "wikipedia": "https://en.wikipedia.org/wiki/Violette_Szabo",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Violette_Szabo_IWM_photo.jpg/960px-Violette_Szabo_IWM_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Violette\nSzabo"
+  },
+  "WarrenStreet": {
+   "plaque": "4254",
+   "person": "Francisco De Miranda",
+   "role": "Precursor of Latin American Independence",
+   "distance_m": 98,
+   "wikipedia": "https://en.wikipedia.org/wiki/Francisco_de_Miranda",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Francisco_de_Miranda_by_Tovar_y_Tovar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Francisco\nDe Miranda"
+  },
+  "EustonSquare": {
+   "plaque": "1117",
+   "person": "Giuseppe Mazzini",
+   "role": "Italian patriot",
+   "distance_m": 102,
+   "wikipedia": "https://en.wikipedia.org/wiki/Giuseppe_Mazzini",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Giuseppe_Mazzini.jpg/960px-Giuseppe_Mazzini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Giuseppe\nMazzini"
+  },
+  "KensingtonOlympia": {
+   "plaque": "1289",
+   "person": "Mohammed Ali Jinnah",
+   "role": "founder of Pakistan",
+   "distance_m": 103,
+   "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jinnah1945c.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Mohammed\nAli Jinnah"
+  },
+  "Brixton": {
+   "plaque": "7277",
+   "person": "Rudy Narayan",
+   "role": "barrister",
+   "distance_m": 115,
+   "wikipedia": "https://en.wikipedia.org/wiki/Rudy_Narayan",
+   "person_image": null,
+   "label": "Rudy\nNarayan"
+  },
+  "BelsizePark": {
+   "plaque": "49660",
+   "person": "Henry Nevinson",
+   "role": "journalist",
+   "distance_m": 118,
+   "wikipedia": "https://en.wikipedia.org/wiki/Henry_Nevinson",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Henry_Woodd_Nevinson_%281856-1941%29_circa_1915.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Henry\nNevinson"
+  },
+  "WestKensington": {
+   "plaque": "7478",
+   "person": "Marcus Garvey",
+   "role": "black visionary",
+   "distance_m": 118,
+   "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Garvey",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Marcus_Garvey%2C_%22Provisional_President_of_Africa%22%2C_by_the_Keystone_View_Company.jpg/960px-Marcus_Garvey%2C_%22Provisional_President_of_Africa%22%2C_by_the_Keystone_View_Company.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Marcus\nGarvey"
+  },
+  "Moorgate": {
+   "plaque": "6158",
+   "person": "Ebenezer Howard",
+   "role": "pioneer of the Garden City Movement",
+   "distance_m": 122,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ebenezer_Howard",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ebenezer_Howard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Ebenezer\nHoward"
+  },
+  "GreatPortlandStreet": {
+   "plaque": "1166",
    "person": "Kenneth Williams",
    "role": "comic actor",
-   "distance_m": 97,
+   "distance_m": 127,
    "wikipedia": "https://en.wikipedia.org/wiki/Kenneth_Williams",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kenneth_Williams_signature.svg/960px-Kenneth_Williams_signature.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Kenneth\nWilliams"
   },
-  "WoodLane": {
-   "plaque": "5972",
-   "person": "Harry Worth",
-   "role": "comedian",
-   "distance_m": 106,
-   "wikipedia": "https://en.wikipedia.org/wiki/Harry_Worth_(actor,_born_1917)",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/6/65/Harry_Worth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Harry Worth"
-  },
-  "OxfordCircus": {
-   "plaque": "33218",
-   "person": "British Broadcasting Corporation",
-   "role": "broadcaster",
-   "distance_m": 110,
-   "wikipedia": null,
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/BBC.svg?width=640",
-   "label": "British\nBroadcasting\nCorporation"
-  },
-  "HighStreetKensington": {
-   "plaque": "4350",
-   "person": "Mrs. Patrick Campbell",
-   "role": "actor",
-   "distance_m": 116,
-   "wikipedia": "https://en.wikipedia.org/wiki/Mrs_Patrick_Campbell",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/MrsPatrickCampbell-pre1897.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Mrs.\nPatrick\nCampbell"
-  },
   "Rotherhithe": {
-   "plaque": "31509",
-   "person": "Tommy Steele",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 125,
-   "wikipedia": "https://en.wikipedia.org/wiki/Tommy_Steele",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Tommy_Steele_1957_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Tommy\nSteele"
-  },
-  "WarwickAvenue": {
-   "plaque": "56008",
-   "person": "Fred Barnes",
-   "role": "music hall artiste",
-   "distance_m": 131,
-   "wikipedia": "https://en.wikipedia.org/wiki/Fred_Barnes_(performer)",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Fred_Jester_Barnes_sheet_music.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Fred Barnes"
-  },
-  "Richmond": {
-   "plaque": "55964",
-   "person": "Margi Clarke",
-   "role": null,
-   "distance_m": 134,
-   "wikipedia": "https://en.wikipedia.org/wiki/Margi_Clarke",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Margi_Clarke.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Margi\nClarke"
-  },
-  "GreenPark": {
-   "plaque": "74",
-   "person": "Frances Burney",
-   "role": "author",
-   "distance_m": 135,
-   "wikipedia": "https://en.wikipedia.org/wiki/Frances_Burney",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Frances_d%27Arblay_%28%27Fanny_Burney%27%29_by_Edward_Francisco_Burney.jpg/960px-Frances_d%27Arblay_%28%27Fanny_Burney%27%29_by_Edward_Francisco_Burney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Frances\nBurney"
-  },
-  "Monument": {
-   "plaque": "1332",
-   "person": "Alexander Pope",
-   "role": "poet",
-   "distance_m": 137,
-   "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Pope",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Alexander_Pope_by_Michael_Dahl.jpg/960px-Alexander_Pope_by_Michael_Dahl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Alexander\nPope"
+   "plaque": "59740",
+   "person": "Nicholas Richards",
+   "role": "Reverend",
+   "distance_m": 128,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Nicholas\nRichards"
   },
   "FinchleyRoad": {
-   "plaque": "9379",
-   "person": "Lindsay Anderson",
-   "role": "film director",
+   "plaque": "44",
+   "person": "Martina Bergman-\u00d6sterberg",
+   "role": "pioneer of physical education for women",
    "distance_m": 137,
-   "wikipedia": "https://en.wikipedia.org/wiki/Lindsay_Anderson",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/b/b1/Lindsay_anderson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Lindsay\nAnderson"
+   "wikipedia": "https://en.wikipedia.org/wiki/Martina_Bergman-\u00d6sterberg",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Martina_Bergman_%C3%96sterberg_IDUN_1890%2C_nr_10.png/960px-Martina_Bergman_%C3%96sterberg_IDUN_1890%2C_nr_10.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Martina\nBergman-\n\u00d6sterberg"
   },
-  "EdgwareRoad_940GZZLUERC": {
-   "plaque": "53259",
-   "person": "Austin Rudd",
-   "role": "music hall artiste",
-   "distance_m": 139,
-   "wikipedia": "https://en.wikipedia.org/wiki/Austin_Rudd",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Rudd_Family_Memorial_to_the_West_of_the_Church_of_Saint_Lawrence%2C_Morden_%2802%29.jpg/960px-Rudd_Family_Memorial_to_the_West_of_the_Church_of_Saint_Lawrence%2C_Morden_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Austin Rudd"
+  "CoventGarden": {
+   "plaque": "704",
+   "person": "John Fielding",
+   "role": "magistrate",
+   "distance_m": 138,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Fielding",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/44/John_fielding.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "John\nFielding"
   },
-  "WoodgrangePark": {
-   "plaque": "1995",
-   "person": "Stanley Holloway",
-   "role": "actor",
+  "Holborn": {
+   "plaque": "8764",
+   "person": "John Henry Newman",
+   "role": "founder of the English Oratory",
    "distance_m": 140,
-   "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Holloway",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Stanley_Holloway.jpg/960px-Stanley_Holloway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Stanley\nHolloway"
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Henry_Newman",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/John_Henry_Newman_1887_Portrait_Photograph_%283x4_cropped%29.jpg/960px-John_Henry_Newman_1887_Portrait_Photograph_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "John Henry\nNewman"
   },
-  "PiccadillyCircus": {
-   "plaque": "41161",
-   "person": "Mary Millington",
-   "role": "model",
-   "distance_m": 141,
-   "wikipedia": "https://en.wikipedia.org/wiki/Mary_Millington",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/37/Mary_Millington.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Mary\nMillington"
+  "Westminster": {
+   "plaque": "42550",
+   "person": "Thomas More",
+   "role": "martyr",
+   "distance_m": 144,
+   "wikipedia": "https://en.wikipedia.org/wiki/Thomas_More",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg/960px-Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Thomas More"
   },
-  "Queensway": {
-   "plaque": "12841",
-   "person": "Eric Sykes",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 146,
-   "wikipedia": "https://en.wikipedia.org/wiki/Eric_Sykes",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/a/a6/Eric_Sykes_publicity_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Eric Sykes"
+  "Angel": {
+   "plaque": "41744",
+   "person": "James Wagstaff",
+   "role": "churchwarden",
+   "distance_m": 144,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "James\nWagstaff"
   },
-  "BondStreet": {
-   "plaque": "10391",
-   "person": "Edward Lear",
-   "role": "artist",
-   "distance_m": 146,
-   "wikipedia": "https://en.wikipedia.org/wiki/Edward_Lear",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Edward_Lear_1866.jpg/960px-Edward_Lear_1866.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Edward Lear"
+  "CamdenRoad": {
+   "plaque": "497",
+   "person": "Joe Slovo",
+   "role": "South African freedom fighter",
+   "distance_m": 152,
+   "wikipedia": "https://en.wikipedia.org/wiki/Joe_Slovo",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Joe_Slovo_%281986%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Joe Slovo"
   },
-  "GreatPortlandStreet": {
-   "plaque": "41020",
-   "person": "Sidney Bechet",
-   "role": "saxophonist",
+  "HighStreetKensington": {
+   "plaque": "125",
+   "person": "John Simon",
+   "role": "pioneer of public health",
+   "distance_m": 152,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Simon_(pathologist)",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/John_Simon_by_Charles_Baugniet.jpg/960px-John_Simon_by_Charles_Baugniet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "John Simon"
+  },
+  "GreenPark": {
+   "plaque": "402",
+   "person": "Charles James Fox",
+   "role": "statesman",
+   "distance_m": 154,
+   "wikipedia": "https://en.wikipedia.org/wiki/Charles_James_Fox",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Charles_James_Fox_by_Karl_Anton_Hickel.jpg/960px-Charles_James_Fox_by_Karl_Anton_Hickel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Charles\nJames Fox"
+  },
+  "OxfordCircus": {
+   "plaque": "1964",
+   "person": "Germaine Necker",
+   "role": "Baronne de Stael-Holstein",
+   "distance_m": 155,
+   "wikipedia": "https://en.wikipedia.org/wiki/Germaine_de_Sta\u00ebl",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Marie_El%C3%A9onore_Godefroid_-_Portrait_of_Mme_de_Sta%C3%ABl.jpg/960px-Marie_El%C3%A9onore_Godefroid_-_Portrait_of_Mme_de_Sta%C3%ABl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Germaine\nNecker"
+  },
+  "SurreyQuays": {
+   "plaque": "58378",
+   "person": "Ada Salter",
+   "role": "social reformer",
+   "distance_m": 156,
+   "wikipedia": "https://en.wikipedia.org/wiki/Ada_Salter",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ada_Salter.jpg/960px-Ada_Salter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Ada Salter"
+  },
+  "AldgateEast": {
+   "plaque": "555",
+   "person": "James Joseph Mallon",
+   "role": "Warden of Toynbee Hall",
+   "distance_m": 159,
+   "wikipedia": "https://en.wikipedia.org/wiki/James_Joseph_Mallon",
+   "person_image": null,
+   "label": "James\nJoseph\nMallon"
+  },
+  "LeicesterSquare": {
+   "plaque": "11730",
+   "person": "John Wesley",
+   "role": "evangelist",
+   "distance_m": 160,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Wesley",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/John_Wesley_by_George_Romney.jpg/960px-John_Wesley_by_George_Romney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "John Wesley"
+  },
+  "Arsenal": {
+   "plaque": "12262",
+   "person": "John Kennedy",
+   "role": "campaigner for justice",
+   "distance_m": 161,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "John\nKennedy"
+  },
+  "StPauls": {
+   "plaque": "9135",
+   "person": "George Williams",
+   "role": "founder of Young Men's Christian Association",
+   "distance_m": 161,
+   "wikipedia": "https://en.wikipedia.org/wiki/George_Williams_(philanthropist)",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sir_George_Williams_by_John_Collier.jpg/960px-Sir_George_Williams_by_John_Collier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "George\nWilliams"
+  },
+  "SloaneSquare": {
+   "plaque": "40455",
+   "person": "Aneurin Bevan",
+   "role": "politician",
+   "distance_m": 164,
+   "wikipedia": "https://en.wikipedia.org/wiki/Aneurin_Bevan",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Aneurin_Bevan_%281943%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Aneurin\nBevan"
+  },
+  "Knightsbridge": {
+   "plaque": "40112",
+   "person": "Henry Dudley",
+   "role": "Reverend",
+   "distance_m": 166,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sir_Henry_Dudley,_1st_Baronet",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Thomas_gainsborough%2C_sir_henry_bate-dudley%2C_1780_ca._02.jpg/960px-Thomas_gainsborough%2C_sir_henry_bate-dudley%2C_1780_ca._02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Henry\nDudley"
+  },
+  "MarbleArch": {
+   "plaque": "78752",
+   "person": "Oliver Plunkett",
+   "role": "martyr",
+   "distance_m": 170,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Oliver\nPlunkett"
+  },
+  "Aldgate": {
+   "plaque": "9603",
+   "person": "Dietrich Bonhoeffer",
+   "role": "theologian",
    "distance_m": 180,
-   "wikipedia": "https://en.wikipedia.org/wiki/Sidney_Bechet",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sidney_Bechet%2C_Freddie_Moore%2C_Lloyd_Phillips_%28Gottlieb_00521%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Sidney\nBechet"
+   "wikipedia": "https://en.wikipedia.org/wiki/Dietrich_Bonhoeffer",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bundesarchiv_Bild_146-1987-074-16%2C_Dietrich_Bonhoeffer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Dietrich\nBonhoeffer"
   },
-  "WalthamstowCentral": {
-   "plaque": "57563",
-   "person": "Mark Watson",
-   "role": "comedian",
-   "distance_m": 186,
-   "wikipedia": "https://en.wikipedia.org/wiki/Mark_Watson",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MarkWatson-byPhilipRomano.jpg/960px-MarkWatson-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Mark Watson"
+  "TottenhamCourtRoad": {
+   "plaque": "1960",
+   "person": "Josiah Wedgwood",
+   "role": "Fellow of the Royal Society",
+   "distance_m": 183,
+   "wikipedia": "https://en.wikipedia.org/wiki/Josiah_Wedgwood",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Josiah_Wedgwood_by_George_Stubbs%2C_1780%2C_enamel_on_a_Wedgwood_ceramic_tablet_-_Wedgwood_Museum_-_Barlaston%2C_Stoke-on-Trent%2C_England_-_DSC09537.jpg/960px-Josiah_Wedgwood_by_George_Stubbs%2C_1780%2C_enamel_on_a_Wedgwood_ceramic_tablet_-_Wedgwood_Museum_-_Barlaston%2C_Stoke-on-Trent%2C_England_-_DSC09537.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Josiah\nWedgwood"
+  },
+  "GospelOak": {
+   "plaque": "31032",
+   "person": "Alice Zimmern",
+   "role": null,
+   "distance_m": 184,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alice_Zimmern",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Alice_Zimmern_Plaque_in_London.jpg/960px-Alice_Zimmern_Plaque_in_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Alice\nZimmern"
+  },
+  "NorwoodJunction": {
+   "plaque": "79437",
+   "person": "Mary Pearson",
+   "role": "Suffragette",
+   "distance_m": 187,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Mary\nPearson"
   },
   "GoodgeStreet": {
    "plaque": "57069",
@@ -294,933 +418,1050 @@
    "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Olaudah_Equiano_-_Project_Gutenberg_eText_15399_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "label": "Olaudah\nEquiano"
   },
-  "NottingHillGate": {
-   "plaque": "4368",
-   "person": "Marie Rambert",
-   "role": "Dame Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 198,
-   "wikipedia": "https://en.wikipedia.org/wiki/Marie_Rambert",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Marie_Rambert_%281959%29.jpg/960px-Marie_Rambert_%281959%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Marie\nRambert"
+  "Limehouse": {
+   "plaque": "9734",
+   "person": "St John Groser",
+   "role": "Reverend",
+   "distance_m": 190,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Groser",
+   "person_image": null,
+   "label": "St John\nGroser"
   },
-  "Highgate": {
-   "plaque": "1483",
-   "person": "Peter Sellers",
-   "role": "actor",
-   "distance_m": 211,
-   "wikipedia": "https://en.wikipedia.org/wiki/Peter_Sellers",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Peter_Sellers_at_home_in_Belgravia%2C_London%2C_1973.jpg/960px-Peter_Sellers_at_home_in_Belgravia%2C_London%2C_1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Peter\nSellers"
+  "RegentsPark": {
+   "plaque": "2505",
+   "person": "Frederick Denison Maurice",
+   "role": "philosopher",
+   "distance_m": 192,
+   "wikipedia": "https://en.wikipedia.org/wiki/F._D._Maurice",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Frederick_Denison_Maurice._Portrait_c1865.jpg/960px-Frederick_Denison_Maurice._Portrait_c1865.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Frederick\nDenison\nMaurice"
   },
-  "EarlsCourt": {
-   "plaque": "634",
-   "person": "Ellen Terry",
-   "role": "actor",
-   "distance_m": 214,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ellen_Terry",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ellen_Terry_at_Age_Sixteen%2C_Julia_Margaret_Cameron%2C_1864_%28Google_Art_Project_%E2%80%93_touchup%29.png/960px-Ellen_Terry_at_Age_Sixteen%2C_Julia_Margaret_Cameron%2C_1864_%28Google_Art_Project_%E2%80%93_touchup%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Ellen Terry"
+  "Queensway": {
+   "plaque": "80",
+   "person": "Rowland Hill",
+   "role": "postal reformer",
+   "distance_m": 193,
+   "wikipedia": "https://en.wikipedia.org/wiki/Rowland_Hill",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Rowland_Hill_photo_crop.jpg/960px-Rowland_Hill_photo_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Rowland\nHill"
   },
-  "Pimlico": {
-   "plaque": "85441",
-   "person": "Laurence Olivier",
-   "role": "actor",
-   "distance_m": 214,
-   "wikipedia": "https://en.wikipedia.org/wiki/Laurence_Olivier",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lord_Olivier_6_Allan_Warren.jpg/960px-Lord_Olivier_6_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Laurence\nOlivier"
+  "ChanceryLane": {
+   "plaque": "31039",
+   "person": "Sun Yat-Sen",
+   "role": "political exile",
+   "distance_m": 195,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg/960px-%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Sun Yat-Sen"
   },
-  "Hampstead": {
-   "plaque": "49",
-   "person": "Alastair Sim",
-   "role": "actor",
-   "distance_m": 215,
-   "wikipedia": "https://en.wikipedia.org/wiki/Alastair_Sim",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Alastair-sim-laird-in-geordie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Alastair\nSim"
-  },
-  "Blackfriars": {
-   "plaque": "41820",
-   "person": "William Shakespeare",
-   "role": "playwright",
-   "distance_m": 224,
-   "wikipedia": "https://en.wikipedia.org/wiki/William_Shakespeare",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/960px-William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "William\nShakespeare"
-  },
-  "CrystalPalace": {
-   "plaque": "301",
-   "person": "Ira Aldridge",
-   "role": "Shakespearian actor",
-   "distance_m": 227,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ira_Aldridge",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ira_Aldridge_%281807-1867%29%2C_in_the_character_of_Othello%2C_Attributed_to_James_Northcote_%281746-1831%29.jpg/960px-Ira_Aldridge_%281807-1867%29%2C_in_the_character_of_Othello%2C_Attributed_to_James_Northcote_%281746-1831%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Ira\nAldridge"
+  "LondonFields": {
+   "plaque": "8598",
+   "person": "Elizabeth Fry",
+   "role": "prison reformer",
+   "distance_m": 199,
+   "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_Fry",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Elizabeth_Fry_-_Project_Gutenberg_etext_13103.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Elizabeth\nFry"
   },
   "Embankment": {
-   "plaque": "600",
-   "person": "David Garrick",
-   "role": "actor",
-   "distance_m": 230,
-   "wikipedia": "https://en.wikipedia.org/wiki/David_Garrick",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/David_Garrick_by_Thomas_Gainsborough.jpg/960px-David_Garrick_by_Thomas_Gainsborough.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "David\nGarrick"
-  },
-  "KingsCrossStPancras": {
-   "plaque": "57260",
-   "person": "Lewis Allan Reed",
-   "role": "rock musician",
-   "distance_m": 237,
-   "wikipedia": "https://en.wikipedia.org/wiki/Lou_Reed",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Lou_reed_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Lewis Allan\nReed"
-  },
-  "GoldhawkRoad": {
-   "plaque": "94320",
-   "person": "Larry Grayson",
-   "role": null,
-   "distance_m": 247,
-   "wikipedia": "https://en.wikipedia.org/wiki/Larry_Grayson",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/6/61/Larry_Grayson_on_Generation_Game.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Larry\nGrayson"
-  },
-  "BelsizePark": {
-   "plaque": "701",
-   "person": "David Devant",
-   "role": "magician",
-   "distance_m": 259,
-   "wikipedia": "https://en.wikipedia.org/wiki/David_Devant",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/David_Devant_magician.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "David\nDevant"
-  },
-  "SouthKensington": {
-   "plaque": "574",
-   "person": "Nigel Playfair",
-   "role": "actor-manager",
-   "distance_m": 263,
-   "wikipedia": "https://en.wikipedia.org/wiki/Nigel_Playfair",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/5/50/Nigel_Playfair.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Nigel\nPlayfair"
-  },
-  "BrentCross": {
-   "plaque": "115",
-   "person": "Harry Relph",
-   "role": "music hall comedian",
-   "distance_m": 264,
-   "wikipedia": "https://en.wikipedia.org/wiki/Little_Tich",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Little_Tich%2C_1893.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Harry Relph"
-  },
-  "Bermondsey": {
-   "plaque": "39829",
-   "person": "Paul McCartney",
-   "role": "composer",
-   "distance_m": 268,
-   "wikipedia": "https://en.wikipedia.org/wiki/Paul_McCartney",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg/960px-MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Paul\nMcCartney"
-  },
-  "MaidaVale": {
-   "plaque": "43798",
-   "person": "Alec Guinness",
-   "role": "Academy Award Winner",
-   "distance_m": 275,
-   "wikipedia": "https://en.wikipedia.org/wiki/Alec_Guinness",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sir_Alec_Guinness_Allan_Warren.jpg/960px-Sir_Alec_Guinness_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Alec\nGuinness"
+   "plaque": "59996",
+   "person": "Samuel Plimsoll",
+   "role": "inventor of the Uniform Loading Line (The Plimsoll Line)",
+   "distance_m": 199,
+   "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Plimsoll",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Samuel_Plimsoll_by_Lock_and_Whitfield.jpg/960px-Samuel_Plimsoll_by_Lock_and_Whitfield.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Samuel\nPlimsoll"
   },
   "GloucesterRoad": {
-   "plaque": "333",
-   "person": "Herbert Beerbohm Tree",
-   "role": "actor-manager",
-   "distance_m": 276,
-   "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Beerbohm_Tree",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sir_Herbert_Beerbohm_Tree.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Herbert\nBeerbohm\nTree"
+   "plaque": "514",
+   "person": "Charles Booth",
+   "role": "pioneer in social research",
+   "distance_m": 200,
+   "wikipedia": "https://en.wikipedia.org/wiki/Charles_Booth_(social_reformer)",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Portrait_of_Charles_Booth%2C_Social_Reformer_Wellcome_M0013547.jpg/960px-Portrait_of_Charles_Booth%2C_Social_Reformer_Wellcome_M0013547.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Charles\nBooth"
   },
-  "HollandPark": {
-   "plaque": "1178",
-   "person": "Dusty Springfield",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 279,
-   "wikipedia": "https://en.wikipedia.org/wiki/Dusty_Springfield",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Dusty_Springfield.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Dusty\nSpringfield"
-  },
-  "CanadaWater": {
-   "plaque": "1135",
-   "person": "Michael Caine",
-   "role": "film legend",
-   "distance_m": 286,
-   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Caine",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif/lossy-page1-960px-Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Michael\nCaine"
-  },
-  "Farringdon": {
-   "plaque": "8550",
-   "person": "Robert W. Paul",
-   "role": "cinema pioneer",
-   "distance_m": 288,
-   "wikipedia": "https://en.wikipedia.org/wiki/Robert_W._Paul",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Robert_William_Paul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Robert W.\nPaul"
-  },
-  "HydeParkCorner": {
-   "plaque": "1129",
-   "person": "Lillie Langtry",
-   "role": "actor",
-   "distance_m": 292,
-   "wikipedia": "https://en.wikipedia.org/wiki/Lillie_Langtry",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Lillie_Langtry_by_Sarony_cph.3b10327.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Lillie\nLangtry"
-  },
-  "CamdenTown": {
-   "plaque": "9236",
-   "person": "Humphrey Jennings",
-   "role": "documentary film maker",
-   "distance_m": 293,
-   "wikipedia": "https://en.wikipedia.org/wiki/Humphrey_Jennings",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Director_Humphrey_Jennings_stretches_to_touch_a_piece_of_sculpture_in_Poets%27_Corner_in_Westminster_Abbey%2C_as_he_suggests_a_shot_for_camera_operator_Chick_Fowle_of_the_Crown_Film_Unit_in_January_1941._D1861_%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Humphrey\nJennings"
-  },
-  "ShepherdsBush": {
-   "plaque": "156",
-   "person": "Albert Chevalier",
-   "role": "music hall comedian",
-   "distance_m": 299,
-   "wikipedia": "https://en.wikipedia.org/wiki/Albert_Chevalier",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Albert-Chevalier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Albert\nChevalier"
-  },
-  "HampsteadHeath": {
-   "plaque": "76511",
-   "person": "Monty Python",
-   "role": "film maker",
-   "distance_m": 300,
-   "wikipedia": "https://en.wikipedia.org/wiki/Monty_Python",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/All_six_members_of_Monty_Python_in_1978.jpg/960px-All_six_members_of_Monty_Python_in_1978.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Monty\nPython"
-  },
-  "NineElms": {
-   "plaque": "83362",
-   "person": "Dus\u00e9 Mohamed Ali",
-   "role": "journalist",
-   "distance_m": 304,
-   "wikipedia": "https://en.wikipedia.org/wiki/Dus\u00e9_Mohamed_Ali",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Duse_Mohamed.png/960px-Duse_Mohamed.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Dus\u00e9\nMohamed Ali"
+  "WestbournePark": {
+   "plaque": "28",
+   "person": "Vallabhbhai Patel",
+   "role": "Indian statesman",
+   "distance_m": 200,
+   "wikipedia": "https://en.wikipedia.org/wiki/Vallabhbhai_Patel",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sardar_patel_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Vallabhbhai\nPatel"
   },
   "CharingCross": {
-   "plaque": "40673",
-   "person": "John Maria Gatti ",
-   "role": "theatre owner",
-   "distance_m": 304,
-   "wikipedia": "https://en.wikipedia.org/wiki/John_Maria_Gatti",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Site_of_the_Adelphi_Theatre_Restaurant_owned_by_the_Swiss-Italian_Gatti_family.jpg/960px-Site_of_the_Adelphi_Theatre_Restaurant_owned_by_the_Swiss-Italian_Gatti_family.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "John Maria\nGatti"
+   "plaque": "78296",
+   "person": "William Alexander",
+   "role": "judge",
+   "distance_m": 211,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "William\nAlexander"
   },
-  "MarbleArch": {
-   "plaque": "59809",
-   "person": "Lily Elsie",
+  "MorningtonCrescent": {
+   "plaque": "31036",
+   "person": "Peggy Duff",
+   "role": "Councillor",
+   "distance_m": 212,
+   "wikipedia": "https://en.wikipedia.org/wiki/Peggy_Duff",
+   "person_image": null,
+   "label": "Peggy Duff"
+  },
+  "PiccadillyCircus": {
+   "plaque": "200",
+   "person": "Nancy Astor",
+   "role": "first woman to sit in Parliament",
+   "distance_m": 214,
+   "wikipedia": "https://en.wikipedia.org/wiki/Nancy_Astor,_Viscountess_Astor",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Nancy-Astor-Viscountess-Astor.jpg/960px-Nancy-Astor-Viscountess-Astor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Nancy Astor"
+  },
+  "Barbican": {
+   "plaque": "40534",
+   "person": "Wat Tyler",
    "role": null,
-   "distance_m": 306,
-   "wikipedia": "https://en.wikipedia.org/wiki/Lily_Elsie",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lily_Elsie_%28Mrs_Bullough%29_by_Sir_James_Jebusa_Shannon.jpg/960px-Lily_Elsie_%28Mrs_Bullough%29_by_Sir_James_Jebusa_Shannon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Lily Elsie"
+   "distance_m": 214,
+   "wikipedia": "https://en.wikipedia.org/wiki/Wat_Tyler",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/DeathWatTyler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Wat Tyler"
   },
-  "Angel": {
-   "plaque": "54869",
+  "EdgwareRoad_940GZZLUERC": {
+   "plaque": "53984",
+   "person": "Octavia Hill",
+   "role": "housing reformer",
+   "distance_m": 214,
+   "wikipedia": "https://en.wikipedia.org/wiki/Octavia_Hill",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Octavia-Hill-by-Sargent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Octavia\nHill"
+  },
+  "Marylebone": {
+   "plaque": "158",
+   "person": "Emma Cons",
+   "role": "philanthropist",
+   "distance_m": 215,
+   "wikipedia": "https://en.wikipedia.org/wiki/Emma_Cons",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Emma-Cons-1897.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Emma Cons"
+  },
+  "HollandPark": {
+   "plaque": "81",
+   "person": "Evelyn Underhill",
+   "role": "Christian philosopher",
+   "distance_m": 215,
+   "wikipedia": "https://en.wikipedia.org/wiki/Evelyn_Underhill",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Evelyn_Underhill_1926.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Evelyn\nUnderhill"
+  },
+  "Highgate": {
+   "plaque": "52824",
+   "person": "Cy Grant",
+   "role": "activist",
+   "distance_m": 218,
+   "wikipedia": "https://en.wikipedia.org/wiki/Cy_Grant",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Cy_Grant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Cy Grant"
+  },
+  "Wanstead": {
+   "plaque": "10425",
+   "person": "James Bradley",
+   "role": "astronomer",
+   "distance_m": 220,
+   "wikipedia": "https://en.wikipedia.org/wiki/James_Bradley",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/James_Bradley_by_Thomas_Hudson.jpg/960px-James_Bradley_by_Thomas_Hudson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "James\nBradley"
+  },
+  "Euston": {
+   "plaque": "53448",
+   "person": "Basil Jellicoe",
+   "role": null,
+   "distance_m": 223,
+   "wikipedia": "https://en.wikipedia.org/wiki/Basil_Jellicoe",
+   "person_image": null,
+   "label": "Basil\nJellicoe"
+  },
+  "Victoria": {
+   "plaque": "26",
+   "person": "Frederick Edwin Smith",
+   "role": "lawyer",
+   "distance_m": 227,
+   "wikipedia": "https://en.wikipedia.org/wiki/F._E._Smith,_1st_Earl_of_Birkenhead",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1stEarlOfBirkenhead.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Frederick\nEdwin Smith"
+  },
+  "SouthKensington": {
+   "plaque": "296",
+   "person": "Henry Cole",
+   "role": "campaigner",
+   "distance_m": 227,
+   "wikipedia": "https://en.wikipedia.org/wiki/Henry_Cole_(inventor)",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Henry_Cole%2C_Lock_%26_Whitfield_woodburytype%2C_1876-84.jpg/960px-Henry_Cole%2C_Lock_%26_Whitfield_woodburytype%2C_1876-84.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Henry Cole"
+  },
+  "Pimlico": {
+   "plaque": "9194",
+   "person": "William Morris Hughes",
+   "role": "Prime Minister of Australia",
+   "distance_m": 229,
+   "wikipedia": "https://en.wikipedia.org/wiki/Billy_Hughes",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Billy_Hughes_1919.jpg/960px-Billy_Hughes_1919.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "William\nMorris\nHughes"
+  },
+  "LadbrokeGrove": {
+   "plaque": "4188",
+   "person": "Amy Ashwood Garvey",
+   "role": "feminist",
+   "distance_m": 233,
+   "wikipedia": "https://en.wikipedia.org/wiki/Amy_Ashwood_Garvey",
+   "person_image": null,
+   "label": "Amy Ashwood\nGarvey"
+  },
+  "Wapping": {
+   "plaque": "53790",
+   "person": "Charles Fuge Lowder",
+   "role": "vicar",
+   "distance_m": 238,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Charles\nFuge Lowder"
+  },
+  "DalstonKingsland": {
+   "plaque": "11041",
+   "person": "Diana",
+   "role": "Princess of Wales",
+   "distance_m": 247,
+   "wikipedia": "https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Diana"
+  },
+  "Pinner": {
+   "plaque": "43784",
+   "person": "William Barber",
+   "role": "judge",
+   "distance_m": 248,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "William\nBarber"
+  },
+  "Paddington": {
+   "plaque": "404",
+   "person": "Susan Lawrence",
+   "role": "social reformer",
+   "distance_m": 258,
+   "wikipedia": "https://en.wikipedia.org/wiki/Susan_Lawrence",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Susan_Lawrence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Susan\nLawrence"
+  },
+  "Hampstead": {
+   "plaque": "63795",
+   "person": "Jean Moulin",
+   "role": "French Resistance agent",
+   "distance_m": 264,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jean_Moulin",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Moulin_Harcourt_1937.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Jean Moulin"
+  },
+  "LeytonstoneHighRoad": {
+   "plaque": "41100",
+   "person": "Mary Fletcher",
+   "role": "deaconess",
+   "distance_m": 281,
+   "wikipedia": "https://en.wikipedia.org/wiki/Mary_Fletcher_(preacher)",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Mary_Bosanquet_Fletcher.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Mary\nFletcher"
+  },
+  "UpperHolloway": {
+   "plaque": "8248",
+   "person": "Marie Stopes",
+   "role": "writer",
+   "distance_m": 282,
+   "wikipedia": "https://en.wikipedia.org/wiki/Marie_Stopes",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Marie_Stopes_at_the_time_of_the_marriage_with_Mr._H.V._Roe._Wellcome_M0017375_%28cropped%29.jpg/960px-Marie_Stopes_at_the_time_of_the_marriage_with_Mr._H.V._Roe._Wellcome_M0017375_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Marie\nStopes"
+  },
+  "BromleyByBow": {
+   "plaque": "319",
+   "person": "Mahatma Gandhi",
+   "role": "law student",
+   "distance_m": 286,
+   "wikipedia": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/960px-Mahatma-Gandhi%2C_studio%2C_1931.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Mahatma\nGandhi"
+  },
+  "KingsCrossStPancras": {
+   "plaque": "53267",
+   "person": "W. Whitelock",
+   "role": "churchwarden",
+   "distance_m": 287,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "W.\nWhitelock"
+  },
+  "Temple": {
+   "plaque": "31582",
+   "person": "Emmeline Pankhurst",
+   "role": "founder of the Suffragette Movement",
+   "distance_m": 290,
+   "wikipedia": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Emmeline_Pankhurst%2C_seated_%281913%29.jpg/960px-Emmeline_Pankhurst%2C_seated_%281913%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Emmeline\nPankhurst"
+  },
+  "StamfordBrook": {
+   "plaque": "4182",
+   "person": "Constance Winifred MacDonald",
+   "role": "community activist",
+   "distance_m": 290,
+   "wikipedia": "https://en.wikipedia.org/wiki/Connie_Mark",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/6/66/Connie_Mark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Constance\nWinifred\nMacDonald"
+  },
+  "LatimerRoad": {
+   "plaque": "54699",
+   "person": "Reginald Rowe",
+   "role": "benefactor",
+   "distance_m": 296,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Reginald\nRowe"
+  },
+  "ChalkFarm": {
+   "plaque": "52072",
+   "person": "Bhimrao Ramji Ambedkar",
+   "role": "campaigner for social justice",
+   "distance_m": 302,
+   "wikipedia": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Dr._Bhimrao_Ambedkar_%28lighting%29.jpg/960px-Dr._Bhimrao_Ambedkar_%28lighting%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Bhimrao\nRamji\nAmbedkar"
+  },
+  "WarwickAvenue": {
+   "plaque": "314",
+   "person": "Lokamanya Tilak",
+   "role": "Indian patriot",
+   "distance_m": 309,
+   "wikipedia": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Bal_Gangadhar_Tilak_%281856-1920%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Lokamanya\nTilak"
+  },
+  "ActonTown": {
+   "plaque": "10012",
+   "person": "Richard White",
+   "role": "lawyer",
+   "distance_m": 321,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Richard\nWhite"
+  },
+  "Richmond": {
+   "plaque": "13",
+   "person": "Virginia Woolf",
+   "role": "founder of the Hogarth Press",
+   "distance_m": 322,
+   "wikipedia": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg/960px-George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Virginia\nWoolf"
+  },
+  "CuttySarkForMaritimeGreenwich": {
+   "plaque": "54742",
+   "person": "Fela Kuti",
+   "role": "musician",
+   "distance_m": 328,
+   "wikipedia": "https://en.wikipedia.org/wiki/Fela_Kuti",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Fela_Kuti_circa_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Fela Kuti"
+  },
+  "Bayswater": {
+   "plaque": "9149",
+   "person": "Alice Meynell",
+   "role": "poet",
+   "distance_m": 331,
+   "wikipedia": "https://en.wikipedia.org/wiki/Alice_Meynell",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Alice_Meynell_7.jpg/960px-Alice_Meynell_7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Alice\nMeynell"
+  },
+  "CaledonianRoad": {
+   "plaque": "8243",
+   "person": "Jim Veal",
+   "role": "Chairman of the Tenants & Residents Association",
+   "distance_m": 346,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jim_Veal",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jim_Veal_1926.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Jim Veal"
+  },
+  "PeckhamRye": {
+   "plaque": "53764",
+   "person": "William Bengo Collyer",
+   "role": "congregationalist",
+   "distance_m": 361,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Bengo'_Collyer",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/William_Bengo_Collyer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "William\nBengo\nCollyer"
+  },
+  "ElephantCastle": {
+   "plaque": "3826",
+   "person": "Peter Tatchell",
+   "role": "campaigner for human rights",
+   "distance_m": 362,
+   "wikipedia": "https://en.wikipedia.org/wiki/Peter_Tatchell",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Peter_Tatchell_-_Red_Wall_-_8by10_-_2016-10-15.jpg/960px-Peter_Tatchell_-_Red_Wall_-_8by10_-_2016-10-15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Peter\nTatchell"
+  },
+  "PengeWest": {
+   "plaque": "57354",
+   "person": "Dadabhai Naoroji",
+   "role": "1st Asian elected to the House of Commons",
+   "distance_m": 369,
+   "wikipedia": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dadabhai_Naoroji_1889.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Dadabhai\nNaoroji"
+  },
+  "OldStreet": {
+   "plaque": "8588",
+   "person": "Lewis Burtt",
+   "role": "founder of Hoxton Market Christian Mission",
+   "distance_m": 376,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Lewis Burtt"
+  },
+  "MaidaVale": {
+   "plaque": "12",
+   "person": "David Ben-Gurion",
+   "role": "1st Prime Minister of Israel",
+   "distance_m": 378,
+   "wikipedia": "https://en.wikipedia.org/wiki/David_Ben-Gurion",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/David_Ben-Gurion_%28D597-087%29.jpg/960px-David_Ben-Gurion_%28D597-087%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "David Ben-\nGurion"
+  },
+  "ShoreditchHighStreet": {
+   "plaque": "254",
+   "person": "Fowell Buxton",
+   "role": "anti-slavery campaigner",
+   "distance_m": 378,
+   "wikipedia": "https://en.wikipedia.org/wiki/Fowell_Buxton",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/36/SirThomasBuxton1stBt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Fowell\nBuxton"
+  },
+  "NottingHillGate": {
+   "plaque": "355",
+   "person": "Wilson Carlile",
+   "role": "founder of the Church Army",
+   "distance_m": 381,
+   "wikipedia": "https://en.wikipedia.org/wiki/Wilson_Carlile",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Wilson_Carlile%2C_ca._1910%E2%80%9315.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Wilson\nCarlile"
+  },
+  "CaledonianRoadBarnsbury": {
+   "plaque": "8239",
+   "person": "Edith Margaret Garrud",
+   "role": "Suffragette",
+   "distance_m": 382,
+   "wikipedia": "https://en.wikipedia.org/wiki/Edith_Garrud",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Edith_Garrud_and_a_Policeman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Edith\nMargaret\nGarrud"
+  },
+  "ColliersWood": {
+   "plaque": "10418",
+   "person": "William Morris",
+   "role": "poet",
+   "distance_m": 389,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Morris",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/William_Morris_age_53.jpg/960px-William_Morris_age_53.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "William\nMorris"
+  },
+  "EdgwareRoad_940GZZLUERB": {
+   "plaque": "3173",
+   "person": "Henry Sylvester Williams",
+   "role": "anti-slavery campaigner",
+   "distance_m": 391,
+   "wikipedia": "https://en.wikipedia.org/wiki/Henry_Sylvester_Williams",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/97/S._Williams_1905.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Henry\nSylvester\nWilliams"
+  },
+  "RavenscourtPark": {
+   "plaque": "54810",
+   "person": "William Craft",
+   "role": "anti-slavery campaigner",
+   "distance_m": 392,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "William\nCraft"
+  },
+  "Maryland": {
+   "plaque": "10556",
+   "person": "Gerard Manley Hopkins",
+   "role": "poet",
+   "distance_m": 402,
+   "wikipedia": "https://en.wikipedia.org/wiki/Gerard_Manley_Hopkins",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/7/72/GerardManleyHopkins.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Gerard\nManley\nHopkins"
+  },
+  "HackneyCentral": {
+   "plaque": "620",
+   "person": "Joseph Priestley",
+   "role": "scientist",
+   "distance_m": 403,
+   "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Joseph_Priestley_%28NPG%29.jpg/960px-Joseph_Priestley_%28NPG%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Joseph\nPriestley"
+  },
+  "BowChurch": {
+   "plaque": "5404",
+   "person": "Annie Besant",
+   "role": "social reformer",
+   "distance_m": 403,
+   "wikipedia": "https://en.wikipedia.org/wiki/Annie_Besant",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Annie_Besant_-_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Annie\nBesant"
+  },
+  "Hoxton": {
+   "plaque": "8586",
+   "person": "Charles Bradlaugh",
+   "role": "political activist",
+   "distance_m": 406,
+   "wikipedia": "https://en.wikipedia.org/wiki/Charles_Bradlaugh",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Charles_Bradlaugh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Charles\nBradlaugh"
+  },
+  "GoldersGreen": {
+   "plaque": "42502",
+   "person": "Mary Macarthur",
+   "role": "Trade unionist",
+   "distance_m": 406,
+   "wikipedia": "https://en.wikipedia.org/wiki/Mary_Macarthur",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mary_Macarthur.jpg/960px-Mary_Macarthur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Mary\nMacarthur"
+  },
+  "GoldhawkRoad": {
+   "plaque": "280",
+   "person": "Sri Aurobindo",
+   "role": "Indian spiritual leader",
+   "distance_m": 409,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sri_Aurobindo",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sri_aurobindo.jpg/960px-Sri_aurobindo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Sri\nAurobindo"
+  },
+  "CanadaWater": {
+   "plaque": "1137",
+   "person": "Richard Carr Gomm",
+   "role": "social reformer",
+   "distance_m": 410,
+   "wikipedia": "https://en.wikipedia.org/wiki/Richard_Carr-Gomm",
+   "person_image": null,
+   "label": "Richard\nCarr Gomm"
+  },
+  "Monument": {
+   "plaque": "6242",
+   "person": "William Dockwra",
+   "role": "founder of the London Penny Post",
+   "distance_m": 420,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Dockwra",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Examples_of_Dockwra_postal_markings.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "William\nDockwra"
+  },
+  "Sydenham": {
+   "plaque": "10127",
+   "person": "Eleanor Marx",
+   "role": null,
+   "distance_m": 420,
+   "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Marx",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Mrs_Eleanor_Marx_Aveling%2C_daughter_of_Karl_Marx.jpg/960px-Mrs_Eleanor_Marx_Aveling%2C_daughter_of_Karl_Marx.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Eleanor\nMarx"
+  },
+  "Oval": {
+   "plaque": "59354",
+   "person": "Claudia Jones",
+   "role": "founder of Britain\u2019s first African Caribbean Carnival",
+   "distance_m": 423,
+   "wikipedia": "https://en.wikipedia.org/wiki/Claudia_Jones",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Claudia_Jones_1948_-_Cropped.jpg/960px-Claudia_Jones_1948_-_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Claudia\nJones"
+  },
+  "Blackfriars": {
+   "plaque": "6360",
+   "person": "Richard Cobden",
+   "role": "pioneer of free trade",
+   "distance_m": 427,
+   "wikipedia": "https://en.wikipedia.org/wiki/Richard_Cobden",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Hon._Richard_Corden%2C_M.P_-_NARA_-_528678.jpg/960px-Hon._Richard_Corden%2C_M.P_-_NARA_-_528678.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Richard\nCobden"
+  },
+  "HydeParkCorner": {
+   "plaque": "4260",
+   "person": "Pasquale Paoli",
+   "role": "Corsican Army General",
+   "distance_m": 437,
+   "wikipedia": "https://en.wikipedia.org/wiki/Pasquale_Paoli",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Portrait_de_Pascal_Paoli_-_William_BEECHEY.jpg/960px-Portrait_de_Pascal_Paoli_-_William_BEECHEY.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Pasquale\nPaoli"
+  },
+  "SevenKings": {
+   "plaque": "54853",
+   "person": "Kathleen Lonsdale",
+   "role": null,
+   "distance_m": 441,
+   "wikipedia": "https://en.wikipedia.org/wiki/Kathleen_Lonsdale",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kathleen_Yardley_Lonsdale_%281903-1971%29.jpg/960px-Kathleen_Yardley_Lonsdale_%281903-1971%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Kathleen\nLonsdale"
+  },
+  "Canonbury": {
+   "plaque": "8247",
+   "person": "James Hudson Taylor",
+   "role": "China Inland Mission founder",
+   "distance_m": 447,
+   "wikipedia": "https://en.wikipedia.org/wiki/Hudson_Taylor",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/HudsonTaylorin1893.jpg/960px-HudsonTaylorin1893.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "James\nHudson\nTaylor"
+  },
+  "HonorOakPark": {
+   "plaque": "4394",
+   "person": "Jim Connell",
+   "role": null,
+   "distance_m": 448,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jim_Connell",
+   "person_image": null,
+   "label": "Jim Connell"
+  },
+  "Edgware": {
+   "plaque": "42738",
+   "person": "James Brydges",
+   "role": "1st Duke of Chandos",
+   "distance_m": 450,
+   "wikipedia": "https://en.wikipedia.org/wiki/James_Brydges,_1st_Duke_of_Chandos",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/James_Brydges%2C_1st_Duke_of_Chandos_by_Michael_Dahl.jpg/960px-James_Brydges%2C_1st_Duke_of_Chandos_by_Michael_Dahl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "James\nBrydges"
+  },
+  "SouthEaling": {
+   "plaque": "76080",
+   "person": "Odette Hallowes",
+   "role": "Special Operations Executive Agent",
+   "distance_m": 465,
+   "wikipedia": "https://en.wikipedia.org/wiki/Odette_Hallowes",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Odette_Sansom.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Odette\nHallowes"
+  },
+  "PutneyBridge": {
+   "plaque": "7257",
+   "person": "Hugh Jenkins",
+   "role": "Privy Counsellor",
+   "distance_m": 499,
+   "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Jenkins,_Baron_Jenkins_of_Putney",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/5/58/Hugh-Gater-Jenkins-Baron-Jenkins-of-Putney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Hugh\nJenkins"
+  },
+  "HighburyIslington": {
+   "plaque": "8003",
+   "person": "Charles W. Bowerman",
+   "role": "veteran of the printing trade union movement",
+   "distance_m": 502,
+   "wikipedia": "https://en.wikipedia.org/wiki/C._W._Bowerman",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Charles_William_Bowerman_in_1917_looking_at_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Charles W.\nBowerman"
+  },
+  "Homerton": {
+   "plaque": "40333",
+   "person": "Maria Dickin",
+   "role": "Commander of the Most Excellent Order of the British Empire",
+   "distance_m": 503,
+   "wikipedia": "https://en.wikipedia.org/wiki/Maria_Dickin",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/a/aa/Maria_Dickin_1950.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Maria\nDickin"
+  },
+  "Southgate": {
+   "plaque": "6440",
+   "person": "John Bradshaw",
+   "role": "benefactor",
+   "distance_m": 533,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "John\nBradshaw"
+  },
+  "Kilburn": {
+   "plaque": "73926",
+   "person": "Una Marson",
+   "role": "poet",
+   "distance_m": 552,
+   "wikipedia": "https://en.wikipedia.org/wiki/Una_Marson",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Una_Marson_-_BBC_-_WWII.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Una Marson"
+  },
+  "WhiteHartLane": {
+   "plaque": "6452",
+   "person": "John Williams",
+   "role": "missionary",
+   "distance_m": 563,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Williams_(missionary)",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/The_Rev._John_Williams%2C_the_Martyr_of_Erromanga%2C_with_a_landscape_of_the_Mission_House_and_grounds_of_Rarotonga.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "John\nWilliams"
+  },
+  "UptonPark": {
+   "plaque": "449",
+   "person": "Will Thorne",
+   "role": "trade union leader",
+   "distance_m": 566,
+   "wikipedia": "https://en.wikipedia.org/wiki/Will_Thorne",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/WillThorne.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Will Thorne"
+  },
+  "QueensRoadPeckham": {
+   "plaque": "55141",
+   "person": "David Stuart Sheppard",
+   "role": "cricketer",
+   "distance_m": 567,
+   "wikipedia": "https://en.wikipedia.org/wiki/David_Sheppard",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/d/d4/Bishop-David-Sheppard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "David\nStuart\nSheppard"
+  },
+  "SevenSisters": {
+   "plaque": "40503",
+   "person": "Bernie Grant",
+   "role": "Trade unionist",
+   "distance_m": 581,
+   "wikipedia": "https://en.wikipedia.org/wiki/Bernie_Grant",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/d/da/Bernie_Grant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Bernie\nGrant"
+  },
+  "ClaphamJunction": {
+   "plaque": "77889",
+   "person": "Jeanie Senior",
+   "role": "civil servant",
+   "distance_m": 652,
+   "wikipedia": "https://en.wikipedia.org/wiki/Jane_Senior",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Jane_Senior.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Jeanie\nSenior"
+  },
+  "Haggerston": {
+   "plaque": "10432",
+   "person": "Laurence Brown",
+   "role": "Police Constable",
+   "distance_m": 656,
+   "wikipedia": "https://en.wikipedia.org/wiki/Laurie_Brown_(bishop)",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Memorial_to_Laurence_Ambrose_Brown_in_Birmingham_Cathedral.jpg/960px-Memorial_to_Laurence_Ambrose_Brown_in_Birmingham_Cathedral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Laurence\nBrown"
+  },
+  "Lewisham": {
+   "plaque": "10365",
+   "person": "Edward Owen Greening",
+   "role": "Governor of Jersey",
+   "distance_m": 665,
+   "wikipedia": "https://en.wikipedia.org/wiki/Edward_Owen_Greening",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Edward_Owen_Greening_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Edward Owen\nGreening"
+  },
+  "Archway": {
+   "plaque": "169",
+   "person": "Vinayak Damodar Savarkar",
+   "role": "Indian patriot",
+   "distance_m": 702,
+   "wikipedia": "https://en.wikipedia.org/wiki/Vinayak_Damodar_Savarkar",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Swatyantra_Vir_Savarkar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Vinayak\nDamodar\nSavarkar"
+  },
+  "EdmontonGreen": {
+   "plaque": "6494",
+   "person": "Charles Coward",
+   "role": "rescuer of prisoners from Auschwitz",
+   "distance_m": 754,
+   "wikipedia": "https://en.wikipedia.org/wiki/Charles_Coward",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/8/8b/Coward-bogarde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Charles\nCoward"
+  },
+  "HackneyDowns": {
+   "plaque": "8596",
+   "person": "John Howard",
+   "role": "prison reformer",
+   "distance_m": 765,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Howard_(prison_reformer)",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/John_Howard_by_Mather_Brown.jpg/960px-John_Howard_by_Mather_Brown.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "John Howard"
+  },
+  "HighBarnet": {
+   "plaque": "10020",
+   "person": "William Cattley",
+   "role": "botanist",
+   "distance_m": 788,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Cattley",
+   "person_image": null,
+   "label": "William\nCattley"
+  },
+  "ClaphamSouth": {
+   "plaque": "124",
+   "person": "Charles Spurgeon",
+   "role": "preacher",
+   "distance_m": 808,
+   "wikipedia": "https://en.wikipedia.org/wiki/Charles_Spurgeon",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Charles_Haddon_Spurgeon_by_Alexander_Melville.jpg/960px-Charles_Haddon_Spurgeon_by_Alexander_Melville.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Charles\nSpurgeon"
+  },
+  "SouthWimbledon": {
+   "plaque": "79439",
+   "person": "Rose Lamartine Yates",
+   "role": "Suffragette",
+   "distance_m": 811,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Rose\nLamartine\nYates"
+  },
+  "Hammersmith": {
+   "plaque": "9563",
+   "person": "Morgan Phillips",
+   "role": "politician",
+   "distance_m": 842,
+   "wikipedia": "https://en.wikipedia.org/wiki/Morgan_Phillips",
+   "person_image": null,
+   "label": "Morgan\nPhillips"
+  },
+  "StokeNewington": {
+   "plaque": "50670",
+   "person": "Joseph Beck",
+   "role": "Chairman of the Clissold Park Preservation Committee",
+   "distance_m": 886,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Joseph Beck"
+  },
+  "ShepherdsBushMarket": {
+   "plaque": "9926",
+   "person": "Denis Pritt",
+   "role": "socialist",
+   "distance_m": 898,
+   "wikipedia": "https://en.wikipedia.org/wiki/Denis_Pritt",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bundesarchiv_Bild_183-B0708-0014-010%2C_Oberstes_Gericht%2C_Globke-Prozess%2C_Denis_Nowell_Pritt_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Denis Pritt"
+  },
+  "WoodStreet": {
+   "plaque": "163",
+   "person": "Sol Plaatje",
+   "role": "campaigner for African rights",
+   "distance_m": 919,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sol_Plaatje",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sol_Plaatje_002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Sol Plaatje"
+  },
+  "SilverStreet": {
+   "plaque": "6414",
+   "person": "Gladys Aylward",
+   "role": "missionary",
+   "distance_m": 942,
+   "wikipedia": "https://en.wikipedia.org/wiki/Gladys_Aylward",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Gladys_Aylward.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Gladys\nAylward"
+  },
+  "MansionHouse": {
+   "plaque": "5078",
+   "person": "Thomas a Becket",
+   "role": "Saint",
+   "distance_m": 251,
+   "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Becket",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/London._British_Library%2C_Cotton_MS_Claudius_B_II._f.341r_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Thomas a\nBecket"
+  },
+  "TowerGateway": {
+   "plaque": "52359",
+   "person": "Arthur Elphinstone",
+   "role": "6th Lord Balmerino",
+   "distance_m": 277,
+   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Elphinstone,_6th_Lord_Balmerino",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Arthur_Elphinstone%2C_6th_Lord_Balmerinoch_-_Project_Gutenberg_eText_20948.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Arthur\nElphinstone"
+  },
+  "Farringdon": {
+   "plaque": "6370",
+   "person": "William Wallace",
+   "role": "Scottish patriot",
+   "distance_m": 352,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Wallace",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/WilliamWallaceByDavidofBuchan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "William\nWallace"
+  },
+  "LondonBridge": {
+   "plaque": "9965",
+   "person": "John Marshall",
+   "role": "founder of Marshall's Charity",
+   "distance_m": 363,
+   "wikipedia": "https://en.wikipedia.org/wiki/John_Marshall",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg/960px-John_Marshall_by_Henry_Inman%2C_1832.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "John\nMarshall"
+  },
+  "BaronsCourt": {
+   "plaque": "58727",
+   "person": "Emily Davison",
+   "role": "Suffragette",
+   "distance_m": 462,
+   "wikipedia": "https://en.wikipedia.org/wiki/Emily_Davison",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Emily_Wilding_Davison_by_Andrew_William_Dron.jpg/960px-Emily_Wilding_Davison_by_Andrew_William_Dron.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Emily\nDavison"
+  },
+  "LancasterGate": {
+   "plaque": "9146",
+   "person": "Percy Dearmer",
+   "role": "priest",
+   "distance_m": 519,
+   "wikipedia": "https://en.wikipedia.org/wiki/Percy_Dearmer",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Percy_Dearmer_c._1890.jpg/960px-Percy_Dearmer_c._1890.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Percy\nDearmer"
+  },
+  "Greenwich": {
+   "plaque": "417",
+   "person": "Benjamin Waugh",
+   "role": "founder of the National Society for the Prevention of Cruelty to Children",
+   "distance_m": 528,
+   "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Waugh",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/BenjaminWaugh2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Benjamin\nWaugh"
+  },
+  "EarlsCourt": {
+   "plaque": "5406",
+   "person": "Beatrix Potter",
+   "role": "author",
+   "distance_m": 534,
+   "wikipedia": "https://en.wikipedia.org/wiki/Beatrix_Potter",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Beatrix_Potter_by_King_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Beatrix\nPotter"
+  },
+  "Shadwell": {
+   "plaque": "418",
+   "person": "Lincoln Stanhope Wainright",
+   "role": "Vicar of St Peter's, London Docks",
+   "distance_m": 614,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "Lincoln\nStanhope\nWainright"
+  },
+  "ClaphamNorth": {
+   "plaque": "56604",
+   "person": "C\u00e9cile Nobrega",
+   "role": "educator",
+   "distance_m": 623,
+   "wikipedia": "https://en.wikipedia.org/wiki/C\u00e9cile_Nobrega",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/c/cc/C%C3%A9cile_Nobrega.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "C\u00e9cile\nNobrega"
+  },
+  "KentishTown": {
+   "plaque": "470",
+   "person": "Frances Buss",
+   "role": "pioneer of education for women",
+   "distance_m": 631,
+   "wikipedia": "https://en.wikipedia.org/wiki/Frances_Buss",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Frances_Mary_Buss.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Frances\nBuss"
+  },
+  "KentishTownWest": {
+   "plaque": "31024",
+   "person": "Karl Marx",
+   "role": "Communist revolutionary",
+   "distance_m": 636,
+   "wikipedia": "https://en.wikipedia.org/wiki/Karl_Marx",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png/960px-Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Karl Marx"
+  },
+  "SwissCottage": {
+   "plaque": "614",
+   "person": "H. N. Brailsford",
+   "role": "writer",
+   "distance_m": 672,
+   "wikipedia": "https://en.wikipedia.org/wiki/H._N._Brailsford",
+   "person_image": "https://upload.wikimedia.org/wikipedia/en/d/d7/H._N._Brailsford.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "H. N.\nBrailsford"
+  },
+  "HampsteadHeath": {
+   "plaque": "29",
+   "person": "Henry Hyndman",
+   "role": "socialist leader",
+   "distance_m": 716,
+   "wikipedia": "https://en.wikipedia.org/wiki/Henry_Hyndman",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hyndman-Henry.jpg/960px-Hyndman-Henry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Henry\nHyndman"
+  },
+  "ClaphamHighStreet": {
+   "plaque": "698",
+   "person": "William Wilberforce",
+   "role": "statesman",
+   "distance_m": 785,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Wilberforce",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/William_wilberforce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "William\nWilberforce"
+  },
+  "CamdenTown": {
+   "plaque": "10091",
+   "person": "V. K. Krishna Menon",
+   "role": "campaigner for Indian Independence",
+   "distance_m": 822,
+   "wikipedia": "https://en.wikipedia.org/wiki/V._K._Krishna_Menon",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/83/V._K._Krishna_Menon_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "V. K.\nKrishna\nMenon"
+  },
+  "StJohnsWood": {
+   "plaque": "594",
+   "person": "Thomas Cochrane",
+   "role": "Member of Parliament",
+   "distance_m": 842,
+   "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Cochrane,_10th_Earl_of_Dundonald",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Lord_Cochrane%2C_by_James_Ramsay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Thomas\nCochrane"
+  },
+  "EalingBroadway": {
+   "plaque": "1300",
+   "person": "Anne Isabella Milbanke",
+   "role": "11th Baroness Wentworth",
+   "distance_m": 970,
+   "wikipedia": "https://en.wikipedia.org/wiki/Lady_Byron",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Annabella_Byron_%281792-1860%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Anne\nIsabella\nMilbanke"
+  },
+  "CannonStreet": {
+   "plaque": "50846",
+   "person": "William Lambe",
+   "role": "public benefactor",
+   "distance_m": 479,
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Lambe_(philanthropist)",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Effigy_of_William_Lambe%2C_St_James%27s_Church%2C_Islington.JPG/960px-Effigy_of_William_Lambe%2C_St_James%27s_Church%2C_Islington.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "William\nLambe"
+  },
+  "LiverpoolStreet": {
+   "plaque": "10026",
+   "person": "Manny Shinwell",
+   "role": "politician",
+   "distance_m": 521,
+   "wikipedia": "https://en.wikipedia.org/wiki/Manny_Shinwell",
+   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Emanuel_Shinwel_HU_059765.jpg/960px-Emanuel_Shinwel_HU_059765.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "label": "Manny\nShinwell"
+  },
+  "KilburnPark": {
+   "plaque": "3029",
+   "person": "Vera Brittain",
+   "role": "writer",
+   "distance_m": 836,
+   "wikipedia": "https://en.wikipedia.org/wiki/Vera_Brittain",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vera_Brittain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Vera\nBrittain"
+  },
+  "WestBrompton": {
+   "plaque": "6296",
+   "person": "William Thomas Du Boulay",
+   "role": "cleric",
+   "distance_m": 870,
+   "wikipedia": null,
+   "person_image": null,
+   "label": "William\nThomas Du\nBoulay"
+  },
+  "Bermondsey": {
+   "plaque": "51242",
    "person": "Derek Jarman",
    "role": "film director",
-   "distance_m": 311,
+   "distance_m": 885,
    "wikipedia": "https://en.wikipedia.org/wiki/Derek_Jarman",
    "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Derek_Jarman_%28cropped%29.jpg/960px-Derek_Jarman_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "label": "Derek\nJarman"
   },
-  "Waterloo": {
-   "plaque": "49085",
-   "person": "Mona Inglesby",
-   "role": "prima ballerina",
-   "distance_m": 323,
-   "wikipedia": "https://en.wikipedia.org/wiki/Mona_Inglesby",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Inglesby_as_Giselle_43.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Mona\nInglesby"
-  },
-  "SloaneSquare": {
-   "plaque": "9012",
-   "person": "No\u00ebl Coward",
-   "role": "songwriter",
-   "distance_m": 324,
-   "wikipedia": "https://en.wikipedia.org/wiki/No\u00ebl_Coward",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Noel_Coward_Allan_warren_edit_1.jpg/960px-Noel_Coward_Allan_warren_edit_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "No\u00ebl Coward"
-  },
-  "BowRoad": {
-   "plaque": "7444",
-   "person": "Charles Coborn",
-   "role": "music hall singer",
-   "distance_m": 326,
-   "wikipedia": "https://en.wikipedia.org/wiki/Charles_Coborn",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/1892_Charles_Coborn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Charles\nCoborn"
-  },
-  "Westminster": {
-   "plaque": "2044",
-   "person": "Ignatius Sancho",
-   "role": "writer",
-   "distance_m": 329,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ignatius_Sancho",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ignatius_Sancho%2C_1768.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Ignatius\nSancho"
-  },
-  "ElversonRoad": {
-   "plaque": "9724",
-   "person": "Cecil Hepworth",
-   "role": "film pioneer",
-   "distance_m": 333,
-   "wikipedia": "https://en.wikipedia.org/wiki/Cecil_Hepworth",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cecil_M._Hepworth_1915.jpg/960px-Cecil_M._Hepworth_1915.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Cecil\nHepworth"
-  },
-  "LambethNorth": {
-   "plaque": "9721",
-   "person": "Philip Ben Greet",
-   "role": "actor-manager",
-   "distance_m": 341,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ben_Greet",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ben_Greet_as_Boomblehardt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Philip Ben\nGreet"
-  },
-  "Kennington": {
-   "plaque": "3478",
-   "person": "Charlie Chaplin",
-   "role": "comic genius",
-   "distance_m": 342,
-   "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Charlie_Chaplin_portrait_Getty_1739411952.jpg/960px-Charlie_Chaplin_portrait_Getty_1739411952.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Charlie\nChaplin"
-  },
-  "KilburnHighRoad": {
-   "plaque": "53456",
-   "person": "William Friese-Greene",
-   "role": "cinematograph pioneer",
-   "distance_m": 349,
-   "wikipedia": "https://en.wikipedia.org/wiki/William_Friese-Greene",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Williamfriesegreen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "William\nFriese-\nGreene"
-  },
-  "LancasterGate": {
-   "plaque": "374",
-   "person": "Tommy Handley",
-   "role": "radio comedian",
-   "distance_m": 354,
-   "wikipedia": "https://en.wikipedia.org/wiki/Tommy_Handley",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Thomas_Reginald_%27Tommy%27_Handley_-_BBC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Tommy\nHandley"
-  },
-  "Temple": {
-   "plaque": "459",
-   "person": "Ivor Novello",
-   "role": "composer",
-   "distance_m": 362,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ivor_Novello",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ivor_Novello.jpg/960px-Ivor_Novello.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Ivor\nNovello"
-  },
-  "WoodsidePark": {
-   "plaque": "1897",
-   "person": "Spike Milligan",
-   "role": "author",
-   "distance_m": 376,
-   "wikipedia": "https://en.wikipedia.org/wiki/Spike_Milligan",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/31/Spike_Milligan_1990.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Spike\nMilligan"
-  },
-  "ShoreditchHighStreet": {
-   "plaque": "65",
-   "person": "Bud Flanagan",
-   "role": "comedian",
-   "distance_m": 389,
-   "wikipedia": "https://en.wikipedia.org/wiki/Bud_Flanagan",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/4/46/Bud-flanagan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Bud\nFlanagan"
-  },
-  "LeytonstoneHighRoad": {
-   "plaque": "4250",
-   "person": "Alfred Hitchcock",
-   "role": "film director",
-   "distance_m": 392,
-   "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hitchcock%2C_Alfred_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Alfred\nHitchcock"
-  },
-  "WestbournePark": {
-   "plaque": "10990",
-   "person": "Joe Strummer",
-   "role": "musician",
-   "distance_m": 395,
-   "wikipedia": "https://en.wikipedia.org/wiki/Joe_Strummer",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/JoeStrummer1980_%28cropped%29.jpg/960px-JoeStrummer1980_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Joe\nStrummer"
-  },
-  "Stockwell": {
-   "plaque": "321",
-   "person": "Lilian Baylis",
-   "role": "manager of the Old Vic theatre",
-   "distance_m": 401,
-   "wikipedia": "https://en.wikipedia.org/wiki/Lilian_Baylis",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/3/32/Lilian-Baylis-1924.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Lilian\nBaylis"
-  },
-  "GoldersGreen": {
-   "plaque": "39757",
-   "person": "Marie Lloyd",
-   "role": "music hall artiste",
-   "distance_m": 411,
-   "wikipedia": "https://en.wikipedia.org/wiki/Marie_Lloyd",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Marie_Lloyd_by_Langfier_Ltd.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Marie Lloyd"
-  },
-  "HighburyIslington": {
-   "plaque": "450",
-   "person": "Samuel Phelps",
-   "role": "tragedian",
-   "distance_m": 414,
-   "wikipedia": "https://en.wikipedia.org/wiki/Samuel_Phelps",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Samuel_Phelps.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Samuel\nPhelps"
-  },
-  "Wimbledon": {
-   "plaque": "42042",
-   "person": "Jon Pertwee",
-   "role": "actor",
-   "distance_m": 414,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jon_Pertwee",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Jon_Pertwee%2C_1946_%28B%26W%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Jon Pertwee"
-  },
-  "TufnellPark": {
-   "plaque": "43799",
-   "person": "Roger Lloyd Pack",
-   "role": "actor",
-   "distance_m": 415,
-   "wikipedia": "https://en.wikipedia.org/wiki/Roger_Lloyd-Pack",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Roger_Lloyd-Pack_in_2011.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Roger Lloyd\nPack"
-  },
-  "ChalkFarm": {
-   "plaque": "619",
-   "person": "Jos\u00e9 Rizal",
-   "role": "writer",
-   "distance_m": 425,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jos\u00e9_Rizal",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Jose_Rizal_full.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Jos\u00e9 Rizal"
-  },
-  "ClaphamSouth": {
-   "plaque": "492",
-   "person": "Gus Elen",
-   "role": "music hall comedian",
-   "distance_m": 437,
-   "wikipedia": "https://en.wikipedia.org/wiki/Gus_Elen",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Gus_Elen_1900.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Gus Elen"
-  },
-  "FulhamBroadway": {
-   "plaque": "9886",
-   "person": "Kenneth More",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 438,
-   "wikipedia": "https://en.wikipedia.org/wiki/Kenneth_More",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kenneth_More_1969.jpg/960px-Kenneth_More_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Kenneth\nMore"
-  },
-  "UptonPark": {
-   "plaque": "5984",
-   "person": "Bobby Moore",
-   "role": "Officer of the Most Excellent Order of the British Empire",
-   "distance_m": 442,
-   "wikipedia": "https://en.wikipedia.org/wiki/Bobby_Moore",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bobby_moore_elgrafico_1970.jpg/960px-Bobby_moore_elgrafico_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Bobby Moore"
-  },
-  "Victoria": {
-   "plaque": "220",
-   "person": "Edith Evans",
-   "role": "actor",
-   "distance_m": 444,
-   "wikipedia": "https://en.wikipedia.org/wiki/Edith_Evans",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Dame_Edith_Evans_4_Allan_Warren.jpg/960px-Dame_Edith_Evans_4_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Edith Evans"
-  },
-  "OldStreet": {
-   "plaque": "57382",
-   "person": "Andrew Weatherall",
-   "role": "disc jockey",
-   "distance_m": 445,
-   "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Weatherall",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Andrew_Weatherall.jpg/960px-Andrew_Weatherall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Andrew\nWeatherall"
-  },
-  "Clapton": {
-   "plaque": "54714",
-   "person": "Harold Pinter",
-   "role": "playwright",
-   "distance_m": 455,
-   "wikipedia": "https://en.wikipedia.org/wiki/Harold_Pinter",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Harold_Pinter_1962.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Harold\nPinter"
-  },
-  "Knightsbridge": {
-   "plaque": "7441",
-   "person": "Jane Austen",
-   "role": "novelist",
-   "distance_m": 455,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jane_Austen",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/960px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Jane Austen"
-  },
-  "Oval": {
-   "plaque": "3482",
-   "person": "Max Wall",
-   "role": "entertainer",
-   "distance_m": 458,
-   "wikipedia": "https://en.wikipedia.org/wiki/Max_Wall",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/9/91/Comic_%26_actor_Max_Wall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Max Wall"
-  },
-  "ClaphamCommon": {
-   "plaque": "8450",
-   "person": "Marie Kendall",
-   "role": "music hall artiste",
-   "distance_m": 464,
-   "wikipedia": "https://en.wikipedia.org/wiki/Marie_Kendall",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Miss_Marie_Kendall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Marie\nKendall"
-  },
-  "KensingtonOlympia": {
-   "plaque": "1643",
-   "person": "Michael Powell",
-   "role": "film director",
-   "distance_m": 465,
-   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Powell",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/0/0e/MichaelPowell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Michael\nPowell"
-  },
-  "HighamsPark": {
-   "plaque": "11888",
-   "person": "John Dankworth",
-   "role": "Commander of the Most Excellent Order of the British Empire",
-   "distance_m": 471,
-   "wikipedia": "https://en.wikipedia.org/wiki/John_Dankworth",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/John-dankworth-buxton-opera-house.jpg/960px-John-dankworth-buxton-opera-house.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "John\nDankworth"
-  },
-  "Leytonstone": {
-   "plaque": "9664",
-   "person": "Fanny Cradock",
-   "role": "TV cookery expert",
-   "distance_m": 480,
-   "wikipedia": "https://en.wikipedia.org/wiki/Fanny_Cradock",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Fanny_Cradock_Allan_Warren.jpg/960px-Fanny_Cradock_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Fanny\nCradock"
-  },
-  "Haggerston": {
-   "plaque": "51048",
-   "person": "Herbert Campbell",
-   "role": "comedian",
-   "distance_m": 488,
-   "wikipedia": "https://en.wikipedia.org/wiki/Herbert_Campbell",
-   "person_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbell_and_Nicholls_1888.jpg?width=640",
-   "label": "Herbert\nCampbell"
-  },
-  "PutneyBridge": {
-   "plaque": "1859",
-   "person": "Fred Russell",
-   "role": "father of modern ventriloquism",
-   "distance_m": 489,
-   "wikipedia": "https://en.wikipedia.org/wiki/Fred_Russell_(ventriloquist)",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Fred_Russell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Fred\nRussell"
-  },
-  "TurnhamGreen": {
-   "plaque": "76382",
-   "person": "Michael Flanders",
-   "role": "songwriter",
-   "distance_m": 493,
-   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Flanders",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Michael_Flanders_%281966_publicity_photo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Michael\nFlanders"
-  },
-  "PeckhamRye": {
-   "plaque": "210",
-   "person": "Alan Cobham",
-   "role": "aviator",
-   "distance_m": 505,
-   "wikipedia": "https://en.wikipedia.org/wiki/Alan_Cobham",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Alan_Cobham_%28Bain_Collection%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Alan Cobham"
-  },
-  "Hoxton": {
-   "plaque": "8593",
-   "person": "Ben Jonson",
-   "role": "duelist",
-   "distance_m": 513,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ben_Jonson",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/13/Benjamin_Jonson_by_Abraham_van_Blyenberch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Ben Jonson"
-  },
-  "Limehouse": {
-   "plaque": "8318",
-   "person": "Victor McLaglen",
-   "role": "Oscar winner",
-   "distance_m": 517,
-   "wikipedia": "https://en.wikipedia.org/wiki/Victor_McLaglen",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Victor_McLaglen%2C_1935.jpg/960px-Victor_McLaglen%2C_1935.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Victor\nMcLaglen"
-  },
-  "EalingCommon": {
-   "plaque": "1842",
-   "person": "Sid James",
-   "role": "comic actor",
-   "distance_m": 522,
-   "wikipedia": "https://en.wikipedia.org/wiki/Sid_James",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Sid_James_B%26W.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Sid James"
-  },
-  "StJamessPark": {
-   "plaque": "3069",
-   "person": "Michael Balcon",
-   "role": "film producer",
-   "distance_m": 543,
-   "wikipedia": "https://en.wikipedia.org/wiki/Michael_Balcon",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Becky_Sharp_%281935%29_8_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Michael\nBalcon"
-  },
-  "ChiswickPark": {
-   "plaque": "8222",
-   "person": "Patrick Hamilton",
-   "role": "playwright",
-   "distance_m": 548,
-   "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Hamilton_(writer)",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Patrick_Hamilton_%28writer%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Patrick\nHamilton"
-  },
-  "ActonTown": {
-   "plaque": "10007",
-   "person": "Arthur Haynes",
-   "role": "comedian",
-   "distance_m": 562,
-   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Haynes",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/4/49/Arthur_Haynes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Arthur\nHaynes"
-  },
-  "Canonbury": {
-   "plaque": "490",
-   "person": "George Leybourne",
-   "role": "music hall comedian",
-   "distance_m": 580,
-   "wikipedia": "https://en.wikipedia.org/wiki/George_Leybourne",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/92/GeorgeLeybourne1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "George\nLeybourne"
-  },
-  "WoodStreet": {
-   "plaque": "9819",
-   "person": "Ian Dury",
-   "role": "musician",
-   "distance_m": 582,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ian_Dury",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ian_Dury_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Ian Dury"
-  },
-  "DenmarkHill": {
-   "plaque": "39270",
-   "person": "Fred Karno",
-   "role": "acrobat",
-   "distance_m": 589,
-   "wikipedia": "https://en.wikipedia.org/wiki/Fred_Karno",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Fredkarno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Fred Karno"
-  },
-  "QueensPark": {
-   "plaque": "7508",
-   "person": "Norman Wisdom",
-   "role": "comedian",
-   "distance_m": 596,
-   "wikipedia": "https://en.wikipedia.org/wiki/Norman_Wisdom",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Norman_Wisdom_%281965%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Norman\nWisdom"
-  },
-  "LondonFields": {
-   "plaque": "8599",
-   "person": "Nelson Lee",
-   "role": "actor",
-   "distance_m": 621,
-   "wikipedia": "https://en.wikipedia.org/wiki/Nelson_Lee",
-   "person_image": null,
-   "label": "Nelson Lee"
-  },
-  "TootingBroadway": {
-   "plaque": "501",
-   "person": "Harry Lauder",
-   "role": "music hall artiste",
-   "distance_m": 644,
-   "wikipedia": "https://en.wikipedia.org/wiki/Harry_Lauder",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Harry_Lauder_001.jpg/960px-Harry_Lauder_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Harry\nLauder"
-  },
-  "Balham": {
-   "plaque": "49674",
-   "person": "Margaret Rutherford",
-   "role": "actor",
-   "distance_m": 718,
-   "wikipedia": "https://en.wikipedia.org/wiki/Margaret_Rutherford",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Dame_Margaret_Rutherford_1960_publicity_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Margaret\nRutherford"
-  },
-  "WestFinchley": {
-   "plaque": "54484",
-   "person": "Joseph Grimaldi",
-   "role": "clown",
-   "distance_m": 727,
-   "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Grimaldi",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Grimaldi_by_John_Cawse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Joseph\nGrimaldi"
-  },
-  "ClaphamJunction": {
-   "plaque": "81184",
-   "person": "Elsa Lanchester",
-   "role": null,
-   "distance_m": 729,
-   "wikipedia": "https://en.wikipedia.org/wiki/Elsa_Lanchester",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Elsa_Lanchester.jpg/960px-Elsa_Lanchester.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Elsa\nLanchester"
-  },
   "WandsworthRoad": {
-   "plaque": "39456",
-   "person": "Dorothy Dene",
-   "role": "artist's model",
-   "distance_m": 790,
-   "wikipedia": "https://en.wikipedia.org/wiki/Dorothy_Dene",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Dorothy_Dene_1880s.jpg/960px-Dorothy_Dene_1880s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Dorothy\nDene"
-  },
-  "Archway": {
-   "plaque": "9240",
-   "person": "Andrew Marvell",
-   "role": "Member of Parliament",
-   "distance_m": 820,
-   "wikipedia": "https://en.wikipedia.org/wiki/Andrew_Marvell",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Portrait_of_Marvell.jpg/960px-Portrait_of_Marvell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Andrew\nMarvell"
-  },
-  "Gunnersbury": {
-   "plaque": "43948",
-   "person": "Donald Pleasence",
-   "role": "actor",
-   "distance_m": 840,
-   "wikipedia": "https://en.wikipedia.org/wiki/Donald_Pleasence",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Donald_Pleasence_Allan_Warren_edit.jpg/960px-Donald_Pleasence_Allan_Warren_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Donald\nPleasence"
-  },
-  "WembleyPark": {
-   "plaque": "421",
-   "person": "Arthur Lucan",
-   "role": "entertainer",
-   "distance_m": 844,
-   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Lucan",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/b/bd/Arthur-lucan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Arthur\nLucan"
-  },
-  "HendonCentral": {
-   "plaque": "9731",
-   "person": "Birt Acres",
-   "role": "film pioneer",
-   "distance_m": 907,
-   "wikipedia": "https://en.wikipedia.org/wiki/Birt_Acres",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Birt_Acres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Birt Acres"
-  },
-  "RavenscourtPark": {
-   "plaque": "10016",
-   "person": "Edouard Espinosa",
-   "role": "founder of the BBO",
-   "distance_m": 910,
-   "wikipedia": "https://en.wikipedia.org/wiki/Edouard_Espinosa",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/East_Sheen_Cemetery%2C_Espinosa_memorials.jpg/960px-East_Sheen_Cemetery%2C_Espinosa_memorials.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Edouard\nEspinosa"
-  },
-  "BlackhorseRoad": {
-   "plaque": "10440",
-   "person": "Alan King",
-   "role": "British Army or Royal Marines Sergeant",
-   "distance_m": 927,
-   "wikipedia": "https://en.wikipedia.org/wiki/Alan_King",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Alan_king_1966.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Alan King"
-  },
-  "CrouchHill": {
-   "plaque": "9576",
-   "person": "Lilian Harvey",
-   "role": "actor",
-   "distance_m": 961,
-   "wikipedia": "https://en.wikipedia.org/wiki/Lilian_Harvey",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Lilian_Harvey_Argentinean_Magazine_AD.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Lilian\nHarvey"
-  },
-  "WhiteCity": {
-   "plaque": "5970",
-   "person": "Ernie Wise",
-   "role": "comedian",
-   "distance_m": 180,
-   "wikipedia": "https://en.wikipedia.org/wiki/Ernie_Wise",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Ernie_Wise_1960.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Ernie Wise"
-  },
-  "WestBrompton": {
-   "plaque": "42207",
-   "person": "Rita Ora",
-   "role": "popular singer",
-   "distance_m": 283,
-   "wikipedia": "https://en.wikipedia.org/wiki/Rita_Ora",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Oliver_Mark_-_Rita_Ora%2C_Berlin_2018.jpg/960px-Oliver_Mark_-_Rita_Ora%2C_Berlin_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Rita Ora"
-  },
-  "WestKensington": {
-   "plaque": "10313",
-   "person": "John Le Mesurier",
-   "role": "BAFTA Award recipient",
-   "distance_m": 373,
-   "wikipedia": "https://en.wikipedia.org/wiki/John_Le_Mesurier",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/e/e3/John_Le_Mesurier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "John Le\nMesurier"
-  },
-  "FinchleyRoadFrognal": {
-   "plaque": "7436",
-   "person": "Gracie Fields",
-   "role": "singer",
-   "distance_m": 520,
-   "wikipedia": "https://en.wikipedia.org/wiki/Gracie_Fields",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dame_Gracie_Fields_Allan_Warren.jpg/960px-Dame_Gracie_Fields_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Gracie\nFields"
-  },
-  "Euston": {
-   "plaque": "41762",
-   "person": "Alison Steadman",
-   "role": "actor",
-   "distance_m": 527,
-   "wikipedia": "https://en.wikipedia.org/wiki/Alison_Steadman",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/4/43/You%27ll_Have_Had_Your_Tea_-_Alison_Steadman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Alison\nSteadman"
-  },
-  "RectoryRoad": {
-   "plaque": "56460",
-   "person": "Arnold Wesker",
-   "role": "playwright",
-   "distance_m": 536,
-   "wikipedia": "https://en.wikipedia.org/wiki/Arnold_Wesker",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Arnold_Wesker.jpg/960px-Arnold_Wesker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Arnold\nWesker"
-  },
-  "SouthWimbledon": {
-   "plaque": "10415",
-   "person": "Hetty King",
-   "role": "music hall artiste",
-   "distance_m": 613,
-   "wikipedia": "https://en.wikipedia.org/wiki/Hetty_King",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/King%2C_Hetty_-_1910_%28male_impersonator%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Hetty King"
-  },
-  "EdgwareRoad_940GZZLUERB": {
-   "plaque": "2198",
-   "person": "Arthur Lowe",
-   "role": "comedy actor",
-   "distance_m": 653,
-   "wikipedia": "https://en.wikipedia.org/wiki/Arthur_Lowe",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Arthur_Lowe%27s_signature.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Arthur Lowe"
-  },
-  "Vauxhall": {
-   "plaque": "88018",
-   "person": "Paul O'Grady",
-   "role": "broadcaster",
-   "distance_m": 730,
-   "wikipedia": "https://en.wikipedia.org/wiki/Paul_O'Grady",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Paul_O%27Grady%2C_April_2009_cropped.jpg/960px-Paul_O%27Grady%2C_April_2009_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "Paul\nO'Grady"
-  },
-  "ShepherdsBushMarket": {
-   "plaque": "29922",
-   "person": "William Hartnell",
-   "role": "actor",
-   "distance_m": 465,
-   "wikipedia": "https://en.wikipedia.org/wiki/William_Hartnell",
-   "person_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/William_Hartnell%2C_Picturegoer%2C_1945.jpg/960px-William_Hartnell%2C_Picturegoer%2C_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "label": "William\nHartnell"
-  },
-  "WarrenStreet": {
-   "plaque": "2121",
-   "person": "Edward R. Murrow",
-   "role": "broadcaster",
-   "distance_m": 487,
-   "wikipedia": "https://en.wikipedia.org/wiki/Edward_R._Murrow",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Edward_R._Murrow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Edward R.\nMurrow"
-  },
-  "Holborn": {
-   "plaque": "40720",
-   "person": "Pablo Picasso",
-   "role": "painter",
-   "distance_m": 493,
-   "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Pablo\nPicasso"
-  },
-  "Bayswater": {
-   "plaque": "415",
-   "person": "Max Beerbohm",
-   "role": "artist",
-   "distance_m": 650,
-   "wikipedia": "https://en.wikipedia.org/wiki/Max_Beerbohm",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Max_Beerbohm_1901_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Max\nBeerbohm"
-  },
-  "StokeNewington": {
-   "plaque": "5436",
-   "person": "Jessica Tandy",
-   "role": "star of Driving Miss Daisy",
-   "distance_m": 694,
-   "wikipedia": "https://en.wikipedia.org/wiki/Jessica_Tandy",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Jessica_Tandy_1959.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Jessica\nTandy"
-  },
-  "CamdenRoad": {
-   "plaque": "592",
-   "person": "Dylan Thomas",
-   "role": "poet",
-   "distance_m": 702,
-   "wikipedia": "https://en.wikipedia.org/wiki/Dylan_Thomas",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Dylan_Thomas_icon_Blashford_1937.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Dylan\nThomas"
-  },
-  "RoyalOak": {
-   "plaque": "10353",
-   "person": "Bing Crosby",
-   "role": "singer",
-   "distance_m": 800,
-   "wikipedia": "https://en.wikipedia.org/wiki/Bing_Crosby",
-   "person_image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bing_Crosby_Paramount_Pictures.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Bing Crosby"
-  },
-  "LatimerRoad": {
-   "plaque": "58911",
-   "person": "Pauline Boty",
-   "role": "artist",
-   "distance_m": 916,
-   "wikipedia": "https://en.wikipedia.org/wiki/Pauline_Boty",
-   "person_image": "https://upload.wikimedia.org/wikipedia/en/1/18/Pauline_Boty_by_David_Bailey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "label": "Pauline\nBoty"
+   "plaque": "54642",
+   "person": "Princess Alexandra",
+   "role": null,
+   "distance_m": 999,
+   "wikipedia": "https://en.wikipedia.org/wiki/Princess_Alexandra_(born_1936)",
+   "person_image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HRH_The_Princess_Alexandra_04_25_10.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "label": "Princess\nAlexandra"
   }
  },
- "note": "December - panto season"
+ "note": "This week's map - next on the calendar is 10 January - the first Underground train ran on this day in 1863"
 }
